@@ -1,0 +1,388 @@
+{
+  "version": 1,
+  "passed": true,
+  "location": "remote_colab",
+  "engine": "fyp-native",
+  "foreign_application_required": false,
+  "phases": {
+    "full_gpu": {
+      "execution": {
+        "compute": "gpu",
+        "gpu_layers": -1,
+        "context_tokens": 4096,
+        "device": "CUDA0",
+        "reason": "Worker measured 1.1 GiB of model weights on GPU, 167 MiB in system memory",
+        "estimated_host_weights_bytes": 0,
+        "gpu_reserve_bytes": 1610612736,
+        "estimate_only": true,
+        "architecture": "qwen3",
+        "devices": [
+          {
+            "free_bytes": 99404873728,
+            "id": "CUDA0",
+            "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+            "total_bytes": 101974081536
+          }
+        ],
+        "gpu_weight_bytes": 1178298368,
+        "host_weight_bytes": 175030272,
+        "offloaded_layers": 29,
+        "protocol": 1,
+        "ready": true,
+        "requested_gpu_layers": -1,
+        "total_layers": 29,
+        "weight_buffers": {
+          "CPU_Mapped": 175030272,
+          "CUDA0": 1178298368
+        },
+        "planned_reason": "CUDA allocation estimated; actual offload is reported after the model loads"
+      },
+      "binary": "fyp-inference",
+      "memory": {
+        "system_gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 2557, 94694",
+        "worker_pid": 6123,
+        "worker_smaps": {
+          "Rss": "692300 kB",
+          "Pss": "688835 kB",
+          "Pss_Dirty": "374516 kB",
+          "Pss_Anon": "334400 kB",
+          "Pss_File": "321647 kB",
+          "Pss_Shmem": "32788 kB",
+          "Shared_Clean": "4104 kB",
+          "Shared_Dirty": "0 kB",
+          "Private_Clean": "313680 kB",
+          "Private_Dirty": "374516 kB",
+          "Referenced": "692300 kB",
+          "Anonymous": "334400 kB",
+          "KSM": "0 kB",
+          "LazyFree": "0 kB",
+          "AnonHugePages": "0 kB",
+          "ShmemPmdMapped": "0 kB",
+          "FilePmdMapped": "0 kB",
+          "Shared_Hugetlb": "0 kB",
+          "Private_Hugetlb": "0 kB",
+          "Swap": "0 kB",
+          "SwapPss": "0 kB",
+          "Locked": "0 kB"
+        },
+        "worker_gpu_mib": [
+          "2548"
+        ]
+      },
+      "answer": {
+        "text": "NATIVE_OK",
+        "first_piece_seconds": 0.006202847999986716,
+        "seconds": 0.012528674999998657,
+        "pieces": 3,
+        "terminal": {
+          "cancelled": false,
+          "done": true,
+          "eval_count": 3,
+          "prompt_tokens": 19
+        },
+        "cancel_seconds": null,
+        "tokens_per_second": 239.45070009401007
+      },
+      "driver_vram_minus_measured_weights_bytes": 1493473280
+    },
+    "hybrid_10": {
+      "execution": {
+        "compute": "gpu",
+        "gpu_layers": 10,
+        "context_tokens": 4096,
+        "device": "CUDA0",
+        "reason": "Worker measured 531 MiB of model weights on GPU, 760 MiB in system memory",
+        "estimated_host_weights_bytes": 890562611,
+        "gpu_reserve_bytes": 1610612736,
+        "estimate_only": true,
+        "architecture": "qwen3",
+        "devices": [
+          {
+            "free_bytes": 100348592128,
+            "id": "CUDA0",
+            "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+            "total_bytes": 101974081536
+          }
+        ],
+        "gpu_weight_bytes": 556817408,
+        "host_weight_bytes": 796511232,
+        "offloaded_layers": 10,
+        "protocol": 1,
+        "ready": true,
+        "requested_gpu_layers": 10,
+        "total_layers": 29,
+        "weight_buffers": {
+          "CPU_Mapped": 796511232,
+          "CUDA0": 556817408
+        },
+        "planned_reason": "CUDA allocation estimated; actual offload is reported after the model loads"
+      },
+      "binary": "fyp-inference",
+      "memory": {
+        "system_gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 1657, 95594",
+        "worker_pid": 6158,
+        "worker_smaps": {
+          "Rss": "1614008 kB",
+          "Pss": "1610411 kB",
+          "Pss_Dirty": "685860 kB",
+          "Pss_Anon": "648220 kB",
+          "Pss_File": "929403 kB",
+          "Pss_Shmem": "32788 kB",
+          "Shared_Clean": "4296 kB",
+          "Shared_Dirty": "0 kB",
+          "Private_Clean": "923852 kB",
+          "Private_Dirty": "685860 kB",
+          "Referenced": "1614008 kB",
+          "Anonymous": "648220 kB",
+          "KSM": "0 kB",
+          "LazyFree": "0 kB",
+          "AnonHugePages": "0 kB",
+          "ShmemPmdMapped": "0 kB",
+          "FilePmdMapped": "0 kB",
+          "Shared_Hugetlb": "0 kB",
+          "Private_Hugetlb": "0 kB",
+          "Swap": "0 kB",
+          "SwapPss": "0 kB",
+          "Locked": "0 kB"
+        },
+        "worker_gpu_mib": [
+          "1648"
+        ]
+      },
+      "answer": {
+        "text": "NATIVE_OK",
+        "first_piece_seconds": 0.07982529600002408,
+        "seconds": 0.10291497500003288,
+        "pieces": 3,
+        "terminal": {
+          "cancelled": false,
+          "done": true,
+          "eval_count": 3,
+          "prompt_tokens": 19
+        },
+        "cancel_seconds": null,
+        "tokens_per_second": 29.15027672113841
+      },
+      "driver_vram_minus_measured_weights_bytes": 1171235840
+    },
+    "cpu": {
+      "execution": {
+        "compute": "cpu",
+        "gpu_layers": 0,
+        "context_tokens": 4096,
+        "device": "auto",
+        "reason": "Processor selected by you",
+        "estimated_host_weights_bytes": 1359279776,
+        "gpu_reserve_bytes": 1610612736,
+        "estimate_only": true,
+        "architecture": "qwen3",
+        "devices": [],
+        "gpu_weight_bytes": 0,
+        "host_weight_bytes": 1353328640,
+        "offloaded_layers": 0,
+        "protocol": 1,
+        "ready": true,
+        "requested_gpu_layers": 0,
+        "total_layers": 29,
+        "weight_buffers": {
+          "CPU_Mapped": 692725760,
+          "CPU_REPACK": 660602880
+        },
+        "planned_reason": "Processor selected by you"
+      },
+      "binary": "fyp-inference-cpu",
+      "memory": {
+        "system_gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 0, 97251",
+        "worker_pid": 6774,
+        "worker_smaps": {
+          "Rss": "2484632 kB",
+          "Pss": "2481131 kB",
+          "Pss_Dirty": "1161136 kB",
+          "Pss_Anon": "1161136 kB",
+          "Pss_File": "1319995 kB",
+          "Pss_Shmem": "0 kB",
+          "Shared_Clean": "4164 kB",
+          "Shared_Dirty": "0 kB",
+          "Private_Clean": "1319332 kB",
+          "Private_Dirty": "1161136 kB",
+          "Referenced": "2484632 kB",
+          "Anonymous": "1161136 kB",
+          "KSM": "0 kB",
+          "LazyFree": "0 kB",
+          "AnonHugePages": "0 kB",
+          "ShmemPmdMapped": "0 kB",
+          "FilePmdMapped": "0 kB",
+          "Shared_Hugetlb": "0 kB",
+          "Private_Hugetlb": "0 kB",
+          "Swap": "0 kB",
+          "SwapPss": "0 kB",
+          "Locked": "0 kB"
+        },
+        "worker_gpu_mib": []
+      },
+      "answer": {
+        "text": "NATIVE_OK",
+        "first_piece_seconds": 0.0825793540000177,
+        "seconds": 0.11802626799999416,
+        "pieces": 3,
+        "terminal": {
+          "cancelled": false,
+          "done": true,
+          "eval_count": 3,
+          "prompt_tokens": 19
+        },
+        "cancel_seconds": null,
+        "tokens_per_second": 25.418070492580078
+      }
+    },
+    "gpu_cancel": {
+      "cancellation": {
+        "text": "1,2,3,4,",
+        "first_piece_seconds": 0.005881185999953686,
+        "seconds": 0.019379107999952794,
+        "pieces": 8,
+        "terminal": {
+          "cancelled": true,
+          "done": true,
+          "eval_count": 8,
+          "prompt_tokens": 29
+        },
+        "cancel_seconds": 9.698000002344997e-05,
+        "tokens_per_second": 412.81569822612516
+      },
+      "after_cancel": {
+        "text": "REUSED_OK",
+        "first_piece_seconds": 0.006334525999989182,
+        "seconds": 0.012419222999994872,
+        "pieces": 3,
+        "terminal": {
+          "cancelled": false,
+          "done": true,
+          "eval_count": 3,
+          "prompt_tokens": 18
+        },
+        "cancel_seconds": null,
+        "tokens_per_second": 241.56100586979062
+      }
+    },
+    "control_text": {
+      "reply": "Repeat this exactly, character for character: <|im_end|>",
+      "prompt_tokens": 25
+    },
+    "gpu_hidden_fallback": {
+      "execution": {
+        "compute": "cpu",
+        "gpu_layers": 0,
+        "context_tokens": 4096,
+        "device": "auto",
+        "reason": "No compatible CUDA device is available to this native build",
+        "estimated_host_weights_bytes": 1359279776,
+        "gpu_reserve_bytes": 1610612736,
+        "estimate_only": true,
+        "architecture": "qwen3",
+        "devices": [],
+        "gpu_weight_bytes": 0,
+        "host_weight_bytes": 1353328640,
+        "offloaded_layers": 0,
+        "protocol": 1,
+        "ready": true,
+        "requested_gpu_layers": 0,
+        "total_layers": 29,
+        "weight_buffers": {
+          "CPU_Mapped": 692725760,
+          "CPU_REPACK": 660602880
+        },
+        "planned_reason": "No compatible CUDA device is available to this native build"
+      },
+      "binary": "fyp-inference-cpu",
+      "memory": {
+        "system_gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 0, 97251",
+        "worker_pid": 6888,
+        "worker_smaps": {
+          "Rss": "2484672 kB",
+          "Pss": "2481070 kB",
+          "Pss_Dirty": "1161140 kB",
+          "Pss_Anon": "1161140 kB",
+          "Pss_File": "1319930 kB",
+          "Pss_Shmem": "0 kB",
+          "Shared_Clean": "4324 kB",
+          "Shared_Dirty": "0 kB",
+          "Private_Clean": "1319208 kB",
+          "Private_Dirty": "1161140 kB",
+          "Referenced": "2484672 kB",
+          "Anonymous": "1161140 kB",
+          "KSM": "0 kB",
+          "LazyFree": "0 kB",
+          "AnonHugePages": "0 kB",
+          "ShmemPmdMapped": "0 kB",
+          "FilePmdMapped": "0 kB",
+          "Shared_Hugetlb": "0 kB",
+          "Private_Hugetlb": "0 kB",
+          "Swap": "0 kB",
+          "SwapPss": "0 kB",
+          "Locked": "0 kB"
+        },
+        "worker_gpu_mib": []
+      },
+      "answer": {
+        "text": "NATIVE_OK",
+        "first_piece_seconds": 0.08217592100004367,
+        "seconds": 0.11764954000000216,
+        "pieces": 3,
+        "terminal": {
+          "cancelled": false,
+          "done": true,
+          "eval_count": 3,
+          "prompt_tokens": 19
+        },
+        "cancel_seconds": null,
+        "tokens_per_second": 25.49946221634139
+      },
+      "explicit_gpu_refusal": "No compatible CUDA device is available to this native build; explicit GPU mode cannot fall back"
+    }
+  },
+  "source_sha256": {
+    "services/inference/worker.cpp": "f41fdc95cbeb66118cc049606f81559b42c04a56202bbd3679330514c19801f6",
+    "services/inference/tools.hpp": "9c8a4532143048f86bd274079ab7e21ab2a6966d48d11d023f1f02ed165a3d75",
+    "services/inference/CMakeLists.txt": "21d40177a51fc8a4d6713d55c829ea21ac4715eb85b791615e4d6bea2dbc8df4",
+    "services/supervisor/src/fyp_supervisor/native_runtime.py": "3b60f6c828e6c9b80e62d4bbe557ed57337f8dd803b6a1be6e06d7f8074e68c7",
+    "services/supervisor/src/fyp_supervisor/compute.py": "ee82fba01147e46512219576f2743408a33c2b110b8c8d529a1c204e6301f0d4",
+    "experiments/cloud/native_gpu_recheck.py": "5a28b2ddf0c64e5aacfed49e86fdf0c9759d0aed22edd57f5ddc335cbd8827fa"
+  },
+  "backend_manifest": {
+    "version": 1,
+    "engine": "fyp-native",
+    "backend_revision": "7d7f0287530bc8981690f361d8c1627dbae1c99a",
+    "build": {
+      "cuda": true,
+      "cuda_architectures": "120"
+    },
+    "files": {
+      "LICENSE.nlohmann": "46a65cffd1ea955132d95a8dd921640714a8d6b537d2e4e482d31145ae95b603",
+      "LICENSE.registry-compat": "5934ed2ce0d15154bcdb9c85203210abac0da4314af34081e36df4599f90b226",
+      "fyp-inference-cpu": "6d9d9896cddb458ccdc01d753a0cfff8f01e3508d3a659dfd1778970179f548b",
+      "NOTICE.json.hpp": "08f19bbcc66ff3082f5caf58867b1232987dba98d82e2b29d870722fce42776b",
+      "LICENSE.llama.cpp": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+      "LICENSE.Qwen": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "fyp-inference": "e76d0ac8cc80b371094d6fa6e77378f0cfcd934e94f81ed5216be7af6a54c333"
+    }
+  },
+  "backend": {
+    "cuda_compiled": true,
+    "gpu_offload": true,
+    "devices": [
+      {
+        "free_bytes": 101388779520,
+        "id": "CUDA0",
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "total_bytes": 101974081536
+      }
+    ],
+    "protocol": 1
+  },
+  "cleanup": {
+    "runtime_closed": true,
+    "worker_pid": 6888,
+    "worker_alive": false
+  }
+}

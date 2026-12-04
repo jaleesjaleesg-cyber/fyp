@@ -1,0 +1,40 @@
+{
+  "started_at_utc": "2026-11-08T21:52:45.081770+00:00",
+  "archive_sha256": "5fa032f08fa4c0620f3eae9008492ac107cff2f4811b34d6785a5c420887f84a",
+  "verified_files": 34,
+  "exit_code": 0,
+  "isolation": {
+    "external_errno": 101,
+    "source_hidden": true,
+    "development_python_hidden": true
+  },
+  "desktop": {
+    "authenticated_health": true,
+    "cancellation": true,
+    "chat_cancelled": false,
+    "chat_completed": false,
+    "chat_persisted": false,
+    "chat_reply_seconds": null,
+    "credential_rotated": true,
+    "durable_job_completed": true,
+    "event_connection": true,
+    "frame_presented": true,
+    "hardware_reported": true,
+    "identity_persisted": true,
+    "job_recovered": true,
+    "model_loaded": false,
+    "native_bridge": true,
+    "outbox_acknowledged": true,
+    "passed": true,
+    "runtime_probe_model": null,
+    "runtime_probe_seconds": null,
+    "runtime_ready": false,
+    "runtime_state": "not_installed",
+    "runtime_stopped": false,
+    "runtime_supplied": false
+  },
+  "descriptor_removed": true,
+  "runtime_supplied_read_only": false,
+  "passed": true,
+  "finished_at_utc": "2026-11-08T21:52:51.443531+00:00"
+}

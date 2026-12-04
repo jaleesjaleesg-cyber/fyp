@@ -1,0 +1,7 @@
+{
+  "scope": "Current worker code used for the recovered Next Q4 test; excludes credentials",
+  "files": {
+    "scripts/cloud_runtime.py": "d2ed36bd0487207b4951641f7563f968c8a3c9c7c5fca1343fa4cbadda0b40e7",
+    "scripts/model_store.py": "d0cf028e64bb617b2482ee70ce377e000547a2bf3d9ccb1b7f39766f2e067cf8"
+  }
+}

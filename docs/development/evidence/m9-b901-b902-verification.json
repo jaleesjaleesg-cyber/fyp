@@ -1,0 +1,125 @@
+{
+  "verified_at_utc": "2026-11-14T22:34:30Z",
+  "run_id": "run_20261114T202439Z_antigravity_m8rev_az_m9",
+  "ops_id": "OPS028",
+  "schema_version": 19,
+  "tasks_completed": [
+    "OPS026",
+    "B901",
+    "B902"
+  ],
+  "tasks_ready_next": [
+    "B903"
+  ],
+  "tasks_blocked_live_targets": {
+    "B801": "Awaiting existing SSH-reachable Google Cloud Compute Engine Linux VM (FYP_LIVE_GCP_ENV)",
+    "B802": "Awaiting existing SSH-reachable Microsoft Azure Linux VM (FYP_LIVE_AZURE_ENV); live Azure ARM check confirmed 0 existing Microsoft.Compute/virtualMachines in subscription (serverless Container Apps only; preserve_existing_vm)",
+    "B803": "Code/diagnostics/movement complete; awaits live cloud-VM verification of B801 and B802",
+    "F404-1": "Awaiting owner disposable https:// test account sign-in (Tools -> Browser -> Open to sign in) + FLG-066 browser_account_label wiring before B904",
+    "F404-2": "Awaiting owner choice of target account service + disposable test account"
+  },
+  "resolved_findings": [
+    "FLG-006",
+    "FLG-011",
+    "FLG-036",
+    "FLG-038",
+    "FLG-090",
+    "FLG-091",
+    "FLG-092"
+  ],
+  "resolved_ideas": [
+    "IDEA-005"
+  ],
+  "updated_ideas": [
+    "IDEA-006"
+  ],
+  "checks": {
+    "reuse_boundaries": {
+      "production_python_files": 37,
+      "findings": 0,
+      "passed": true
+    },
+    "contracts_parity": {
+      "python_json_schema_sync": true,
+      "typescript_generated_sync": true,
+      "passed": true
+    },
+    "foundation_pytest": {
+      "passed_count": 520,
+      "skipped_count": 5,
+      "failed_count": 0,
+      "b901_focused": "4/4 passed (test_b901_providers_and_extensions.py)",
+      "b902_focused": "2/2 passed (test_b902_surfaces_onboarding_troubleshooting.py)",
+      "m7_m8_adversarial_regression": "32 passed, 1 skipped",
+      "passed": true
+    },
+    "frontend_tests": {
+      "node_version": "v24.16.0",
+      "passed_count": 30,
+      "failed_count": 0,
+      "tsc_and_vite_build_passed": true,
+      "passed": true
+    },
+    "legacy_m0_unittest": {
+      "passed_count": 32,
+      "failed_count": 0,
+      "passed": true
+    },
+    "rust_tauri_bridge": {
+      "passed_count": 5,
+      "failed_count": 0,
+      "passed": true
+    },
+    "fresh_source_check": {
+      "evidence": "docs/development/evidence/fresh-source-check.json",
+      "m0_state_copied": false,
+      "private_state_copied": false,
+      "bootstrap_exit_code": 0,
+      "check_exit_code": 0,
+      "foundation_pytest": "503 passed, 22 skipped",
+      "frontend_tests": "30/30 passed",
+      "legacy_m0_unittest": "32/32 passed",
+      "passed": true
+    }
+  },
+  "packaged_preview": {
+    "archive_path": ".local/product/personal-assistant-preview-linux-x86_64.tar.gz",
+    "archive_sha256": "467c426ae223cca57f16b4cce2707d2b14bdd063ebf63590956293c8539e1cdb",
+    "archive_bytes": 32811727,
+    "verified_files": 48,
+    "native_worker_sha256": "6d7899c8b187562cf6fb0e49866cd8eec490d766577b1ccde022201fc5d21d7d",
+    "smoke_no_model": {
+      "evidence": "docs/development/evidence/m9-b902-desktop-smoke-no-model.json",
+      "passed": true,
+      "ui_global_status_strip": true,
+      "ui_onboarding_disclosure": true,
+      "ui_encrypted_export": true,
+      "ui_anthropic_provider": true,
+      "ui_troubleshooting": true,
+      "export_passphrase_absent_on_disk": true,
+      "encrypted_export_redacts_plaintext": true,
+      "export_private": true
+    },
+    "smoke_with_model": {
+      "evidence": "docs/development/evidence/m9-b902-desktop-smoke.json",
+      "passed": true,
+      "runtime_probe_model": "qwen3:1.7b",
+      "runtime_probe_seconds": 3.05,
+      "tool_probe_seconds": 3.862,
+      "chat_reply_seconds": 6.514,
+      "ui_global_status_strip": true,
+      "ui_onboarding_disclosure": true,
+      "ui_encrypted_export": true,
+      "ui_anthropic_provider": true,
+      "ui_troubleshooting": true,
+      "export_passphrase_absent_on_disk": true,
+      "encrypted_export_redacts_plaintext": true,
+      "export_private": true,
+      "deleted_marker_absent_on_disk": true,
+      "external_secret_absent_on_disk": true,
+      "worker_secret_absent_on_disk": true,
+      "descriptor_removed": true
+    }
+  },
+  "passed": true
+}

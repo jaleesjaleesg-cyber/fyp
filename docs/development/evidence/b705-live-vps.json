@@ -1,0 +1,99 @@
+{
+  "task": "B705",
+  "milestone": "M7",
+  "recorded_at_utc": "2026-11-13T08:51:23.667447+00:00",
+  "started_at_utc": "2026-11-13T08:48:50.601233+00:00",
+  "elapsed_seconds": 153.066,
+  "remote_target": {
+    "profile_kind": "vps",
+    "transport_kind": "ssh",
+    "ssh_host_key_verification": "StrictHostKeyChecking=yes (pinned known_hosts)",
+    "pinned_known_hosts_sha256_prefix": "56f0905f0e8f3271",
+    "os_pretty_name": "Ubuntu 24.04.5 LTS",
+    "arch": "x86_64",
+    "python_version": "3.12.3",
+    "glibc_version": "2.39",
+    "cpu_count": 2,
+    "free_disk_gib": 79.85,
+    "resource_caps": {
+      "systemd_transient": true,
+      "memory_max_mb": 512,
+      "cpu_quota_pct": 50,
+      "runtime_max_sec": 600,
+      "public_listening_ports_opened": 0
+    }
+  },
+  "shared_host_isolation": {
+    "existing_containers_count_before": 10,
+    "existing_containers_count_after": 10,
+    "container_inventory_sha256_before": "c492e4cb8056edaf8dd5424654db26f3078d1a24c6cd95f6647beb6ae1b576ab",
+    "container_inventory_sha256_after": "c492e4cb8056edaf8dd5424654db26f3078d1a24c6cd95f6647beb6ae1b576ab",
+    "all_container_ids_and_start_times_unchanged": true,
+    "added_listening_tcp_ports": [],
+    "remote_test_dir_removed": true,
+    "active_fyp_units_after_cleanup": 0,
+    "lingering_daemon_processes_after_cleanup": 0
+  },
+  "scenarios": {
+    "B701_enrollment_and_impostor_refusal": {
+      "wrong_host_key_refused_before_rpc": true,
+      "mutual_hmac_protocol": "fyp.worker.v1",
+      "impostor_instance_id_detected": true,
+      "separate_execution_classes_enforced": true,
+      "passed": true
+    },
+    "E06_and_VPS_A17_laptop_off_continuity": {
+      "local_store_closed_during_remote_execution": true,
+      "local_only_memory_excluded": true,
+      "dotenv_secret_file_excluded": true,
+      "one_off_multi_step_job_succeeded_while_laptop_off": true,
+      "recurring_responsibility_checkpointed_while_laptop_off": true,
+      "A14_skipped_unchanged_wakeups_observed": 7,
+      "synced_events_imported": 21,
+      "synced_artifacts_imported": 3,
+      "replay_from_cursor_zero_duplicates": 0,
+      "session_trace_verified": true,
+      "passed": true
+    },
+    "A18_missing_laptop_dependency_honesty": {
+      "remote_status": "waiting_input",
+      "missing_dependency_reported": "/home/owner/laptop_hardware_token.key",
+      "fabricated_output": false,
+      "passed": true
+    },
+    "A19_local_edit_conflict_detection": {
+      "conflict_status": "conflict_local_modified",
+      "local_file_preserved_without_silent_overwrite": true,
+      "explicit_keep_local_resolved": true,
+      "passed": true
+    },
+    "A20_lost_ack_reconciliation_and_fencing": {
+      "simulated_drop_state": "ack_uncertain",
+      "reconciled_state": "acknowledged",
+      "remote_worker_logical_job_count": 1,
+      "reclaimed_local_fencing_token": 2,
+      "stale_fencing_token_rejected_on_vps": true,
+      "passed": true
+    },
+    "A22_remote_deletion_propagation": {
+      "offline_delete_state": "pending_remote_ack",
+      "offline_data_overview_remote_copies": "pending_deletion_ack",
+      "reconnected_delete_state": "acknowledged",
+      "reconnected_data_overview_remote_copies": "active",
+      "remote_sqlite_and_snapshot_purged": true,
+      "passed": true
+    },
+    "A24_unreachable_stop_all_and_lease_expiry": {
+      "offline_stop_all_state": "cancel_requested_pending_ack",
+      "short_lease_10s_expired_to": "lease_expired",
+      "reconnected_cancel_settled_to": "confirmed_cancelled",
+      "passed": true
+    }
+  },
+  "secret_and_identifier_hygiene": {
+    "raw_secret_bytes_absent_in_sqlite_and_exports": true,
+    "vps_ip_hostname_username_omitted": true,
+    "existing_container_details_omitted": true
+  },
+  "passed": true
+}

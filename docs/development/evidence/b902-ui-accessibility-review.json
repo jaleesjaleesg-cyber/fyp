@@ -1,0 +1,146 @@
+{
+  "task": "B902",
+  "resolved_findings": [
+    "FLG-006",
+    "FLG-011",
+    "FLG-036",
+    "FLG-038"
+  ],
+  "resolved_ideas": [
+    "IDEA-005",
+    "IDEA-006"
+  ],
+  "wcag_aa_minimum_ratio": 4.5,
+  "minimum_observed_contrast_ratio": 5.48,
+  "evaluated_color_pairs": [
+    {
+      "pair": "body_text_on_canvas",
+      "foreground": "#242721",
+      "background": "#f4f3ee",
+      "contrast_ratio": 13.63
+    },
+    {
+      "pair": "body_text_on_sidebar",
+      "foreground": "#242721",
+      "background": "#eceee7",
+      "contrast_ratio": 12.94
+    },
+    {
+      "pair": "muted_text_on_canvas",
+      "foreground": "#4d5747",
+      "background": "#f4f3ee",
+      "contrast_ratio": 6.82
+    },
+    {
+      "pair": "muted_text_on_sidebar",
+      "foreground": "#4d5747",
+      "background": "#eceee7",
+      "contrast_ratio": 6.48
+    },
+    {
+      "pair": "muted_text_on_panel",
+      "foreground": "#4d5747",
+      "background": "#eef0e8",
+      "contrast_ratio": 6.59
+    },
+    {
+      "pair": "section_label_on_sidebar",
+      "foreground": "#4f584a",
+      "background": "#eceee7",
+      "contrast_ratio": 6.35
+    },
+    {
+      "pair": "kicker_on_canvas",
+      "foreground": "#4a5e44",
+      "background": "#f4f3ee",
+      "contrast_ratio": 6.35
+    },
+    {
+      "pair": "selected_nav_on_pill",
+      "foreground": "#304b37",
+      "background": "#dde2d6",
+      "contrast_ratio": 7.28
+    },
+    {
+      "pair": "primary_button",
+      "foreground": "#ffffff",
+      "background": "#344b3d",
+      "contrast_ratio": 9.46
+    },
+    {
+      "pair": "secondary_button_on_canvas",
+      "foreground": "#40563c",
+      "background": "#f4f3ee",
+      "contrast_ratio": 7.23
+    },
+    {
+      "pair": "text_button_on_canvas",
+      "foreground": "#6c5141",
+      "background": "#f4f3ee",
+      "contrast_ratio": 6.54
+    },
+    {
+      "pair": "error_alert",
+      "foreground": "#85412d",
+      "background": "#f0e6de",
+      "contrast_ratio": 6.12
+    },
+    {
+      "pair": "pill_succeeded",
+      "foreground": "#2f6640",
+      "background": "#dfeadf",
+      "contrast_ratio": 5.48
+    },
+    {
+      "pair": "pill_running",
+      "foreground": "#5e4f1e",
+      "background": "#f1ead2",
+      "contrast_ratio": 6.67
+    },
+    {
+      "pair": "pill_needs_approval",
+      "foreground": "#5f4515",
+      "background": "#f1ead2",
+      "contrast_ratio": 7.43
+    },
+    {
+      "pair": "pill_failed",
+      "foreground": "#85412d",
+      "background": "#f3e3dc",
+      "contrast_ratio": 6.03
+    },
+    {
+      "pair": "status_chip_ok",
+      "foreground": "#275234",
+      "background": "#dfeadf",
+      "contrast_ratio": 7.24
+    },
+    {
+      "pair": "status_chip_attention",
+      "foreground": "#85412d",
+      "background": "#f3e3dc",
+      "contrast_ratio": 6.03
+    }
+  ],
+  "landmarks_verified": {
+    "skip_link": true,
+    "workspace_nav": true,
+    "main_region": true,
+    "global_status_strip": true,
+    "narrow_viewport_nav_accessible": true
+  },
+  "disclosures_verified": {
+    "onboarding_default_learning_disclosure": true,
+    "plain_export_privacy_notice_and_passphrase_encryption": true,
+    "safe_markdown_link_scheme_redaction": true,
+    "no_dangerously_set_inner_html": true
+  },
+  "troubleshooting_playbooks": [
+    "local-engine",
+    "privacy-mode",
+    "linux-sandbox",
+    "external-providers",
+    "cloud-workers"
+  ],
+  "passed": true
+}

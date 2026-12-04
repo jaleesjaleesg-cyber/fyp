@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "reviewed_at": "2026-11-09",
+  "note": "Reviewed official variants pinned to immutable manifests. A changed upstream tag is reported, never installed automatically.",
+  "entries": [
+    {
+      "id": "qwen3-0.6b",
+      "name": "qwen3:0.6b",
+      "family": "Qwen3",
+      "parameters": "0.6B",
+      "quantization": "Q4_K_M",
+      "format": "gguf (registry data bundle; no registry application required)",
+      "source": {
+        "kind": "ollama_library",
+        "repository": "qwen3",
+        "tag": "0.6b",
+        "page": "https://ollama.com/library/qwen3:0.6b"
+      },
+      "manifest_sha256": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+      "download_bytes": 522653767,
+      "memory_bytes": 1245296926,
+      "license": "Apache-2.0",
+      "capabilities": [
+        "chat"
+      ],
+      "qualification": {
+        "answer_check": "not yet qualified on native backend",
+        "tool_calls": "readiness check passed (native Qwen3 JSON format, B401); task-level tool quality not qualified (failed M0 tool task)"
+      },
+      "summary": "Small Qwen3 download for limited memory. Native task quality and tool use are not qualified.",
+      "historical_qualification": {
+        "answer_check": "passed (M0, B201)",
+        "tool_calls": "failed (M0)"
+      }
+    },
+    {
+      "id": "qwen3-1.7b",
+      "name": "qwen3:1.7b",
+      "family": "Qwen3",
+      "parameters": "1.7B",
+      "quantization": "Q4_K_M",
+      "format": "gguf (registry data bundle; no registry application required)",
+      "source": {
+        "kind": "ollama_library",
+        "repository": "qwen3",
+        "tag": "1.7b",
+        "page": "https://ollama.com/library/qwen3:1.7b"
+      },
+      "manifest_sha256": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+      "download_bytes": 1359293444,
+      "memory_bytes": 2207432555,
+      "license": "Apache-2.0",
+      "capabilities": [
+        "chat"
+      ],
+      "qualification": {
+        "answer_check": "passed (native CPU conversation, recall and cancellation)",
+        "tool_calls": "readiness check and a real read-only chat tool use passed (native Qwen3 JSON format, B401); broader task quality not qualified"
+      },
+      "summary": "CPU profile used in native conversation, recall and cancellation tests. Task quality still depends on the model and prompt.",
+      "historical_qualification": {
+        "answer_check": "passed (M0, B201, B203)",
+        "tool_calls": "passed (M0)"
+      }
+    },
+    {
+      "id": "qwen3-4b",
+      "name": "qwen3:4b",
+      "family": "Qwen3",
+      "parameters": "4B",
+      "quantization": "Q4_K_M",
+      "format": "gguf (registry data bundle; no registry application required)",
+      "source": {
+        "kind": "ollama_library",
+        "repository": "qwen3",
+        "tag": "4b",
+        "page": "https://ollama.com/library/qwen3:4b"
+      },
+      "manifest_sha256": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+      "download_bytes": 2497293931,
+      "memory_bytes": 3516133115,
+      "license": "Apache-2.0",
+      "capabilities": [
+        "chat"
+      ],
+      "qualification": {
+        "answer_check": "not yet qualified on native backend",
+        "tool_calls": "format supported (Qwen3 JSON); checked when the model loads; not yet qualified"
+      },
+      "summary": "Larger Qwen3 variant. Metadata is available; this native backend/model combination is not yet qualified.",
+      "historical_qualification": {
+        "answer_check": "not yet qualified",
+        "tool_calls": "not yet qualified"
+      }
+    },
+    {
+      "id": "qwen3-8b",
+      "name": "qwen3:8b",
+      "family": "Qwen3",
+      "parameters": "8B",
+      "quantization": "Q4_K_M",
+      "format": "gguf (registry data bundle; no registry application required)",
+      "source": {
+        "kind": "ollama_library",
+        "repository": "qwen3",
+        "tag": "8b",
+        "page": "https://ollama.com/library/qwen3:8b"
+      },
+      "manifest_sha256": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "download_bytes": 5225388164,
+      "memory_bytes": 6653441482,
+      "license": "Apache-2.0",
+      "capabilities": [
+        "chat"
+      ],
+      "qualification": {
+        "answer_check": "not yet qualified on native backend",
+        "tool_calls": "format supported (Qwen3 JSON); checked when the model loads; not yet qualified"
+      },
+      "summary": "Larger download and memory requirements. This native backend/model combination is not yet qualified.",
+      "historical_qualification": {
+        "answer_check": "not yet qualified",
+        "tool_calls": "not yet qualified"
+      }
+    },
+    {
+      "id": "qwen3-coder-next-q4",
+      "name": "qwen3-coder-next:q4_K_M",
+      "family": "Qwen3-Coder-Next",
+      "parameters": "80B total / 3B active",
+      "quantization": "Q4_K_M",
+      "format": "gguf (registry data bundle; no registry application required)",
+      "source": {
+        "kind": "ollama_library",
+        "repository": "qwen3-coder-next",
+        "tag": "q4_K_M",
+        "page": "https://ollama.com/library/qwen3-coder-next:q4_K_M"
+      },
+      "manifest_sha256": "ca06e9e4087c714d44355bf954099187890e63084b4a632b8e9956c4b9492074",
+      "download_bytes": 51741611823,
+      "memory_bytes": 57452643917,
+      "license": "Apache-2.0",
+      "capabilities": [
+        "chat"
+      ],
+      "qualification": {
+        "answer_check": "passed (native Blackwell CUDA, 16384-token allocation, conversation/recall/cancel)",
+        "tool_calls": "passed bounded synthetic XML-tool experiment; product readiness check runs when the model loads (B401)"
+      },
+      "summary": "Large coding model. Q4 native NVIDIA profile tested; hardware allocation is checked when loading. Full context length and task quality are not guaranteed."
+    },
+    {
+      "id": "qwen3-coder-next-q8",
+      "name": "qwen3-coder-next:q8_0",
+      "family": "Qwen3-Coder-Next",
+      "parameters": "80B total / 3B active",
+      "quantization": "Q8_0",
+      "format": "gguf (registry data bundle; no registry application required)",
+      "source": {
+        "kind": "ollama_library",
+        "repository": "qwen3-coder-next",
+        "tag": "q8_0",
+        "page": "https://ollama.com/library/qwen3-coder-next:q8_0"
+      },
+      "manifest_sha256": "3f68e12b44eea7c1f464501436bbbe67a8234bf2694efc1d7407ab3df73251b6",
+      "download_bytes": 84812676525,
+      "memory_bytes": 93830815089,
+      "license": "Apache-2.0",
+      "capabilities": [
+        "chat"
+      ],
+      "qualification": {
+        "answer_check": "not yet qualified on native backend",
+        "tool_calls": "not yet qualified"
+      },
+      "summary": "Higher-precision quantization of the same family; download/import supported, native memory and task qualification pending."
+    }
+  ]
+}

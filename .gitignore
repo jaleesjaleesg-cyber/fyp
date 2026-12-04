@@ -1,0 +1,22 @@
+# Private experiment dependencies, runtime binaries, models, and caches.
+.local/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+*.egg-info/
+apps/desktop/src-tauri/gen/
+experiments/packaging/desktop/gen/
+
+# Shared coordination lock has no durable task data.
+.agent.lock
+.agent.tmp.*
+.session.tmp.*
+.progress_tracker.tmp.*
+
+# Credentials must never be added to source control.
+.env
+.env.*
+!.env.example

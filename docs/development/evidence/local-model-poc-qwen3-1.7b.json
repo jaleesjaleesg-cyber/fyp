@@ -1,0 +1,216 @@
+{
+  "started_at_utc": "2026-11-08T16:47:21.868373Z",
+  "model": "qwen3:1.7b",
+  "openjarvis_revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+  "scope": "Synthetic fixture only; loopback-only experimental worker",
+  "model_calls": [
+    {
+      "seconds": 3.916,
+      "response": {
+        "content": "LOCAL_MODEL_OK",
+        "usage": {
+          "prompt_tokens": 26,
+          "prompt_tokens_evaluated": 26,
+          "completion_tokens": 4,
+          "total_tokens": 30
+        },
+        "model": "qwen3:1.7b",
+        "finish_reason": "stop",
+        "ttft": 0.777306,
+        "engine_timing": {
+          "total_duration": 3914225998,
+          "load_duration": 2566481213,
+          "prompt_eval_duration": 777306000,
+          "eval_duration": 568204000
+        }
+      }
+    },
+    {
+      "seconds": 6.886,
+      "response": {
+        "content": "",
+        "usage": {
+          "prompt_tokens": 226,
+          "prompt_tokens_evaluated": 226,
+          "completion_tokens": 34,
+          "total_tokens": 260
+        },
+        "model": "qwen3:1.7b",
+        "finish_reason": "stop",
+        "ttft": 2.051018,
+        "engine_timing": {
+          "total_duration": 6884747192,
+          "load_duration": 1857797,
+          "prompt_eval_duration": 2051018000,
+          "eval_duration": 4826447000
+        },
+        "tool_calls": [
+          {
+            "id": "call_qb7l5itu",
+            "name": "file_read",
+            "arguments": "{\"path\": \"/home/goraya/Desktop/fyp/.local/m0/fixture/sample.txt\"}"
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.406,
+      "response": {
+        "content": "FYP_READ_07dbd247cc3b49d8",
+        "usage": {
+          "prompt_tokens": 291,
+          "prompt_tokens_evaluated": 291,
+          "completion_tokens": 19,
+          "total_tokens": 310
+        },
+        "model": "qwen3:1.7b",
+        "finish_reason": "stop",
+        "ttft": 0.841533,
+        "engine_timing": {
+          "total_duration": 3404244513,
+          "load_duration": 1716228,
+          "prompt_eval_duration": 841533000,
+          "eval_duration": 2553735000
+        }
+      }
+    }
+  ],
+  "http_calls": [
+    {
+      "path": "/api/chat",
+      "status": 200,
+      "tools_present": false
+    },
+    {
+      "path": "/api/chat",
+      "status": 200,
+      "tools_present": true
+    },
+    {
+      "path": "/api/chat",
+      "status": 200,
+      "tools_present": true
+    }
+  ],
+  "test_script_sha256": "da8079b6eb7b61982c07b9bc146f346f4d365b1a1e1715833734b0b5b059e376",
+  "configuration": {
+    "num_ctx": 2048,
+    "num_gpu": 0,
+    "temperature": 0,
+    "max_agent_turns": 4
+  },
+  "external_connect_errno": 101,
+  "runtime": {
+    "version": "0.40.15"
+  },
+  "plain_generation": "LOCAL_MODEL_OK",
+  "outside_directory_denied": true,
+  "native_function_calling": {
+    "content": "FYP_READ_07dbd247cc3b49d8",
+    "tools": [
+      {
+        "name": "file_read",
+        "success": true,
+        "content": "marker=FYP_READ_07dbd247cc3b49d8\n"
+      }
+    ]
+  },
+  "selected_agent_mode": "function_calling",
+  "agent_seconds": 10.307,
+  "agent": {
+    "content": "FYP_READ_07dbd247cc3b49d8",
+    "turns": 2,
+    "tools": [
+      {
+        "name": "file_read",
+        "success": true,
+        "content": "marker=FYP_READ_07dbd247cc3b49d8\n"
+      }
+    ],
+    "metadata": {
+      "prompt_tokens": 517,
+      "completion_tokens": 53,
+      "total_tokens": 570
+    }
+  },
+  "loaded_models": {
+    "models": [
+      {
+        "name": "qwen3:1.7b",
+        "model": "qwen3:1.7b",
+        "size": 1649651219,
+        "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "2.0B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-08T21:52:36.326965109+05:00",
+        "size_vram": 0,
+        "context_length": 2048,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "installed_models": {
+    "models": [
+      {
+        "name": "qwen3:1.7b",
+        "model": "qwen3:1.7b",
+        "modified_at": "2026-11-08T21:47:13.975118202+05:00",
+        "size": 1359293444,
+        "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "2.0B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 40960,
+          "embedding_length": 2048,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ]
+      },
+      {
+        "name": "qwen3:0.6b",
+        "model": "qwen3:0.6b",
+        "modified_at": "2026-11-08T21:28:49.260097931+05:00",
+        "size": 522653767,
+        "digest": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "751.63M",
+          "quantization_level": "Q4_K_M",
+          "context_length": 40960,
+          "embedding_length": 1024,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ]
+      }
+    ]
+  },
+  "passed": true,
+  "finished_at_utc": "2026-11-08T16:47:36.446370Z"
+}

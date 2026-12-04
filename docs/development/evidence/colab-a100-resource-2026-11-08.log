@@ -1,0 +1,70 @@
+
+[colab] A new version of Colab CLI is available: 0.7.5 (current: 0.7.4)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Creating session 'fyp-m0-a100-20261108'...
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /home/goraya/.local/share/uv/tools/google-colab-cli/lib64/python3.14/site-pa │
+│ ckages/colab_cli/commands/run.py:309 in run_command                          │
+│                                                                              │
+│   306 │                                                                      │
+│   307 │   typer.echo(f"[colab] Creating session '{name}'...", err=True)      │
+│   308 │   try:                                                               │
+│ ❱ 309 │   │   res = state.client.assign(                                     │
+│   310 │   │   │   uuid.uuid4(), variant=variant, accelerator=accelerator,    │
+│       shape=shape                                                            │
+│   311 │   │   )                                                              │
+│   312 │   except TooManyAssignmentsError:                                    │
+│                                                                              │
+│ /home/goraya/.local/share/uv/tools/google-colab-cli/lib64/python3.14/site-pa │
+│ ckages/colab_cli/client.py:285 in assign                                     │
+│                                                                              │
+│   282 │   │   except ColabRequestError as e:                                 │
+│   283 │   │   │   if get_status_code(e) == 412:                              │
+│   284 │   │   │   │   raise TooManyAssignmentsError(str(e))                  │
+│ ❱ 285 │   │   │   raise e                                                    │
+│   286 │   │                                                                  │
+│   287 │   │   return res                                                     │
+│   288                                                                        │
+│                                                                              │
+│ /home/goraya/.local/share/uv/tools/google-colab-cli/lib64/python3.14/site-pa │
+│ ckages/colab_cli/client.py:279 in assign                                     │
+│                                                                              │
+│   276 │   │   │   return assignment                                          │
+│   277 │   │                                                                  │
+│   278 │   │   try:                                                           │
+│ ❱ 279 │   │   │   res = self._post_assignment(                               │
+│   280 │   │   │   │   notebook_hash, assignment.token, variant, accelerator, │
+│       shape                                                                  │
+│   281 │   │   │   )                                                          │
+│   282 │   │   except ColabRequestError as e:                                 │
+│                                                                              │
+│ /home/goraya/.local/share/uv/tools/google-colab-cli/lib64/python3.14/site-pa │
+│ ckages/colab_cli/client.py:329 in _post_assignment                           │
+│                                                                              │
+│   326 │   ) -> PostAssignmentResponse:                                       │
+│   327 │   │   url = self._build_assign_url(notebook_hash, variant,           │
+│       accelerator, shape)                                                    │
+│   328 │   │   headers = {COLAB_XSRF_TOKEN_HEADER["key"]: xsrf_token}         │
+│ ❱ 329 │   │   return self._issue_request(                                    │
+│   330 │   │   │   url, method="POST", headers=headers,                       │
+│       schema=PostAssignmentResponse                                          │
+│   331 │   │   )                                                              │
+│   332                                                                        │
+│                                                                              │
+│ /home/goraya/.local/share/uv/tools/google-colab-cli/lib64/python3.14/site-pa │
+│ ckages/colab_cli/client.py:229 in _issue_request                             │
+│                                                                              │
+│   226 │   │   self.logger.debug(f"Response Headers: {response.headers}")     │
+│   227 │   │   self.logger.debug(f"Response Body: {response.text}")           │
+│   228 │   │   if not response.ok:                                            │
+│ ❱ 229 │   │   │   raise ColabRequestError(                                   │
+│   230 │   │   │   │   f"Failed to issue request {method} {endpoint}:         │
+│       {response.reason}",                                                    │
+│   231 │   │   │   │   request=response.request,                              │
+│   232 │   │   │   │   response=response,                                     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+ColabRequestError: Failed to issue request POST 
+https://colab.research.google.com/tun/m/assign?nbh=0148d619_acea_45ea_87e9_2e678
+b56a409........&variant=GPU&accelerator=A100&shape=hm: Service Unavailable

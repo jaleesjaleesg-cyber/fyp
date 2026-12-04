@@ -1,0 +1,124 @@
+{
+  "verified_at_utc": "2026-11-15T02:02:00Z",
+  "run_id": "run_20261114T224845Z_antigravity_b903",
+  "milestone": "M9",
+  "tasks_completed": [
+    "B903"
+  ],
+  "schema_version": 19,
+  "source_epoch_utc": 1794700800,
+  "reproducible_artifacts": {
+    "preview_archive": {
+      "path": ".local/product/personal-assistant-preview-linux-x86_64.tar.gz",
+      "sha256": "8947a6f1d3390922e6e22911a23e8025713d6d8604ce6ac59d185bf45ba08d61",
+      "bytes": 33827068,
+      "verified_files": 58
+    },
+    "installer_archive": {
+      "path": ".local/product/personal-assistant-installer-linux-x86_64.tar.gz",
+      "sha256": "41b5943c296ba03afb1faa382d416997bea50e98f27e052d0ffe8bcea3de9311",
+      "second_build_sha256": "41b5943c296ba03afb1faa382d416997bea50e98f27e052d0ffe8bcea3de9311",
+      "reproducible_verified": true,
+      "bytes": 33842942,
+      "release_id": "0.1.0",
+      "payload_build_manifest_sha256": "d8252c9ba3d924f626028e4ca05fd0aaccf83912bcb6941cf57a5331c5fa004f"
+    },
+    "native_worker": {
+      "backend_revision": "7d7f0287530bc8981690f361d8c1627dbae1c99a",
+      "fyp_inference_sha256": "6d7899c8b187562cf6fb0e49866cd8eec490d766577b1ccde022201fc5d21d7d",
+      "publication_method": "renameat2_exchange",
+      "dir_fd_snapshot_isolation": true
+    }
+  },
+  "manifests_and_abi": {
+    "dependency_manifest": "docs/development/evidence/b903-dependency-manifest.json",
+    "model_manifest": "docs/development/evidence/b903-model-manifest.json",
+    "third_party_notices": "docs/product/THIRD_PARTY_NOTICES.md",
+    "python_packages": 35,
+    "frontend_packages": 81,
+    "rust_crates": 450,
+    "vendored_components": 4,
+    "catalog_models": 6,
+    "artifact_glibc_floor": "2.43",
+    "binary_glibc_floors": {
+      "fyp_desktop": "2.39",
+      "fyp_supervisor": "2.14",
+      "libpython3_11": "2.17",
+      "fyp_inference": "2.43"
+    },
+    "libgcc_s_excluded": true,
+    "min_firefox_major": 128,
+    "host_firefox_verified": "156.0",
+    "host_bubblewrap_verified": "0.12.0"
+  },
+  "installer_lifecycle_verification": {
+    "rootless_posix_sh": true,
+    "dev_toolchains_required_on_target": false,
+    "background_service_auto_enabled": false,
+    "pre_upgrade_sqlite_backup_mode": "0600",
+    "a23_schema_downgrade_refused_fail_closed": true,
+    "a23_restore_backup_rollback_verified": true,
+    "uninstall_preserves_user_data_by_default": true,
+    "uninstall_purge_data_removes_profile": true,
+    "flg028_live_worker_etxtbsy_regression_passed": true,
+    "flg093_concurrent_dir_fd_tight_loop_swaps": 40,
+    "flg093_concurrent_verify_errors": 0
+  },
+  "test_suites": {
+    "reuse_boundaries": {
+      "production_python_files": 37,
+      "findings": 0,
+      "passed": true
+    },
+    "contracts_parity": {
+      "passed": true
+    },
+    "foundation_pytest": {
+      "passed": 524,
+      "skipped": 5,
+      "failed": 0
+    },
+    "b903_focused_pytest": {
+      "passed": 4,
+      "failed": 0
+    },
+    "frontend_node_tests": {
+      "passed": 30,
+      "failed": 0
+    },
+    "m0_regressions": {
+      "passed": 32,
+      "failed": 0
+    },
+    "rust_tauri_bridge_tests": {
+      "passed": 5,
+      "failed": 0
+    },
+    "packaged_smoke_no_model": {
+      "evidence": "docs/development/evidence/m9-b903-desktop-smoke-no-model.json",
+      "passed": true
+    },
+    "packaged_smoke_from_installer_with_qwen3_1_7b": {
+      "evidence": "docs/development/evidence/m9-b903-installer-smoke.json",
+      "from_installer": true,
+      "runtime_probe_seconds": 4.175,
+      "tool_probe_seconds": 4.671,
+      "chat_reply_seconds": 11.327,
+      "passed": true
+    },
+    "fresh_source_check": {
+      "evidence": "docs/development/evidence/fresh-source-check.json",
+      "foundation_passed": 507,
+      "foundation_skipped": 22,
+      "frontend_passed": 30,
+      "m0_passed": 32,
+      "passed": true
+    }
+  },
+  "flags_resolved": [
+    "FLG-020",
+    "FLG-028",
+    "FLG-048",
+    "FLG-093"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "scope": "Documentation/workflow consistency only; no new runtime or full-app audit",
+  "files": [
+    ".agent",
+    ".agents",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "GEMINI.md",
+    ".flagged",
+    ".owner_random_ideas",
+    ".progress_tracker",
+    ".session",
+    "README.md",
+    "docs/product/README.md",
+    "docs/product/DEVELOPMENT_PLAN.md",
+    "docs/product/DEVELOPMENT_BACKLOG.md",
+    "docs/product/followups/README.md",
+    "docs/development/DEVELOPMENT.md"
+  ],
+  "local_links_checked": 196,
+  "missing_links": [],
+  "canonical_audit_preserved": true,
+  "core_backlog_tasks_unchanged": 49,
+  "B304_remains_ready": true,
+  "runtime_source_and_preview_match_B303": true,
+  "new_findings": {
+    "FLG-030": "Resolved: explicit end-of-turn review gate",
+    "FLG-031": "Resolved: stale entry documentation status"
+  },
+  "owner_idea": "IDEA-004 Done",
+  "mandatory_review_present": true,
+  "new_anchor_targets_valid": true,
+  "validation_limit": "Existing historic finding body formats retained; structured heading validation applied to new entries."
+}

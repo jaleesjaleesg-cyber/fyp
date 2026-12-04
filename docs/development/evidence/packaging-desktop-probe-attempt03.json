@@ -1,0 +1,15 @@
+{
+  "started_at_utc": "2026-11-08T19:56:07.515219+00:00",
+  "archive_sha256": "449ba67873a84359fbf494864f0c4b56a9774d9ebe8075d350d5aa4fc4eb1f0a",
+  "verified_bundle_files": 5,
+  "scope": "Disposable Tauri/frozen-Python/native retrieval probe",
+  "exit_code": 101,
+  "isolation": {
+    "external_connect_errno": 101,
+    "source_visible": false,
+    "development_python_visible": false
+  },
+  "desktop": null,
+  "passed": false,
+  "finished_at_utc": "2026-11-08T19:56:07.948176+00:00"
+}

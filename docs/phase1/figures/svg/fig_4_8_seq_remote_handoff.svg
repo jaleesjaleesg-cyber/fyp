@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="885" height="572" viewBox="0 0 885 572">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3b4754"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#3b4754" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-white" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b5941"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8a5a18"/>
+    </marker>
+    <marker id="arrow-crimson" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8c3329"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="885" height="572" fill="#ffffff"/>
+<rect x="10" y="10" width="865" height="552" rx="8" fill="#ffffff" stroke="#cbd5e0"/>
+<text x="442.5" y="34.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="442.5" dy="0">Sequence Diagram: Remote Worker Handoff, Laptop-Off Execution, Fencing &amp; Conflict Sync</tspan></text>
+<rect x="39.0" y="46" width="147" height="42" rx="5" fill="#edf3f9" stroke="#1d3557" stroke-width="1.5"/>
+<text x="112.5" y="69.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="112.5" dy="0">User / UI</tspan></text>
+<text x="112.5" y="82.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="112.5" dy="0">Workers / Agents</tspan></text>
+<line x1="112.5" y1="88.0" x2="112.5" y2="540.0" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="5,4"/>
+<rect x="204.0" y="46" width="147" height="42" rx="5" fill="#edf3f9" stroke="#1d3557" stroke-width="1.5"/>
+<text x="277.5" y="69.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="277.5" dy="0">Workers Service</tspan></text>
+<text x="277.5" y="82.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="277.5" dy="0">workers.py</tspan></text>
+<line x1="277.5" y1="88.0" x2="277.5" y2="540.0" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="5,4"/>
+<rect x="369.0" y="46" width="147" height="42" rx="5" fill="#ebf3ee" stroke="#2b5941" stroke-width="1.5"/>
+<text x="442.5" y="69.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#2b5941" text-anchor="middle"><tspan x="442.5" dy="0">Canonical Store</tspan></text>
+<text x="442.5" y="82.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="442.5" dy="0">SQLite v19</tspan></text>
+<line x1="442.5" y1="88.0" x2="442.5" y2="540.0" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="5,4"/>
+<rect x="534.0" y="46" width="147" height="42" rx="5" fill="#ebf3ee" stroke="#2b5941" stroke-width="1.5"/>
+<text x="607.5" y="69.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#2b5941" text-anchor="middle"><tspan x="607.5" dy="0">Pinned SSH/TLS</tspan></text>
+<text x="607.5" y="82.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="607.5" dy="0">fyp.worker.v1</tspan></text>
+<line x1="607.5" y1="88.0" x2="607.5" y2="540.0" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="5,4"/>
+<rect x="699.0" y="46" width="147" height="42" rx="5" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.5"/>
+<text x="772.5" y="69.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="772.5" dy="0">Remote Daemon</tspan></text>
+<text x="772.5" y="82.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="772.5" dy="0">worker_daemon.py</tspan></text>
+<line x1="772.5" y1="88.0" x2="772.5" y2="540.0" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="112.5" y1="116.0" x2="277.5" y2="116.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="38.4" y="98.2" width="313.2" height="15.5" rx="3" fill="#ffffff"/><text x="195.0" y="109.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">1. /agent move &lt;name&gt; --target ubuntu-vps (or UI Handoff)</text>
+<path d="M 277.5 154.0 L 313.5 154.0 L 313.5 172.0 L 277.5 172.0" fill="none" stroke="#1d3557" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="319.5" y="166.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.8" fill="#1a202c" text-anchor="start">2. pre-validate strict_local, enrollment, DMI &amp; R12 classes</text>
+<line x1="277.5" y1="192.0" x2="442.5" y2="192.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="179.4" y="174.2" width="361.1" height="15.5" rx="3" fill="#ffffff"/><text x="360.0" y="185.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">3. stage approved snapshot (no .session/secrets) + fencing_token++</text>
+<line x1="277.5" y1="230.0" x2="607.5" y2="230.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="275.2" y="212.2" width="334.5" height="15.5" rx="3" fill="#ffffff"/><text x="442.5" y="223.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">4. mutual HMAC-SHA256 dispatch(snapshot_sha256, lease, fence)</text>
+<line x1="607.5" y1="268.0" x2="772.5" y2="268.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="525.4" y="250.2" width="329.2" height="15.5" rx="3" fill="#ffffff"/><text x="690.0" y="261.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">5. verify HMAC, store snapshot &amp; persist durable worker_jobs</text>
+<line x1="772.5" y1="306.0" x2="277.5" y2="306.0" stroke="#2b5941" stroke-width="1.35" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+<rect x="373.7" y="288.2" width="302.6" height="15.5" rx="3" fill="#ffffff"/><text x="525.0" y="299.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#2b5941" text-anchor="middle">6. durable worker_ack -&gt; mark ownership = remote_worker</text>
+<rect x="57.5" y="332.0" width="770.0" height="24" rx="4" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1"/>
+<text x="442.5" y="347.3" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="442.5" dy="0">LAPTOP POWERED OFF — Remote daemon executes wakeups independently</tspan></text>
+<line x1="112.5" y1="382.0" x2="277.5" y2="382.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="27.7" y="364.2" width="334.5" height="15.5" rx="3" fill="#ffffff"/><text x="195.0" y="375.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">8. laptop reconnects -&gt; /remote sync (cursor-based resumable)</text>
+<line x1="277.5" y1="420.0" x2="772.5" y2="420.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="360.4" y="402.2" width="329.2" height="15.5" rx="3" fill="#ffffff"/><text x="525.0" y="413.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">9. fetch new events, SHA-256 verified artifacts &amp; changesets</text>
+<line x1="772.5" y1="458.0" x2="277.5" y2="458.0" stroke="#2b5941" stroke-width="1.35" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+<rect x="352.4" y="440.2" width="345.2" height="15.5" rx="3" fill="#ffffff"/><text x="525.0" y="451.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#2b5941" text-anchor="middle">10. detect local edits -&gt; hold as conflict_local_modified (A19)</text>
+<line x1="277.5" y1="496.0" x2="112.5" y2="496.0" stroke="#2b5941" stroke-width="1.35" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+<rect x="11.8" y="478.2" width="366.4" height="15.5" rx="3" fill="#ffffff"/><text x="195.0" y="489.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#2b5941" text-anchor="middle">11. owner resolves keep_local / apply_remote; zero silent overwrite</text></svg>

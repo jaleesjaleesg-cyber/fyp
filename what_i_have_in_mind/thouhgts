@@ -1,0 +1,8 @@
+a personal ai assistant on your system with out of box support for running locl ai models not like running olama server and getting api and conifuging everything out of box
+it should be personla in context of 1) it runs loccaly if yu want it to not reaching external servers 
+2) it knows you builds context of you similar to claude but also keep notes about each sesseion in each directory so it can trace everything back if it needs to every folder should have a .session file timestamped an what was done in this folder the hierachies would be figured out thats your job how we manage the hierachy how much info is needed in .session and wather we keep a seprate record in detail with a an idenfiable number we can view in detail or whatever 
+we need the capabiliteis of ollama to host models the capabilites of openclaw to be a personal assistant and the capabilities of deepseek harness to be customizable and visible and raw if somone needs it to 
+we also need to implement some of the features we disscussed in our orignal documents 
+we might also need to design the whole system keeping the need for intelligence in mind if something needs a bigger model and is not a voilation of privacy as set by customer it can call external close source models maybe ads something like dots in the system too which can be manaully launched the use external model will also be mnaullay launched with a command
+it should also be designed while keeping in mind the cloud if the user has its own vps or something like google or microsoft cloud he can leverage that too by a manula command in prommpt if he know his system wont be powered on at all time 
+ 

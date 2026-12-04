@@ -1,0 +1,53 @@
+{
+  "started_at_utc": "2026-11-12T16:59:09.011809+00:00",
+  "finished_at_utc": "2026-11-12T16:59:21.703133+00:00",
+  "passed": true,
+  "live_vendor_endpoint": true,
+  "provider_kind": "gemini",
+  "endpoint_url": "https://generativelanguage.googleapis.com/v1beta/interactions",
+  "residency_region": "Google global AI Studio endpoint (generativelanguage.googleapis.com)",
+  "billing_tier": "free_quota",
+  "store_remote": false,
+  "credential_backend": "profile_vault_0600",
+  "credential_fingerprint": "04314a10db72a039",
+  "model": "gemini-3.5-flash-lite",
+  "total_live_api_calls": 2,
+  "probe": {
+    "passed": true,
+    "latency_ms": 5718,
+    "input_tokens": 19,
+    "output_tokens": 3,
+    "grants_after_probe": 0
+  },
+  "bounded_turn": {
+    "grant_scope": "turn",
+    "manifest_sha256": "edcc7a9e133678d0b5b1ef52b634e8baa5c3742cd45450d9301cdefbcc31e1f3",
+    "included_allowed_fact": true,
+    "excluded_local_only_fact": true,
+    "reply_status": "complete",
+    "reply_mentions_codename": true,
+    "reply_excerpt": "The M5 verification project codename is AURORA-504 [01a1d0b3-0229-782c-80ff-2b5f1d65b4e9].",
+    "call_status": "succeeded",
+    "http_status": 200,
+    "latency_ms": 6801,
+    "input_tokens": 307,
+    "output_tokens": 51,
+    "thought_tokens": 0,
+    "total_tokens": 358,
+    "estimated_cost_usd": 0.0,
+    "trace_location": "external_provider"
+  },
+  "followup_local_isolation": {
+    "http_status": 409,
+    "stayed_local_no_fallback": true
+  },
+  "secret_hygiene": {
+    "checked_files": [
+      "canonical.sqlite-shm",
+      "canonical.sqlite-wal",
+      "canonical.sqlite",
+      "personal-assistant-export-20261112T165921Z-8fc7b1.json"
+    ],
+    "raw_key_bytes_absent": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "url": "https://example.com/",
+  "status": 200,
+  "title": "Example Domain",
+  "bytes": 577,
+  "sha256": "25ddf2c883e0d1958ea971d279a7e4f0fd446724ee3db7db19dadabd4a62e484",
+  "network": {
+    "destination": "example.com",
+    "contacted": [
+      {
+        "host": "example.com",
+        "address": "104.20.23.154"
+      }
+    ],
+    "redirects": [],
+    "encrypted": true,
+    "profile": "Dedicated reader",
+    "cookies_sent": 0,
+    "files_visible": "none"
+  },
+  "profile": {
+    "name": "Dedicated reader",
+    "cookies": "none",
+    "sign_in": "none",
+    "browser_data": "none",
+    "files": "none",
+    "user_agent": "PersonalAssistantReader/1 (dedicated profile; no cookies; no sign-in)"
+  },
+  "recorded_at": "2026-11-11T02:26:26Z"
+}

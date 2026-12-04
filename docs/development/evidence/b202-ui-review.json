@@ -1,0 +1,37 @@
+{
+  "fixture_replay": true,
+  "native_window": false,
+  "sizes": [
+    {
+      "width": 1100,
+      "documentWidth": 1100,
+      "allInputsLabelled": true
+    },
+    {
+      "width": 760,
+      "documentWidth": 760,
+      "allInputsLabelled": true
+    }
+  ],
+  "operations": [
+    {
+      "operation": "runtime_compute",
+      "payload": {
+        "version": 1,
+        "mode": "cpu",
+        "gpu_layers": -1,
+        "context_tokens": 4096,
+        "device": "auto"
+      }
+    },
+    {
+      "operation": "models_review",
+      "payload": {
+        "repository": "qwen3-coder-next",
+        "tag": "q4_K_M"
+      }
+    }
+  ],
+  "detector_findings": [],
+  "limits": "Recorded-response browser review only; native bridge is verified separately; no full screen-reader/contrast acceptance claimed."
+}

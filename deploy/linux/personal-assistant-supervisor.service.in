@@ -1,0 +1,19 @@
+[Unit]
+Description=Personal Assistant Local Supervisor (Optional User Background Service)
+Documentation=file://@APP_HOME@/current/NOTICES/THIRD_PARTY_NOTICES.md
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=@SUPERVISOR_EXEC@ --state @STATE_DIR@ --background-service
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=15
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+Environment=PATH=/usr/bin:/bin
+Environment=LANG=C.UTF-8
+
+[Install]
+WantedBy=default.target

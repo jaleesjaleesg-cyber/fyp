@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="610" viewBox="0 0 940 610">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3b4754"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#3b4754" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-white" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b5941"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8a5a18"/>
+    </marker>
+    <marker id="arrow-crimson" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8c3329"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="940" height="610" fill="#ffffff"/>
+<rect x="10" y="10" width="920" height="590" rx="8" fill="#ffffff" stroke="#cbd5e0"/>
+<text x="470.0" y="34.2" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="470.0" dy="0">Activity Diagram: Tool Gateway Authorization, Bubblewrap Confinement &amp; Undoable Changeset</tspan></text>
+<circle cx="470" cy="58" r="10" fill="#1d3557"/>
+<line x1="470.0" y1="68.0" x2="470.0" y2="86.0" stroke="#3b4754" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="295.0" y="88.0" width="350.0" height="44.0" rx="14" fill="#edf3f9" stroke="#1d3557" stroke-width="1.5"/>
+<text x="470.0" y="106.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="470.0" dy="0">Receive Tool Call Request (Model Proposal or Owner)</tspan><tspan x="470.0" dy="13.5">Validate Closed JSON Schema &amp; Workspace Boundary</tspan></text>
+<line x1="470.0" y1="132.0" x2="470.0" y2="152.0" stroke="#3b4754" stroke-width="1.4" marker-end="url(#arrow)"/>
+<polygon points="470,152 596,186 470,220 344,186" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.5"/>
+<text x="470.0" y="183.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="470.0" dy="0">Policy &amp; Path</tspan><tspan x="470.0" dy="12.5">Check Passed?</tspan></text>
+<line x1="596.0" y1="186.0" x2="680.0" y2="186.0" stroke="#8c3329" stroke-width="1.4" marker-end="url(#arrow-crimson)"/>
+<rect x="615.0" y="166.2" width="41.9" height="15.5" rx="3" fill="#ffffff"/><text x="636.0" y="177.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#8c3329" text-anchor="middle">Denied</text>
+<rect x="683.0" y="160.0" width="224.0" height="52.0" rx="14" fill="#faeae8" stroke="#8c3329" stroke-width="1.5"/>
+<text x="795.0" y="182.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="795.0" dy="0">Record tool.denied Event</tspan><tspan x="795.0" dy="13.5">&amp; Return Structured Denial</tspan></text>
+<line x1="470.0" y1="220.0" x2="470.0" y2="246.0" stroke="#2b5941" stroke-width="1.4" marker-end="url(#arrow-sage)"/>
+<rect x="472.4" y="224.2" width="47.2" height="15.5" rx="3" fill="#ffffff"/><text x="496.0" y="235.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#2b5941" text-anchor="middle">Allowed</text>
+<polygon points="470,246 604,282 470,318 336,282" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.5"/>
+<text x="470.0" y="279.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="470.0" dy="0">Mutating Tool</tspan><tspan x="470.0" dy="12.5">(Write / Shell / Press)?</tspan></text>
+<line x1="336.0" y1="282.0" x2="260.0" y2="282.0" stroke="#8a5a18" stroke-width="1.4" marker-end="url(#arrow-amber)"/>
+<rect x="280.0" y="262.2" width="36.0" height="15.5" rx="3" fill="#ffffff"/><text x="298.0" y="273.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#8a5a18" text-anchor="middle">Yes</text>
+<rect x="38.0" y="254.0" width="220.0" height="56.0" rx="14" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.5"/>
+<text x="148.0" y="272.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="148.0" dy="0">Stage Proposed Diff / Cmd</tspan><tspan x="148.0" dy="13.5">Set Status: needs_approval</tspan><tspan x="148.0" dy="13.5">Wait for Owner Decision</tspan></text>
+<line x1="148.0" y1="310.0" x2="148.0" y2="352.0" stroke="#3b4754" stroke-width="1.4" marker-end="url(#arrow)"/>
+<polygon points="148,352 246,386 148,420 50,386" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.5"/>
+<text x="148.0" y="383.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="148.0" dy="0">Owner Approves</tspan><tspan x="148.0" dy="12.5">(Unexpired)?</tspan></text>
+<line x1="148.0" y1="420.0" x2="148.0" y2="472.0" stroke="#8c3329" stroke-width="1.4" marker-end="url(#arrow-crimson)"/>
+<rect x="76.4" y="436.2" width="79.2" height="15.5" rx="3" fill="#ffffff"/><text x="116.0" y="447.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#8c3329" text-anchor="middle">Decline/Stale</text>
+<rect x="41.0" y="476.0" width="214.0" height="52.0" rx="14" fill="#faeae8" stroke="#8c3329" stroke-width="1.5"/>
+<text x="148.0" y="498.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="148.0" dy="0">Mark Declined / Expired</tspan><tspan x="148.0" dy="13.5">Zero Filesystem Changes</tspan></text>
+<path d="M 246.0 386.0 L 316.0 386.0 L 316.0 396.0 L 308.0 396.0" fill="none" stroke="#2b5941" stroke-width="1.4"/>
+<path d="M 246.0 386.0 L 308.0 386.0" fill="none" stroke="#2b5941" stroke-width="1.4" marker-end="url(#arrow-sage)"/>
+<rect x="254.4" y="366.2" width="47.2" height="15.5" rx="3" fill="#ffffff"/><text x="278.0" y="377.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#2b5941" text-anchor="middle">Approve</text>
+<line x1="470.0" y1="318.0" x2="470.0" y2="356.0" stroke="#2b5941" stroke-width="1.4" marker-end="url(#arrow-sage)"/>
+<rect x="473.1" y="328.2" width="57.9" height="15.5" rx="3" fill="#ffffff"/><text x="502.0" y="339.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#2b5941" text-anchor="middle">Read-only</text>
+<rect x="308.0" y="358.0" width="324.0" height="68.0" rx="14" fill="#edf3f9" stroke="#1d3557" stroke-width="1.5"/>
+<text x="470.0" y="382.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="470.0" dy="0">Commit tool_calls Row Before Execution</tspan><tspan x="470.0" dy="13.5">Launch Inside /usr/bin/bwrap --unshare-all</tspan><tspan x="470.0" dy="13.5">(No Net · Cleared Env · --ro-bind .session · Limits)</tspan></text>
+<line x1="470.0" y1="426.0" x2="470.0" y2="456.0" stroke="#3b4754" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="308.0" y="461.0" width="324.0" height="62.0" rx="14" fill="#ebf3ee" stroke="#2b5941" stroke-width="1.5"/>
+<text x="470.0" y="482.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="470.0" dy="0">Record Result / Changeset (before &amp; after SHA-256)</tspan><tspan x="470.0" dy="13.5">Enable Owner Undo · Queue .session Projection</tspan><tspan x="470.0" dy="13.5">Mark Interrupted Writes as &#x27;uncertain&#x27; for Review</tspan></text>
+<line x1="470.0" y1="523.0" x2="470.0" y2="560.0" stroke="#3b4754" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M 795.0 212.0 L 795.0 574.0 L 484.0 574.0" fill="none" stroke="#3b4754" stroke-width="1.4" marker-end="url(#arrow)"/>
+<path d="M 148.0 528.0 L 148.0 574.0 L 456.0 574.0" fill="none" stroke="#3b4754" stroke-width="1.4" marker-end="url(#arrow)"/>
+<circle cx="470" cy="574" r="11" fill="#ffffff" stroke="#1d3557" stroke-width="2"/>
+<circle cx="470" cy="574" r="6" fill="#1d3557"/></svg>

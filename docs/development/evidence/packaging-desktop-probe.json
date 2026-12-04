@@ -1,0 +1,29 @@
+{
+  "started_at_utc": "2026-11-08T19:59:01.759518+00:00",
+  "archive_sha256": "fa7e9c5154d7b9a1afe635d885e18dafe2463dce9a6506c2fe7a7e802190e693",
+  "verified_bundle_files": 5,
+  "scope": "Disposable Tauri/frozen-Python/native retrieval probe",
+  "exit_code": 0,
+  "isolation": {
+    "external_connect_errno": 101,
+    "source_visible": false,
+    "development_python_visible": false
+  },
+  "desktop": {
+    "component": "packaging-probe",
+    "desktop_full_product": false,
+    "frozen": true,
+    "model_loaded": false,
+    "native_delete": true,
+    "native_retrieval": true,
+    "offline_assets_embedded": true,
+    "persistent_runs": 1,
+    "product_server": false,
+    "protocol_version": 1,
+    "python_version": "3.11.15",
+    "sqlite_version": "3.53.1",
+    "webview_ipc_completed": true
+  },
+  "passed": true,
+  "finished_at_utc": "2026-11-08T19:59:06.308142+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "python": "3.11.15",
+  "node": {
+    "version": "24.16.0",
+    "platform": "linux-x64",
+    "archive": "node-v24.16.0-linux-x64.tar.xz",
+    "url": "https://nodejs.org/dist/v24.16.0/node-v24.16.0-linux-x64.tar.xz",
+    "sha256": "d804845d34eddc21dc1092b519d643ef40b1f58ec5dec5c22b1f4bd8fabde6c9",
+    "checksums_source": "https://nodejs.org/dist/v24.16.0/SHASUMS256.txt"
+  },
+  "npm": "11.19.0",
+  "platform_scope": "Linux x86_64 development target"
+}

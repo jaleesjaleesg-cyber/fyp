@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "run": "20261108T172404Z-b328f4",
+  "profile": "smoke-1.7b",
+  "session": "fyp-api-20261108t172404z-b328f4",
+  "started_at_utc": "2026-11-08T17:24:04.049426+00:00",
+  "passed": false,
+  "error": {
+    "type": "RuntimeError",
+    "message": "Worker readiness connection failed; inspect private logs"
+  },
+  "session_stop_exit_code": 0,
+  "finished_at_utc": "2026-11-08T17:24:21.263263+00:00"
+}

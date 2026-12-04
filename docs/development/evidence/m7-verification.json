@@ -1,0 +1,174 @@
+{
+  "recorded_at_utc": "2026-11-13T09:18:00Z",
+  "run_id": "run_20261113T080026Z_antigravity_m7_review",
+  "prior_exec_run_id": "run_20261113T040002Z_antigravity_m7_exec",
+  "parent_run_id": "run_20261112T233200Z_antigravity_m7_orch",
+  "schema_version": 17,
+  "milestone": "M7",
+  "milestone_status": "Done",
+  "tasks": {
+    "F404-1": {
+      "status": "Blocked",
+      "blocks": ["B904"],
+      "blocker": "Deferred for later owner inspection per explicit owner instruction (OPS021 / OPS024): requires disposable https:// test account via Tools -> Browser -> Open to sign in + one approved submission + FLG-066 profile/account_label wiring."
+    },
+    "F404-2": {
+      "status": "Blocked",
+      "blocks": ["B901"],
+      "blocker": "Deferred for later owner decision per explicit owner instruction (OPS024): awaiting owner choice of one target account service (e.g. email or calendar) plus a disposable test account to measure the reliability gate honestly (docs/product/followups/F404-2.md)."
+    },
+    "B701": {
+      "status": "Done",
+      "tests": "tests/foundation/test_b701_workers.py (3/3 passed) + tests/frontend/workers.test.ts (4/4 passed) + cargo test (5/5 passed)",
+      "resolved_flags": ["FLG-079", "FLG-084", "FLG-085"]
+    },
+    "B702": {
+      "status": "Done",
+      "tests": "tests/foundation/test_b702_snapshots_fencing.py (3/3 passed)",
+      "resolved_flags": ["FLG-080", "FLG-085"]
+    },
+    "B703": {
+      "status": "Done",
+      "tests": "tests/foundation/test_b703_remote_independence.py (4/4 passed)",
+      "resolved_flags": ["FLG-081", "FLG-085"]
+    },
+    "B704": {
+      "status": "Done",
+      "tests": "tests/foundation/test_b704_sync_conflicts_deletion_cancel.py (8/8 passed)",
+      "resolved_flags": ["FLG-082", "FLG-083", "FLG-085"]
+    },
+    "B705": {
+      "status": "Done",
+      "tests": "tests/foundation/test_b705_vps_acceptance.py (4/4 passed with live Ubuntu 24.04.5 LTS VPS; 3 passed, 1 skipped offline)",
+      "resolved_flags": ["FLG-084", "FLG-085"],
+      "live_vps_evidence": "docs/development/evidence/b705-live-vps.json",
+      "verifier_dry_run_exit_code": 2
+    }
+  },
+  "acceptance_matrix_m7": {
+    "E06_and_VPS_A17_laptop_off_continuity_and_resumable_sync": "passed_local_daemon_and_live_ubuntu_24_04_vps",
+    "A14_remote_unchanged_wakeup_silence_and_session_exclusion": "passed_local_daemon_and_live_ubuntu_24_04_vps",
+    "A18_missing_laptop_dependency_honesty_without_fabrication": "passed_local_daemon_and_live_ubuntu_24_04_vps",
+    "A19_non_destructive_local_vs_remote_changeset_conflict_review": "passed_local_daemon_and_live_ubuntu_24_04_vps",
+    "A20_lost_ack_single_job_reconciliation_and_ownership_fencing": "passed_local_daemon_and_live_ubuntu_24_04_vps",
+    "A21_untrusted_caller_and_impostor_worker_refusal": "passed_local_daemon_and_live_ubuntu_24_04_vps",
+    "A22_remote_deletion_propagation_tombstone_ack_and_purge": "passed_local_daemon_and_live_ubuntu_24_04_vps",
+    "A24_unreachable_stop_all_pending_ack_and_lease_expiry": "passed_local_daemon_and_live_ubuntu_24_04_vps"
+  },
+  "live_vps_verification": {
+    "evidence": "docs/development/evidence/b705-live-vps.json",
+    "profile_kind": "vps",
+    "transport_kind": "ssh",
+    "ssh_host_key_verification": "StrictHostKeyChecking=yes (pinned known_hosts)",
+    "os_pretty_name": "Ubuntu 24.04.5 LTS",
+    "arch": "x86_64",
+    "python_version": "3.12.3",
+    "glibc_version": "2.39",
+    "elapsed_seconds": 153.066,
+    "systemd_transient_caps": {
+      "memory_max_mb": 512,
+      "cpu_quota_pct": 50,
+      "runtime_max_sec": 600,
+      "public_listening_ports_opened": 0
+    },
+    "existing_containers_before": 10,
+    "existing_containers_after": 10,
+    "container_inventory_sha256_unchanged": true,
+    "remote_test_dir_removed": true,
+    "active_fyp_units_after_cleanup": 0,
+    "lingering_daemon_processes_after_cleanup": 0,
+    "raw_secret_bytes_absent_in_sqlite_and_exports": true,
+    "vps_ip_hostname_username_omitted": true,
+    "existing_container_details_omitted": true
+  },
+  "schedule_reestimation_m7": {
+    "forecast_working_weeks": 33,
+    "contingency_weeks": "4-6",
+    "unchanged_from_post_ops017_plan": true,
+    "rationale": "Stdlib-only worker_daemon.py eliminated Fedora 44 GLIBC 2.43 vs Ubuntu 24.04 GLIBC 2.39 native-binary coupling (FLG-020), while pinned OpenSSH stdio RPC eliminated public port/firewall administration on user-owned Linux VPS hosts."
+  },
+  "verification_suites": {
+    "focused_m7_pytest": {
+      "command": ".local/dev/venv/bin/python -m pytest tests/foundation/test_b701_workers.py tests/foundation/test_b702_snapshots_fencing.py tests/foundation/test_b703_remote_independence.py tests/foundation/test_b704_sync_conflicts_deletion_cancel.py tests/foundation/test_b705_vps_acceptance.py -v",
+      "offline_passed": 21,
+      "offline_skipped": 1,
+      "live_opt_in_passed": 22,
+      "failed": 0
+    },
+    "reuse_boundary_scan": {
+      "command": ".local/dev/venv/bin/python scripts/check_reuse_boundaries.py",
+      "production_python_files": 37,
+      "findings": 0,
+      "passed": true
+    },
+    "contract_sync": {
+      "command": ".local/dev/venv/bin/python scripts/export_contracts.py --check",
+      "passed": true
+    },
+    "foundation_pytest": {
+      "command": ".local/dev/venv/bin/python scripts/dev.py check",
+      "passed": 503,
+      "skipped": 5,
+      "failed": 0,
+      "duration_seconds": 525.22
+    },
+    "frontend_build_and_unit_tests": {
+      "typescript_vite_build": "passed",
+      "node_unit_tests_passed": 25,
+      "node_unit_tests_failed": 0
+    },
+    "m0_legacy_regressions": {
+      "passed": 32,
+      "failed": 0
+    },
+    "rust_tauri_bridge": {
+      "command": "cargo test --locked --manifest-path apps/desktop/src-tauri/Cargo.toml",
+      "passed": 5,
+      "failed": 0
+    },
+    "fresh_source_copy": {
+      "evidence": "docs/development/evidence/fresh-source-check.json",
+      "bootstrap_exit_code": 0,
+      "check_exit_code": 0,
+      "pytest_passed": 486,
+      "pytest_skipped": 22,
+      "frontend_passed": 25,
+      "m0_unit_passed": 32,
+      "m0_state_copied": false,
+      "private_state_copied": false,
+      "passed": true
+    }
+  },
+  "packaged_desktop_preview": {
+    "archive": ".local/product/personal-assistant-preview-linux-x86_64.tar.gz",
+    "sha256": "4b3e904534d9135879ea88eb63ba0864cec68ad3f45997108554ce2ee9565118",
+    "bytes": 30338606,
+    "verified_files": 46,
+    "smoke_no_model": {
+      "evidence": "docs/development/evidence/m7-desktop-smoke-no-model.json",
+      "passed": true,
+      "ui_workers": true,
+      "worker_strict_local_refused": true,
+      "worker_secret_absent_on_disk": true,
+      "ui_responsibilities": true,
+      "descriptor_removed": true,
+      "deleted_marker_absent_on_disk": true,
+      "external_secret_absent_on_disk": true,
+      "export_private": true
+    },
+    "smoke_with_qwen3_1_7b": {
+      "evidence": "docs/development/evidence/m7-desktop-smoke.json",
+      "passed": true,
+      "ui_workers": true,
+      "worker_strict_local_refused": true,
+      "worker_secret_absent_on_disk": true,
+      "ui_responsibilities": true,
+      "agent_local_run": true,
+      "ui_attachment_refused": true,
+      "descriptor_removed": true,
+      "deleted_marker_absent_on_disk": true,
+      "external_secret_absent_on_disk": true,
+      "export_private": true
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "completed_at_utc": "2026-11-09T23:33:20.210229+00:00",
+  "task": "B303",
+  "passed": true,
+  "schema_version": 5,
+  "source_check": {
+    "foundation_passed": 234,
+    "frontend_passed": 3,
+    "regressions_passed": 32,
+    "log": ".local/recovery/b303-check-accepted.log"
+  },
+  "final_native_context_check": {
+    "passed": 10,
+    "log": ".local/recovery/b303-final-context-tests.log",
+    "note": "Rerun after final count-only recovery-counter correction"
+  },
+  "fresh_source": {
+    "passed": 223,
+    "skipped": 11,
+    "private_state_copied": false,
+    "m0_state_copied": false,
+    "note": "Final backend modules; later smoke-only fixture wording/conversation change compiled and exercised by final build/extracted tests."
+  },
+  "evidence": [
+    "b303-desktop-smoke.json",
+    "b303-desktop-smoke-no-model.json",
+    "b303-fresh-source-check.json",
+    "b303-context-ui-review.json"
+  ],
+  "earlier_failed_packaged_attempts": [
+    "b303-desktop-smoke-attempt01.json",
+    "b303-desktop-smoke-attempt02.json"
+  ],
+  "preview": {
+    "path": ".local/product/personal-assistant-preview-linux-x86_64.tar.gz",
+    "sha256": "a8a02d2dbe6c2bfe2bca1d445d5fdf6d597074998324670b0f2f7279a3fa4210",
+    "bytes": 29383733,
+    "verified_files": 42,
+    "unsigned": true
+  },
+  "source_sha256": {
+    "services/supervisor/src/fyp_supervisor/api.py": "83201b28eea60574fb29170346e98ea5228c5f16f057714410c73769ddfbc34d",
+    "services/supervisor/src/fyp_supervisor/context.py": "5bd654fe9684420df4929f5e6c18dbf0b83878149359e592b42c4cf0af917c7e",
+    "services/supervisor/src/fyp_supervisor/conversations.py": "ec09b41ef79dfa01bbfc8ec059df5cffe14684710879d1e27cfa99e700ab3125",
+    "services/supervisor/src/fyp_supervisor/native_runtime.py": "96884b81029d2320340c90db7fe583b1377ec952df499c2e742b75aa6c843717",
+    "services/supervisor/src/fyp_supervisor/store.py": "6e48f029826423a8df51f124df0785006457efa3233dfd9920971f9247ac653c",
+    "services/inference/worker.cpp": "d3a4ebfd26ef921e6f013046d8afc4e8956aaa9d107f8a8beaeeafc394ab9c7a",
+    "packages/contracts/src/fyp_contracts/models.py": "aa743f91c9193a9d205fd3d8cd3633d271e9569c78e2bafb08e04fabb46dddef",
+    "packages/contracts/schema.json": "d6d33aaea9f682d80a46cb184959896d22675a9383486b0c8b5666b8b006cdb0",
+    "apps/desktop/src/Chat.tsx": "73d03402afcded3b21437c50762316bd0100b62a17fb6ae21977d92aa65f158d",
+    "apps/desktop/src/style.css": "c2a71dfb980288fd649fb4eb5599d65dc61355f5e92c7b506523fa28d4c1cb06",
+    "apps/desktop/src/smoke.ts": "e9afd456cd72bd1635fc3a9791e8519753e3eb1e59dd1de21923895e174c9a35",
+    "apps/desktop/src/generated/contracts.ts": "5f7dffa5a303d37de5d4e3c698d22193ccd853c92d5b11707807b40a5ca5de0b",
+    "apps/desktop/src-tauri/src/main.rs": "6c39e1fed040f3c98abfabf8d189e520d93d285eaccf5ae415d48a3df1063c34",
+    "scripts/smoke_desktop.py": "db2d3c0cc7714040728d5b75b8da3c2d238174b293f15cf155b69832f21bae2d",
+    "tests/foundation/test_context.py": "e8f2f7e0ca549046d48857c9f65c809a84003e72ada503d77cc8ef892a038ec3"
+  },
+  "limitations": [
+    "No embeddings enabled; explicit requests refused.",
+    "Canonical freshness verified; historical reports do not attest current files. B402 supplies current file observations.",
+    "B304 fact lifecycle, B305 management UI and B306 portability/retention/erasure remain open.",
+    "No new GPU qualification, cloud allocation, external AI review or foreign inference runtime."
+  ]
+}

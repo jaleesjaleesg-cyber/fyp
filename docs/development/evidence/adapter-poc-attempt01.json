@@ -1,0 +1,295 @@
+{
+  "started_at_utc": "2026-11-08T18:46:10.569590+00:00",
+  "openjarvis_revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+  "adapter": "product-native replacement experiment; not ACP/OpenClaw compatibility",
+  "source_sha256": {
+    "run_adapter_poc.py": "c60a8d238404309047144f99ace31d8d0f1a637cabcee54554ec1a7f9452f749",
+    "adapter_boundary.py": "f5902374762895b89113ed1f2e97ac9a8073aad2293d1eb1f9efa4c87fdf4a84",
+    "delegated_worker.py": "d9418b1ec6e39ff6e1cb8ee2c354f67890fa7fc4b51d68abb7984fd6281f37b4",
+    "routing_probe.py": "63e11096cb864ee086575dab11fa9178b71053192e0415d9da2a64441bbb4364"
+  },
+  "jobs": [
+    {
+      "job_id": "task",
+      "status": "failed",
+      "events": [
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 1,
+          "kind": "job_admitted",
+          "source": "controller",
+          "data": {
+            "deadline_seconds": 180
+          },
+          "recorded_at_utc": "2026-11-08T18:46:12.971041+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 2,
+          "kind": "started",
+          "source": "worker",
+          "data": {
+            "adapter": "openjarvis-bounded-process-v1",
+            "mode": "task"
+          },
+          "recorded_at_utc": "2026-11-08T18:46:13.019663+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 3,
+          "kind": "isolation_checked",
+          "source": "worker",
+          "data": {
+            "external_connect_errno": 101,
+            "child_external_connect_errno": 101,
+            "host_session_visible": false,
+            "synthetic_provider_key_present": true
+          },
+          "recorded_at_utc": "2026-11-08T18:46:13.791875+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 4,
+          "kind": "failed",
+          "source": "worker",
+          "data": {
+            "type": "RuntimeError",
+            "message": "Runtime exited"
+          },
+          "recorded_at_utc": "2026-11-08T18:46:13.894830+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 5,
+          "kind": "job_failed",
+          "source": "controller",
+          "data": {
+            "process_reaped": true
+          },
+          "recorded_at_utc": "2026-11-08T18:46:14.097546+00:00"
+        }
+      ],
+      "error": null,
+      "exit_code": 1,
+      "seconds": 1.127,
+      "cancellation_seconds": null,
+      "task_verified": false
+    },
+    {
+      "job_id": "cancel",
+      "status": "failed",
+      "events": [
+        {
+          "version": 1,
+          "job_id": "cancel",
+          "seq": 1,
+          "kind": "job_admitted",
+          "source": "controller",
+          "data": {
+            "deadline_seconds": 180
+          },
+          "recorded_at_utc": "2026-11-08T18:46:14.098076+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "cancel",
+          "seq": 2,
+          "kind": "started",
+          "source": "worker",
+          "data": {
+            "adapter": "openjarvis-bounded-process-v1",
+            "mode": "cancel"
+          },
+          "recorded_at_utc": "2026-11-08T18:46:14.145173+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "cancel",
+          "seq": 3,
+          "kind": "isolation_checked",
+          "source": "worker",
+          "data": {
+            "external_connect_errno": 101,
+            "child_external_connect_errno": 101,
+            "host_session_visible": false,
+            "synthetic_provider_key_present": true
+          },
+          "recorded_at_utc": "2026-11-08T18:46:14.829333+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "cancel",
+          "seq": 4,
+          "kind": "failed",
+          "source": "worker",
+          "data": {
+            "type": "RuntimeError",
+            "message": "Runtime exited"
+          },
+          "recorded_at_utc": "2026-11-08T18:46:14.931673+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "cancel",
+          "seq": 5,
+          "kind": "job_failed",
+          "source": "controller",
+          "data": {
+            "process_reaped": true
+          },
+          "recorded_at_utc": "2026-11-08T18:46:15.134887+00:00"
+        }
+      ],
+      "error": null,
+      "exit_code": 1,
+      "seconds": 1.037,
+      "cancellation_seconds": null
+    },
+    {
+      "job_id": "recovery",
+      "status": "failed",
+      "events": [
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 1,
+          "kind": "job_admitted",
+          "source": "controller",
+          "data": {
+            "deadline_seconds": 180
+          },
+          "recorded_at_utc": "2026-11-08T18:46:15.135437+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 2,
+          "kind": "started",
+          "source": "worker",
+          "data": {
+            "adapter": "openjarvis-bounded-process-v1",
+            "mode": "task"
+          },
+          "recorded_at_utc": "2026-11-08T18:46:15.188589+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 3,
+          "kind": "isolation_checked",
+          "source": "worker",
+          "data": {
+            "external_connect_errno": 101,
+            "child_external_connect_errno": 101,
+            "host_session_visible": false,
+            "synthetic_provider_key_present": true
+          },
+          "recorded_at_utc": "2026-11-08T18:46:15.895680+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 4,
+          "kind": "failed",
+          "source": "worker",
+          "data": {
+            "type": "RuntimeError",
+            "message": "Runtime exited"
+          },
+          "recorded_at_utc": "2026-11-08T18:46:15.998661+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 5,
+          "kind": "job_failed",
+          "source": "controller",
+          "data": {
+            "process_reaped": true
+          },
+          "recorded_at_utc": "2026-11-08T18:46:16.259670+00:00"
+        }
+      ],
+      "error": null,
+      "exit_code": 1,
+      "seconds": 1.124,
+      "cancellation_seconds": null,
+      "task_verified": false
+    }
+  ],
+  "routing": {
+    "scope": "Controlled loopback HTTP sinks, synthetic credentials; no hosted provider contacted",
+    "upstream_default_fallback": {
+      "selected": "cloud",
+      "probe_calls": [
+        "local.health",
+        "local.health",
+        "cloud.health"
+      ],
+      "http_requests": [
+        {
+          "method": "POST",
+          "path": "/delegated",
+          "tools": false
+        }
+      ],
+      "delegated_success": true
+    },
+    "upstream_explicit_engine": {
+      "selected": null,
+      "probe_calls": [
+        "local.health"
+      ],
+      "sink_requests": 0
+    },
+    "upstream_tool_400_retry": [
+      {
+        "method": "POST",
+        "path": "/api/chat",
+        "tools": true
+      },
+      {
+        "method": "POST",
+        "path": "/api/chat",
+        "tools": false
+      }
+    ],
+    "boundary_tool_400": {
+      "error": "RuntimeError",
+      "requests": [
+        {
+          "method": "POST",
+          "path": "/api/chat",
+          "tools": true
+        }
+      ]
+    },
+    "upstream_environment_proxy": {
+      "health": true,
+      "proxy_requests": [
+        {
+          "method": "GET",
+          "path": "http://127.0.0.1:9/api/tags"
+        }
+      ]
+    },
+    "boundary_environment_proxy": {
+      "health": false,
+      "proxy_requests": []
+    },
+    "boundary_local_failure": {
+      "local_health": false,
+      "remote_colab_refused": true,
+      "sink_requests": 0
+    },
+    "passed": true
+  },
+  "host_runtime_port_closed": true,
+  "passed": false,
+  "finished_at_utc": "2026-11-08T18:46:16.259917+00:00"
+}

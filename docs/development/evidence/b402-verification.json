@@ -1,0 +1,75 @@
+{
+  "task": "B402",
+  "run_id": "run_20261111T004716Z_claude_b402_59cf",
+  "host": "Fedora 44 x86_64, CPU, bubblewrap 0.12.0, offline",
+  "full_check": {
+    "command": "python3 scripts/dev.py check",
+    "foundation_passed": 359,
+    "frontend_passed": 11,
+    "regression_passed": 32,
+    "exit_code": 0
+  },
+  "rust_bridge_tests": {
+    "passed": 2
+  },
+  "focused": {
+    "tests/foundation/test_b402_files.py": 29,
+    "all_passed": true,
+    "sandbox_tests_skipped": false
+  },
+  "fresh_source": {
+    "passed": 346,
+    "skipped": 13,
+    "evidence": "evidence/b402-fresh-source-check.json"
+  },
+  "packaged_preview": {
+    "sha256": "383830285fb81a7508154be108ceec9d272d11e91a5c5e36d97878fb29640d4d",
+    "bytes": 29617631,
+    "without_model": {
+      "passed": true,
+      "evidence": "evidence/b402-desktop-smoke-no-model.json",
+      "checks": [
+        "ui_file_write",
+        "ui_file_undo",
+        "confined_command",
+        "ui_command_stop"
+      ]
+    },
+    "with_model": {
+      "passed": true,
+      "evidence": "evidence/b402-desktop-smoke.json",
+      "chat_file_approval": true,
+      "chat_file_detail": {
+        "status": "complete",
+        "text": "The file `hello-402.txt` has been created and is pending review by the owner. It has not been executed, so it is not considered completed. Please wait for the o",
+        "tools": [
+          "files.write:needs_approval"
+        ]
+      }
+    }
+  },
+  "ui_preview": {
+    "console_errors": 0,
+    "horizontal_overflow_at_375px": false
+  },
+  "findings": {
+    "resolved": [
+      "FLG-044",
+      "FLG-043 (B402 part)",
+      "FLG-049",
+      "FLG-050"
+    ],
+    "mapped": [
+      "FLG-048 -> B903/B905",
+      "FLG-043 (B403 part)"
+    ],
+    "deferred": [
+      "FLG-051"
+    ]
+  },
+  "not_verified": [
+    "hosts without bubblewrap or with blocked user namespaces (only the refusal path is tested)",
+    "GPU",
+    "keyboard/screen-reader review"
+  ]
+}

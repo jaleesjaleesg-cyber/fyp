@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "run": "20261108T172741Z-23d98f",
+  "profile": "coder-next-q4",
+  "session": "fyp-api-20261108t172741z-23d98f",
+  "started_at_utc": "2026-11-08T17:27:41.182096+00:00",
+  "passed": true,
+  "health": {
+    "status": "ready",
+    "profile": "coder-next-q4",
+    "model": "qwen3-coder-next:q4_K_M",
+    "location": "remote_colab",
+    "context_tokens": 16384,
+    "expires_at_unix": 1794160441.817751
+  },
+  "ready": {
+    "runtime": {
+      "version": "0.40.15"
+    },
+    "profile": "coder-next-q4",
+    "model": "qwen3-coder-next:q4_K_M",
+    "manifest_sha256": "ca06e9e4087c714d44355bf954099187890e63084b4a632b8e9956c4b9492074",
+    "context_tokens": 16384,
+    "placement": "gpu",
+    "resources": {
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "vram_bytes": 101974081536,
+      "ram_available_bytes": 186292031488,
+      "disk_free_bytes": 200574087168
+    },
+    "residency": {
+      "models": [
+        {
+          "name": "qwen3-coder-next:q4_K_M",
+          "model": "qwen3-coder-next:q4_K_M",
+          "size": 52339492780,
+          "digest": "ca06e9e4087c714d44355bf954099187890e63084b4a632b8e9956c4b9492074",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen3next",
+            "families": [
+              "qwen3next"
+            ],
+            "parameter_size": "79.7B",
+            "quantization_level": "Q4_K_M"
+          },
+          "expires_at": "2026-11-08T17:56:35.071808899Z",
+          "size_vram": 52339492780,
+          "context_length": 16384,
+          "runner": "llamacpp"
+        }
+      ]
+    },
+    "warmup_output": "OK",
+    "expires_at_unix": 1794160441.817751
+  },
+  "evaluation": {
+    "scope": "Synthetic gateway/transport contracts and model tool-loop; not full product acceptance",
+    "application_contract": {
+      "missing_credential_denied": true,
+      "selected_model_only": true,
+      "unknown_model_denied": true,
+      "context_override_denied": true,
+      "oversized_output_denied": true,
+      "remote_location_explicit": true,
+      "streaming_sse_complete": true
+    },
+    "application_contract_passed": true,
+    "model_capability": {
+      "instruction_response": "API_MODEL_OK",
+      "instruction_exact": true,
+      "instruction_usage": {
+        "prompt_tokens": 14,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens": 4,
+        "total_tokens": 18
+      },
+      "streamed_content": "API_MODEL_OK",
+      "stream_chunks": 4,
+      "tool_workflow": {
+        "passed": true,
+        "actual_file_reads": 1,
+        "final": "marker=FYP_API_e08a2048de1dbeb1ebadba69",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_2l5rptxv",
+                "index": 0,
+                "type": "function",
+                "function": {
+                  "name": "file_read",
+                  "arguments": "{\"path\":\"/tmp/fyp-api-fixture-7ve56r5z/sample.txt\"}"
+                }
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "content": "marker=FYP_API_e08a2048de1dbeb1ebadba69"
+          }
+        ]
+      }
+    },
+    "model_capability_passed": true,
+    "elapsed_seconds": 9.913
+  },
+  "session_stop_exit_code": 0,
+  "finished_at_utc": "2026-11-08T17:46:52.695044+00:00",
+  "worker_source_sha256": {
+    "cloud_runtime.py": "d2ed36bd0487207b4951641f7563f968c8a3c9c7c5fca1343fa4cbadda0b40e7",
+    "model_store.py": "d0cf028e64bb617b2482ee70ce377e000547a2bf3d9ccb1b7f39766f2e067cf8"
+  },
+  "worker_source_archive": "cloud-api-worker-source-20261108.zip",
+  "recovery": {
+    "required": true,
+    "reason": "Initial single transfer truncated at 33198637056 bytes; worker resumed its preserved partial cache. A subsequent bounded-range worker completed download and SHA verification.",
+    "scope": "Same owned G4 allocation, same pinned model; source snapshot matches submitted range-resume payload.",
+    "warning": "This was a recovered integration run, not an uninterrupted first-start result."
+  },
+  "model_integrity": "Every model blob and runtime archive verified before serving; manifest digest matched selected profile."
+}

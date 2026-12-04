@@ -1,0 +1,8 @@
+{
+  "recorded_at_utc": "2026-11-08T20:04:30.267586+00:00",
+  "owned_probe_executable_pids_remaining": [],
+  "cloud_allocated_this_run": false,
+  "drive_accessed_this_run": false,
+  "host_packages_installed": false,
+  "vps_cleanup_report": "vps-final-cleanup.json"
+}

@@ -1,0 +1,55 @@
+{
+  "openjarvis_revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+  "ollama_runtime": "0.40.15",
+  "python": "3.11.15",
+  "native_module": "openjarvis-rust==0.1.0",
+  "tauri": "2.12.1",
+  "tauri_build": "2.7.1",
+  "tauri_tag_git_object": "30da1fd6e17de6107ecc850c95dfb16b5729f2dd",
+  "pyinstaller": "6.17.0",
+  "first_desktop_target": "Fedora 44 Linux x86_64",
+  "remote_test_target": "Ubuntu 24.04 x86_64",
+  "react_toolchain_candidate": {
+    "node": "24.16.0",
+    "npm": "11.19.0",
+    "qualification": "Not installed or exercised in this static-asset packaging proof; B101 owns React development environment"
+  },
+  "primary_sources": [
+    "https://github.com/tauri-apps/tauri/tree/tauri-v2.12.1",
+    "https://github.com/open-jarvis/OpenJarvis/tree/d77e0f92776a01f51655eb95ca87751def34efee/frontend",
+    "https://github.com/pyinstaller/pyinstaller/releases/tag/v6.17.0",
+    "https://github.com/nodejs/node/releases/tag/v24.16.0"
+  ],
+  "source_sha256": {
+    "experiments/packaging/service.py": "00af02fe208f9babb8cc23b3d222e0664d668c8c017ec9d3b49f353c164307e3",
+    "experiments/packaging/prepare_sdk.py": "964871d7cc83cee15b683e68cc22a57dc8a0b07c83d988d9b898d2d82e7e4900",
+    "experiments/packaging/build_probe.py": "27051352446655b223f151c374926a9b04951c28858b5b8905fae3c29cf0ff82",
+    "experiments/packaging/vps_payload.py": "0b6ccf74c62cc1fb7049f43c09d6d44f4986250f00dfc7728521d730747e029b",
+    "experiments/packaging/run_vps_probe.py": "b159566dad500c490ce6fbf3e2b3c5a2e514e718ceb0b8c3d2853aa61bf45e69",
+    "experiments/packaging/service.spec": "21ca2d142a59cd5feb45c46de2f2816136eda5dacf449ece108735aa75ce2caf",
+    "experiments/packaging/build-requirements.lock.txt": "ff99b000fb0dd12d886aaccf7ec8567f094444099dd7f858f9b2eab529510fbd",
+    "experiments/packaging/run_probe.py": "7463af8a8336c3d28c472d1e716fb0ed00a4913379968456dd0f0857fd02ccaa",
+    "experiments/packaging/README.md": "6903fdd6c1537a4669d673ca7d513cc401c3404d6a782674cd546e3e31dccf0f",
+    "experiments/packaging/desktop/Cargo.toml": "c231a1086d5945fe47aeb6bf2877dc22ee6e9e83503e1a4d9cd6f96347b2ccc6",
+    "experiments/packaging/desktop/build.rs": "487059eaf8a947b80f20a9aacac038a5047b2ad69d2401b827376c67d6fe847f",
+    "experiments/packaging/desktop/tauri.conf.json": "a0ad52045f91a99d6c2bf316be113a77760969f537e2dd851db8f4e48178779e",
+    "experiments/packaging/desktop/Cargo.lock": "b33e1310a9b8fb579d276f0571fb847a041b947bd97178c27d362501fdda8fa1",
+    "experiments/packaging/desktop/src/main.rs": "aa517b49c383626c4543011e4dc6f3c7c4574632af34cc2df1994ba35f902685",
+    "experiments/packaging/desktop/icons/icon.png": "3d9b7353b125082df80c71d56628b76c53b9b5065f461165c684939513a9cee1",
+    "experiments/packaging/ui/index.html": "504e3abce4cd891340ca204bf83e2b0bc44233d9d4423398be4709f77cd5ae1a",
+    "experiments/packaging/ui/style.css": "c6111a063ade35e4aa8a0da74c3e143e32316cfcaa726ecd89bdca5eb0ea3403",
+    "experiments/packaging/ui/probe.js": "b6dbf98eb3bc5a6443e8117e377a5eac98612498cb4373f0d8095790e0adfea9"
+  },
+  "native_binary": {
+    "sha256": "1e4c2b93d0ad837609ae75490808ec70853c017539c4b029677e4facb772b090",
+    "bytes": 16312936,
+    "highest_observed_glibc_symbol": "2.39"
+  },
+  "desktop_archive": {
+    "bytes": 21362121,
+    "sha256": "fa7e9c5154d7b9a1afe635d885e18dafe2463dce9a6506c2fe7a7e802190e693",
+    "signed": false,
+    "product_installer": false
+  },
+  "build_pins_scope": "Cargo lock, exact packaging tool versions, source/native/runtime hashes and observed ABI. Not a byte-reproducible or cross-platform release build."
+}

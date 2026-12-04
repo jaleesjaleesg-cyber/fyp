@@ -1,0 +1,43 @@
+{
+  "started_at_utc": "2026-11-08T23:58:13.627426+00:00",
+  "archive_sha256": "d32a0d8a7ded261736e7ec0ecf351e2c2dd767dfc9bea711b336eb6465ec3614",
+  "verified_files": 40,
+  "exit_code": 0,
+  "isolation": {
+    "external_errno": 101,
+    "source_hidden": true,
+    "development_python_hidden": true
+  },
+  "desktop": {
+    "authenticated_health": true,
+    "cancellation": true,
+    "chat_cancelled": false,
+    "chat_completed": false,
+    "chat_persisted": false,
+    "chat_reply_seconds": null,
+    "credential_rotated": true,
+    "durable_job_completed": true,
+    "event_connection": true,
+    "frame_presented": true,
+    "hardware_reported": true,
+    "identity_persisted": true,
+    "job_recovered": true,
+    "model_loaded": false,
+    "native_backend": true,
+    "native_bridge": true,
+    "outbox_acknowledged": true,
+    "passed": true,
+    "runtime_probe_model": null,
+    "runtime_probe_seconds": null,
+    "runtime_ready": false,
+    "runtime_state": "degraded",
+    "runtime_stopped": false,
+    "runtime_supplied": false,
+    "upstream_application_required": false
+  },
+  "descriptor_removed": true,
+  "models_supplied_read_only": false,
+  "backend": "source-built fyp-inference included in archive; no Ollama runtime supplied",
+  "passed": true,
+  "finished_at_utc": "2026-11-08T23:58:21.498749+00:00"
+}

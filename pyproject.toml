@@ -1,0 +1,20 @@
+[project]
+name = "fyp-workspace"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = ["fyp-supervisor"]
+
+[tool.uv.workspace]
+members = ["services/supervisor", "packages/contracts"]
+
+[tool.uv.sources]
+fyp-supervisor = { workspace = true }
+
+[dependency-groups]
+dev = ["pytest==9.0.1", "httpx==0.28.1", "pyinstaller==6.17.0", "zstandard==0.25.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/foundation"]
+addopts = "-q"
+filterwarnings = ["ignore:Using `httpx` with `starlette.testclient` is deprecated:UserWarning"]
+

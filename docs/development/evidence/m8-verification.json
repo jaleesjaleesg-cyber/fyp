@@ -1,0 +1,147 @@
+{
+  "recorded_at_utc": "2026-11-13T17:53:00Z",
+  "run_id": "run_20261113T093808Z_antigravity_m8_exec",
+  "parent_run_id": "run_20261113T065915Z_antigravity_m8_orch",
+  "schema_version": 18,
+  "milestone": "M8",
+  "milestone_status": "Blocked (engineering, deterministic suites, diagnostics, manual movement, docs, and packaged preview complete; awaiting owner-supplied live GCP and free-credit Azure VM targets)",
+  "tasks": {
+    "F404-1": {
+      "status": "Blocked",
+      "blocks": ["B904"],
+      "blocker": "Deferred for later owner inspection per explicit owner instruction (OPS021 / OPS024): requires disposable https:// test account via Tools -> Browser -> Open to sign in + one approved submission + FLG-066 profile/account_label wiring."
+    },
+    "F404-2": {
+      "status": "Blocked",
+      "blocks": ["B901"],
+      "blocker": "Deferred for later owner decision per explicit owner instruction (OPS024): awaiting owner choice of one target account service (e.g. email or calendar) plus a disposable test account to measure the reliability gate honestly (docs/product/followups/F404-2.md)."
+    },
+    "B801": {
+      "status": "Blocked",
+      "tests": "tests/foundation/test_b801_gcp_profile.py (4/4 passed deterministic GCE VM profile, schema v18 migration, DMI attestation, R12 decoupling, E06/A14/A17-A22/A24 continuity & reconciliation)",
+      "resolved_flags": ["FLG-086", "FLG-087", "FLG-089"],
+      "live_verifier_script": "scripts/verify_b801_live_gcp.py",
+      "live_verifier_unconfigured_exit_code": 2,
+      "blocker": "Awaiting owner-supplied external FYP_LIVE_GCP_ENV file for a live Google Cloud Compute Engine Linux VM target (IDEA-006: no Google Cloud account offered yet)."
+    },
+    "B802": {
+      "status": "Blocked",
+      "tests": "tests/foundation/test_b802_azure_profile.py (3/3 passed deterministic Azure VM profile, DMI/chassis-tag attestation, R12 decoupling, E06/A14/A17-A22/A24 continuity & reconciliation)",
+      "resolved_flags": ["FLG-087", "FLG-089"],
+      "live_verifier_script": "scripts/verify_b802_live_azure.py",
+      "live_verifier_unconfigured_exit_code": 2,
+      "blocker": "Awaiting owner-supplied external FYP_LIVE_AZURE_ENV file for a live Microsoft Azure free-credit Linux VM target (IDEA-006)."
+    },
+    "B803": {
+      "status": "Blocked",
+      "tests": "tests/foundation/test_b803_diagnostics_targets_movement.py (3/3 passed) + tests/frontend/workers.test.ts (6/6 passed; 27/27 total frontend tests) + cargo test (5/5 passed)",
+      "resolved_flags": ["FLG-088"],
+      "blocker": "All B803 code, 6-check connection diagnostics, target selection, manual multi-hop fenced agent movement, provider-profile docs (docs/product/CLOUD_WORKER_PROFILES.md), and packaged desktop smokes are complete and verified; task closure awaits live cloud-VM runs of B801 (FYP_LIVE_GCP_ENV) and B802 (FYP_LIVE_AZURE_ENV)."
+    }
+  },
+  "acceptance_matrix_m8": {
+    "gcp_vm_profile_E06_A14_A17_to_A22_A24": {
+      "deterministic_daemon_and_dmi_attestation": "passed",
+      "live_cloud_vm_gate": "pending_owner_target (FYP_LIVE_GCP_ENV)"
+    },
+    "azure_vm_profile_E06_A14_A17_to_A22_A24": {
+      "deterministic_daemon_and_dmi_attestation": "passed",
+      "live_cloud_vm_gate": "pending_owner_target (FYP_LIVE_AZURE_ENV)"
+    },
+    "R12_cloud_vm_decoupled_from_hosted_inference": "passed (neither gcp_vm nor azure_vm enables Gemini/Vertex AI or Azure OpenAI/Foundry; allow_remote_tools and allow_remote_inference remain independent and off by default)",
+    "cost_ownership_and_preserve_existing_vm": "passed (cost_owner=user_owned, budget_alert_acknowledged=true required, vm_lifecycle_policy=preserve_existing_vm)",
+    "cross_profile_diagnostics_and_multihop_fencing": "passed (6-check WorkerDiagnosticReport + laptop -> gcp_vm -> azure_vm -> laptop monotonic fencing + FLG-088 pre-validation atomicity)"
+  },
+  "schedule_reestimation_m8": {
+    "forecast_working_weeks": 33,
+    "contingency_weeks": "4-6",
+    "unchanged_from_post_ops017_plan": true,
+    "rationale": "All M8 profile contracts, DMI platform attestation, systemd/bootstrap recipes, 6-check diagnostics, UI target/movement controls, and opt-in live-VM verifier scripts landed within the M8 allocation (weeks 28-29) reusing fyp.worker.v1 without architectural rework."
+  },
+  "verification_suites": {
+    "focused_m8_and_m7_pytest": {
+      "command": ".local/dev/venv/bin/python -m pytest tests/foundation/test_b801_gcp_profile.py tests/foundation/test_b802_azure_profile.py tests/foundation/test_b803_diagnostics_targets_movement.py tests/foundation/test_b701_workers.py tests/foundation/test_b702_snapshots_fencing.py tests/foundation/test_b703_remote_independence.py tests/foundation/test_b704_sync_conflicts_deletion_cancel.py tests/foundation/test_b705_vps_acceptance.py -v",
+      "m8_passed": 10,
+      "m7_offline_passed": 21,
+      "m7_offline_skipped": 1,
+      "failed": 0
+    },
+    "reuse_boundary_scan": {
+      "command": ".local/dev/venv/bin/python scripts/check_reuse_boundaries.py",
+      "production_python_files": 37,
+      "findings": 0,
+      "passed": true
+    },
+    "contract_sync": {
+      "command": ".local/dev/venv/bin/python scripts/export_contracts.py --check",
+      "passed": true
+    },
+    "foundation_pytest": {
+      "command": "python3 scripts/dev.py check",
+      "passed": 513,
+      "skipped": 5,
+      "failed": 0,
+      "duration_seconds": 590.10
+    },
+    "frontend_build_and_unit_tests": {
+      "typescript_vite_build": "passed",
+      "node_unit_tests_passed": 27,
+      "node_unit_tests_failed": 0
+    },
+    "m0_legacy_regressions": {
+      "passed": 32,
+      "failed": 0
+    },
+    "rust_tauri_bridge": {
+      "command": "cargo test --locked --manifest-path apps/desktop/src-tauri/Cargo.toml",
+      "passed": 5,
+      "failed": 0
+    },
+    "fresh_source_copy": {
+      "evidence": "docs/development/evidence/fresh-source-check.json",
+      "bootstrap_exit_code": 0,
+      "check_exit_code": 0,
+      "pytest_passed": 496,
+      "pytest_skipped": 22,
+      "frontend_passed": 27,
+      "m0_unit_passed": 32,
+      "m0_state_copied": false,
+      "private_state_copied": false,
+      "passed": true
+    }
+  },
+  "packaged_desktop_preview": {
+    "archive": ".local/product/personal-assistant-preview-linux-x86_64.tar.gz",
+    "sha256": "264cb005577340d6ce65ec1fde8e5291136ffb280e60c03d5208049cfcbe72fb",
+    "bytes": 30375729,
+    "verified_files": 46,
+    "smoke_no_model": {
+      "evidence": "docs/development/evidence/m8-desktop-smoke-no-model.json",
+      "passed": true,
+      "ui_workers": true,
+      "ui_worker_diagnostics": true,
+      "worker_strict_local_refused": true,
+      "worker_secret_absent_on_disk": true,
+      "ui_responsibilities": true,
+      "descriptor_removed": true,
+      "deleted_marker_absent_on_disk": true,
+      "external_secret_absent_on_disk": true,
+      "export_private": true
+    },
+    "smoke_with_qwen3_1_7b": {
+      "evidence": "docs/development/evidence/m8-desktop-smoke.json",
+      "passed": true,
+      "ui_workers": true,
+      "ui_worker_diagnostics": true,
+      "worker_strict_local_refused": true,
+      "worker_secret_absent_on_disk": true,
+      "ui_responsibilities": true,
+      "agent_local_run": true,
+      "ui_attachment_refused": true,
+      "descriptor_removed": true,
+      "deleted_marker_absent_on_disk": true,
+      "external_secret_absent_on_disk": true,
+      "export_private": true
+    }
+  }
+}

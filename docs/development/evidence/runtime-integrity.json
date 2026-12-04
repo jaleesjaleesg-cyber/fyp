@@ -1,0 +1,10 @@
+{
+  "runtime": "Ollama",
+  "version": "v0.40.15",
+  "asset": "ollama-linux-amd64.tar.zst",
+  "source": "https://github.com/ollama/ollama/releases/download/v0.40.15/ollama-linux-amd64.tar.zst",
+  "verified_sha256": "628c018404a4206493efd38e46251c154ede5141b8b8dc85c659b3b027c47379",
+  "size_bytes": 1543547172,
+  "install_scope": ".local/m0/runtime",
+  "global_service_installed": false
+}

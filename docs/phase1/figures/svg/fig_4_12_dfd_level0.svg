@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3b4754"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#3b4754" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-white" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b5941"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8a5a18"/>
+    </marker>
+    <marker id="arrow-crimson" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8c3329"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="440" fill="#ffffff"/>
+<rect x="10" y="10" width="900" height="420" rx="8" fill="#ffffff" stroke="#cbd5e0"/>
+<rect x="345.0" y="161.0" width="230" height="118" rx="12" fill="#edf3f9" stroke="#1d3557" stroke-width="1.6"/><line x1="345.0" y1="181.0" x2="575.0" y2="181.0" stroke="#1d3557" stroke-width="1.1"/><text x="460" y="175.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1d3557" text-anchor="middle">0.0</text><text x="460.0" y="213.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="460.0" dy="0">Local-First Personal</tspan><tspan x="460.0" dy="13.5">AI Assistant System</tspan><tspan x="460.0" dy="13.5">(Tauri + Supervisor +</tspan><tspan x="460.0" dy="13.5">Native Worker)</tspan></text>
+<rect x="34" y="175" width="146" height="90" fill="#edf3f9" stroke="#1d3557" stroke-width="1.6"/>
+<text x="107.0" y="216.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="107.0" dy="0">End User</tspan><tspan x="107.0" dy="13.9">(Owner)</tspan></text>
+<rect x="350" y="32" width="220" height="54" fill="#ebf3ee" stroke="#2b5941" stroke-width="1.6"/>
+<text x="460.0" y="55.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#2b5941" text-anchor="middle"><tspan x="460.0" dy="0">Local OS Filesystem,</tspan><tspan x="460.0" dy="13.9">Sandbox &amp; Keyring</tspan></text>
+<rect x="724" y="62" width="162" height="66" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.6"/>
+<text x="805.0" y="91.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="805.0" dy="0">Official OCI</tspan><tspan x="805.0" dy="13.9">Model Registries</tspan></text>
+<rect x="724" y="187" width="162" height="66" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.6"/>
+<text x="805.0" y="216.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="805.0" dy="0">External LLM</tspan><tspan x="805.0" dy="13.9">Providers (Opt-in)</tspan></text>
+<rect x="724" y="312" width="162" height="66" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.6"/>
+<text x="805.0" y="341.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="805.0" dy="0">User-Owned Remote</tspan><tspan x="805.0" dy="13.9">VPS / Cloud Workers</tspan></text>
+<rect x="350" y="358" width="220" height="52" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.6"/>
+<text x="460.0" y="380.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="460.0" dy="0">Public HTTPS Sites</tspan><tspan x="460.0" dy="13.9">(Dedicated Reader / BiDi)</tspan></text>
+<line x1="180.0" y1="204.0" x2="345.0" y2="204.0" stroke="#1d3557" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="186.4" y="184.5" width="151.1" height="15.0" rx="3" fill="#ffffff"/><text x="262.0" y="195.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" font-style="italic" fill="#1d3557" text-anchor="middle">Prompts, Commands, Approvals</text>
+<line x1="345.0" y1="236.0" x2="180.0" y2="236.0" stroke="#2b5941" stroke-width="1.4" marker-end="url(#arrow-sage)"/>
+<rect x="181.4" y="241.5" width="161.2" height="15.0" rx="3" fill="#ffffff"/><text x="262.0" y="252.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" font-style="italic" fill="#2b5941" text-anchor="middle">Replies, Traces, Diffs, Alerts</text>
+<line x1="432.0" y1="161.0" x2="432.0" y2="86.0" stroke="#2b5941" stroke-width="1.4" marker-end="url(#arrow-sage)"/>
+<line x1="488.0" y1="86.0" x2="488.0" y2="161.0" stroke="#2b5941" stroke-width="1.4" marker-end="url(#arrow-sage)"/>
+<rect x="330.0" y="116.6" width="83.9" height="14.8" rx="3" fill="#ffffff"/><text x="372.0" y="126.9" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-style="italic" fill="#2b5941" text-anchor="middle">.session, Edits</text>
+<rect x="500.6" y="116.6" width="98.7" height="14.8" rx="3" fill="#ffffff"/><text x="550.0" y="126.9" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-style="italic" fill="#2b5941" text-anchor="middle">Files, Keys, Specs</text>
+<line x1="575.0" y1="182.0" x2="724.0" y2="95.0" stroke="#8a5a18" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-amber)"/>
+<rect x="598.6" y="116.6" width="98.7" height="14.8" rx="3" fill="#ffffff"/><text x="648.0" y="126.9" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-style="italic" fill="#8a5a18" text-anchor="middle">Verified GGUF Pull</text>
+<line x1="575.0" y1="212.0" x2="724.0" y2="212.0" stroke="#8a5a18" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-amber)"/>
+<line x1="724.0" y1="232.0" x2="575.0" y2="232.0" stroke="#8a5a18" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-amber)"/>
+<rect x="605.6" y="192.6" width="88.8" height="14.8" rx="3" fill="#ffffff"/><text x="650.0" y="202.9" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-style="italic" fill="#8a5a18" text-anchor="middle">Manifest Context</text>
+<rect x="600.6" y="236.6" width="98.7" height="14.8" rx="3" fill="#ffffff"/><text x="650.0" y="246.9" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-style="italic" fill="#8a5a18" text-anchor="middle">Completion &amp; Usage</text>
+<line x1="575.0" y1="256.0" x2="724.0" y2="340.0" stroke="#8a5a18" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-amber)"/>
+<rect x="606.3" y="292.6" width="123.3" height="14.8" rx="3" fill="#ffffff"/><text x="668.0" y="302.9" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-style="italic" fill="#8a5a18" text-anchor="middle">Snapshots / Sync Events</text>
+<line x1="460.0" y1="279.0" x2="460.0" y2="358.0" stroke="#8a5a18" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-amber)" marker-start="url(#arrow-amber)"/>
+<rect x="316.3" y="312.6" width="123.3" height="14.8" rx="3" fill="#ffffff"/><text x="378.0" y="322.9" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-style="italic" fill="#8a5a18" text-anchor="middle">Gated HTTPS Read / BiDi</text></svg>

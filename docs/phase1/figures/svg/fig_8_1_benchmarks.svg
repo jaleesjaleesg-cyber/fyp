@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="390" viewBox="0 0 980 390">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3b4754"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#3b4754" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-white" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b5941"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8a5a18"/>
+    </marker>
+    <marker id="arrow-crimson" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8c3329"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="980" height="390" fill="#ffffff"/>
+<rect x="12" y="12" width="956" height="366" rx="8" fill="#ffffff" stroke="#cbd5e0" stroke-width="1.2"/>
+<text x="490.0" y="38.5" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="490.0" dy="0">Measured Phase-I Performance Benchmarks (Fedora 44 · Ryzen 7 4700U · qwen3:1.7b Q4_K_M)</tspan></text>
+<rect x="32" y="62" width="295" height="295" rx="6" fill="#f9fbfc" stroke="#d5dde5"/>
+<text x="179.5" y="88.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="179.5" dy="0">(a) Tool Routing Optimization (B406)</tspan></text>
+<line x1="60.0" y1="297.0" x2="311.0" y2="297.0" stroke="#3b4754" stroke-width="1.2"/>
+<rect x="72" y="169.6" width="44" height="127.4" rx="3" fill="#8c3329"/>
+<text x="94.0" y="163.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#8c3329" text-anchor="middle"><tspan x="94.0" dy="0">57.09 s</tspan></text>
+<rect x="126" y="243.2" width="44" height="53.8" rx="3" fill="#2b5941"/>
+<text x="148.0" y="236.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#2b5941" text-anchor="middle"><tspan x="148.0" dy="0">24.11 s</tspan></text>
+<text x="121.0" y="312.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="121.0" dy="0">End-to-End Latency</tspan><tspan x="121.0" dy="12.5">(2.37× Faster)</tspan></text>
+<rect x="204" y="170.8" width="44" height="126.2" rx="3" fill="#8a5a18"/>
+<text x="226.0" y="164.3" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="226.0" dy="0">1,914</tspan></text>
+<rect x="258" y="249.3" width="44" height="47.7" rx="3" fill="#1d3557"/>
+<text x="280.0" y="242.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="280.0" dy="0">723</tspan></text>
+<text x="253.0" y="312.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="253.0" dy="0">Prompt Tokens</tspan><tspan x="253.0" dy="12.5">(-1,191 Saved)</tspan></text>
+<text x="179.5" y="343.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4a5568" text-anchor="middle"><tspan x="179.5" dy="0">Dark red/amber: all 16 tools · Green/navy: auto 4 tools</tspan></text>
+<rect x="342" y="62" width="295" height="295" rx="6" fill="#f9fbfc" stroke="#d5dde5"/>
+<text x="489.5" y="88.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="489.5" dy="0">(b) Desktop CPU Headroom (FLG-077)</tspan></text>
+<line x1="370.0" y1="297.0" x2="621.0" y2="297.0" stroke="#3b4754" stroke-width="1.2"/>
+<rect x="400" y="282.7" width="62" height="14.3" rx="3" fill="#8c3329"/>
+<text x="431.0" y="274.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#8c3329" text-anchor="middle"><tspan x="431.0" dy="0">1.18 tok/s</tspan></text>
+<text x="431.0" y="312.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="431.0" dy="0">All 8 Threads</tspan><tspan x="431.0" dy="12.5">(Barrier Stall)</tspan></text>
+<rect x="516" y="171.9" width="62" height="125.1" rx="3" fill="#2b5941"/>
+<text x="547.0" y="163.6" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#2b5941" text-anchor="middle"><tspan x="547.0" dy="0">10.35 tok/s</tspan></text>
+<text x="547.0" y="312.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="547.0" dy="0">Headroom Policy</tspan><tspan x="547.0" dy="12.5">(8.77× Faster)</tspan></text>
+<text x="489.5" y="343.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4a5568" text-anchor="middle"><tspan x="489.5" dy="0">Measured ggml-cpu decode speed under desktop load</tspan></text>
+<rect x="652" y="62" width="295" height="295" rx="6" fill="#f9fbfc" stroke="#d5dde5"/>
+<text x="799.5" y="88.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="799.5" dy="0">(c) Verified Quality &amp; Timing Targets</tspan></text>
+<rect x="666" y="104" width="267" height="28" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="674.0" y="121.3" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1a202c" text-anchor="start"><tspan x="674.0" dy="0">Status API under load</tspan></text>
+<text x="844.0" y="121.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#2b5941" text-anchor="end"><tspan x="844.0" dy="0">1.4 ms</tspan></text>
+<text x="927.0" y="121.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4a5568" text-anchor="end"><tspan x="927.0" dy="0">&lt; 1,000 ms</tspan></text>
+<rect x="666" y="137" width="267" height="28" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="674.0" y="154.3" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1a202c" text-anchor="start"><tspan x="674.0" dy="0">Cancel API under load</tspan></text>
+<text x="844.0" y="154.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#2b5941" text-anchor="end"><tspan x="844.0" dy="0">1.1 ms</tspan></text>
+<text x="927.0" y="154.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4a5568" text-anchor="end"><tspan x="927.0" dy="0">&lt; 1,000 ms</tspan></text>
+<rect x="666" y="170" width="267" height="28" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="674.0" y="187.3" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1a202c" text-anchor="start"><tspan x="674.0" dy="0">Native answer probe</tspan></text>
+<text x="844.0" y="187.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#1d3557" text-anchor="end"><tspan x="844.0" dy="0">4.18 s</tspan></text>
+<text x="927.0" y="187.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4a5568" text-anchor="end"><tspan x="927.0" dy="0">qwen3:1.7b</tspan></text>
+<rect x="666" y="203" width="267" height="28" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="674.0" y="220.3" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1a202c" text-anchor="start"><tspan x="674.0" dy="0">Tool format probe</tspan></text>
+<text x="844.0" y="220.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#1d3557" text-anchor="end"><tspan x="844.0" dy="0">4.67 s</tspan></text>
+<text x="927.0" y="220.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4a5568" text-anchor="end"><tspan x="927.0" dy="0">qwen3_json</tspan></text>
+<rect x="666" y="236" width="267" height="28" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="674.0" y="253.3" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1a202c" text-anchor="start"><tspan x="674.0" dy="0">Atomic swap stress</tspan></text>
+<text x="844.0" y="253.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#2b5941" text-anchor="end"><tspan x="844.0" dy="0">0 / 40 err</tspan></text>
+<text x="927.0" y="253.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4a5568" text-anchor="end"><tspan x="927.0" dy="0">RENAME_EXCH</tspan></text>
+<rect x="666" y="269" width="267" height="28" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="674.0" y="286.3" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1a202c" text-anchor="start"><tspan x="674.0" dy="0">WCAG AA min contrast</tspan></text>
+<text x="844.0" y="286.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#2b5941" text-anchor="end"><tspan x="844.0" dy="0">5.48 : 1</tspan></text>
+<text x="927.0" y="286.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4a5568" text-anchor="end"><tspan x="927.0" dy="0">&gt;= 4.5 : 1</tspan></text>
+<rect x="666" y="302" width="267" height="28" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="674.0" y="319.3" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1a202c" text-anchor="start"><tspan x="674.0" dy="0">Automated tests pass</tspan></text>
+<text x="844.0" y="319.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.8" font-weight="bold" fill="#1d3557" text-anchor="end"><tspan x="844.0" dy="0">591 pass</tspan></text>
+<text x="927.0" y="319.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#4a5568" text-anchor="end"><tspan x="927.0" dy="0">0 failed</tspan></text></svg>

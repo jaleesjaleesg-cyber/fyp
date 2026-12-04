@@ -1,0 +1,52 @@
+- main [ref=f2e2]:
+  - heading "Conversation" [level=1] [ref=f2e3]
+  - generic [ref=f2e5]:
+    - region [ref=f2e6]:
+      - generic [ref=f2e7]:
+        - heading "Conversations" [level=2] [ref=f2e8]
+        - button "New" [ref=f2e9] [cursor=pointer]
+      - list [ref=f2e10]:
+        - listitem [ref=f2e11]:
+          - button "What does SATURN_CODE refer to? Answer briefly. Nov 10" [ref=f2e12] [cursor=pointer]:
+            - generic [ref=f2e13]: What does SATURN_CODE refer to? Answer briefly.
+            - time [ref=f2e14]: Nov 10
+    - region "Conversation" [ref=f2e15]:
+      - group [ref=f2e16]:
+        - generic "Context for the latest reply · 532 / 4,096 tokens" [active] [ref=f2e17] [cursor=pointer]
+        - paragraph [ref=f2e31]: 512 tokens reserved for the reply. 0 earlier messages left out. Sources stay on this device.
+        - paragraph [ref=f2e32]: Counted with this model’s tokenizer, including message formatting. 0 matching sources did not fit.
+        - list [ref=f2e33]:
+          - listitem [ref=f2e34]:
+            - strong [ref=f2e35]: action.failed
+            - text: · Relevant scoped full-text match
+            - paragraph [ref=f2e36]: "{\"at\": \"2026-11-09T23:15:51.295801+00:00\", \"data\": {\"action_id\": \"01a1c298-b97f-7487-b48b-f4c06c816d8e\", \"artifact_id\": null, \"command_id\": \"01a1c298-b97f-7725-a3be-b64df65fc883\", \"operation_kind\": \"observe\", \"record_source\": \"owner_report\", \"status\": \"failed\", \"tool_identity\": \"fixture.report\"}, \"error\": null, \"kind\": \"action.failed\", \"result\": \"SATURN_CODE is violet. This was a failed attempt.\", \"status\": \"failed\"}"
+            - generic [ref=f2e37]:
+              - text: Source
+              - code [ref=f2e38]: 01a1c298-b97f-793a-8f24-2f1b44b444c6
+              - text: · project_private · Historical report; current files not checked
+            - group [ref=f2e39]:
+              - generic "Revision" [ref=f2e40] [cursor=pointer]
+          - listitem [ref=f2e41]:
+            - strong [ref=f2e42]: user message
+            - text: · Current request
+            - paragraph [ref=f2e43]: What does SATURN_CODE refer to? Answer briefly.
+            - generic [ref=f2e44]:
+              - text: Source
+              - code [ref=f2e45]: 01a1c298-b980-74a0-916a-8c2f1324c74f
+              - text: · project_private · Canonical revision checked
+            - group [ref=f2e46]:
+              - generic "Revision" [ref=f2e47] [cursor=pointer]
+      - generic [ref=f2e18]:
+        - article [ref=f2e19]:
+          - paragraph [ref=f2e20]: You
+          - paragraph [ref=f2e21]: What does SATURN_CODE refer to? Answer briefly.
+        - article [ref=f2e22]:
+          - paragraph [ref=f2e23]: Assistant
+          - paragraph [ref=f2e24]: SATURN_CODE refers to a specific artifact or component mentioned in the historical event log, which was part of a failed attempt in the context of the session.
+      - generic [ref=f2e25]:
+        - generic [ref=f2e26]: Message
+        - textbox "Message" [ref=f2e27]:
+          - /placeholder: Ask anything… (Enter to send, Shift+Enter for a new line)
+        - generic [ref=f2e28]:
+          - generic [ref=f2e29]: On this device
+          - button "Send" [disabled] [ref=f2e30]

@@ -1,0 +1,99 @@
+{
+  "task_id": "B302",
+  "run_id": "run_20261109T223056Z_codex_b302_31ec",
+  "recorded_at_utc": "2026-11-09T23:04:16.505499+00:00",
+  "passed": true,
+  "scope": "Enabled workspace registration, incremental coverage, safe durable folder projections and native bridge; not full Milestone 3",
+  "checks": {
+    "full_check": {
+      "exit_code": 0,
+      "foundation_passed": 224,
+      "frontend_passed": 3,
+      "legacy_passed": 32,
+      "contract_drift": false,
+      "application_boundary_findings": 0
+    },
+    "workspace_cases": {
+      "passed": 23,
+      "actual_filesystem": true,
+      "incremental_directory_count": 241,
+      "real_read_only_mount": true,
+      "process_exit_during_partial_staging": true,
+      "process_exit_before_publication": true,
+      "process_exit_before_acknowledgement": true,
+      "commit_during_acknowledgement": true,
+      "exclusive_creation_collision_preserved": true,
+      "nested_roots_and_foreign_metadata": true,
+      "v3_migration_preserves_rows": true
+    },
+    "fresh_source": {
+      "passed": true,
+      "foundation_passed": 214,
+      "foundation_skipped": 10,
+      "private_or_m0_state_copied": false,
+      "evidence": "b302-fresh-source-check.json"
+    },
+    "offline_desktop_with_weights": {
+      "passed": true,
+      "workspace_coverage": true,
+      "actual_projection_after_restart": true,
+      "foreign_file_preserved": true,
+      "evidence": "b302-desktop-smoke.json"
+    },
+    "offline_desktop_without_weights": {
+      "passed": true,
+      "evidence": "b302-desktop-smoke-no-model.json"
+    },
+    "owned_test_processes_remaining": false,
+    "documented_example_validated": true
+  },
+  "preview": {
+    "path": ".local/product/personal-assistant-preview-linux-x86_64.tar.gz",
+    "sha256": "1373325c9de8e31d05a4f8fdb84f51fd3afbfaf308f735468bad8534c10c2733",
+    "bytes": 29367273,
+    "verified_files": 42,
+    "unsigned": true
+  },
+  "failed_attempts": [
+    {
+      "check": "first full regression",
+      "result": "219 passed, 1 failed: existing EOF/SIGKILL classification race. Added bounded exit reap and deterministic regression (FLG-029)."
+    },
+    {
+      "check": "intermediate full check",
+      "result": "222 foundation passed; frontend optional folders type error fixed and build verified."
+    },
+    {
+      "check": "focused reserved-name coverage expectation",
+      "result": "Corrected test expectation: a root occupied by an unrelated .session directory is a conflict, not an eligible current projection."
+    }
+  ],
+  "limits": [
+    "Dedicated workspace/history/memory UI remains B305; registration is API/native bridge.",
+    "Polling watcher runs only while the supervisor is open; no persistent system service is installed.",
+    "Copied/moved identities are detected and preserved for later explicit reconciliation.",
+    "Unsupported linked Git-worktree exclude layouts pause opted-in setup rather than following external paths.",
+    "B303-B306 retrieval/facts/UI/export/deletion and complete M3 acceptance remain pending.",
+    "FLG-028 active-binary build publication remains B903 work; tests finished before rebuilding."
+  ],
+  "source_sha256": {
+    "services/supervisor/src/fyp_supervisor/workspaces.py": "6efd115a57ce261be1b38441bf72dcc2d0a4c20c92a6b43ed10f44572c610358",
+    "services/supervisor/src/fyp_supervisor/projections.py": "17cd779b5d1bf0a6f192ea764e71b14bd67569fb8534a8cd25230fcc13d58d80",
+    "services/supervisor/src/fyp_supervisor/store.py": "68d62898201726d01d7e1ff27a2c1ef2c35c40cd8f06cda6781bbe805145b222",
+    "services/supervisor/src/fyp_supervisor/history.py": "e9b5ce35d73d2437c2e0b144010dd19a0e24ed3f2d8b727aa2d79d03ad6d48bd",
+    "services/supervisor/src/fyp_supervisor/conversations.py": "8e82a763bd29181e2cb39871d2e488b529a50fee21dc508432b3501206cc2565",
+    "services/supervisor/src/fyp_supervisor/api.py": "d7c73d403c7c5d1c9d4c8e86c70c30e23f330abb15b1d9b0be9ec7deedfc6941",
+    "services/supervisor/src/fyp_supervisor/native_runtime.py": "dfbe031062c21d27823004df68ecbe36a5f3ff11181b5f22d83b234ad162a6c0",
+    "packages/contracts/src/fyp_contracts/models.py": "46e63addf5c67a1c1e9d9a88cf12d89057c866f01f67b8710920a6ef2fcbdd19",
+    "packages/contracts/schema.json": "eb0dd0ffff53a881e5d903a1d3f3b7e175411bf9126eabc72b436b30f28e09e8",
+    "apps/desktop/src/generated/contracts.ts": "f130765af6dfa2f3bf892a1011e13b82b728c138cb3b701ca79d7d90a950f14c",
+    "apps/desktop/src-tauri/src/main.rs": "4086cee03e7ca20d48601a5e1629861a59e9df3b7321d8b34d4730e6367091e2",
+    "apps/desktop/src/smoke.ts": "fb36153c67426edac10626c6dcb3a8fbc91469f77364d1b5c9af7b767bd7f1b4",
+    "scripts/smoke_desktop.py": "9422da005a81471bfce35fc2aeec5e5fe9845e32c2889d61a47e9318e891f136",
+    "tests/foundation/test_workspaces.py": "013c32bc289c7f20e91d2449c0a5843c62064ed2e4d2ba1f847174041526a90a",
+    "tests/foundation/test_history.py": "7afaba062b4feaf044a7d5aafba491838326e0cfd27bcc4da352569837a36818",
+    "tests/foundation/test_conversations.py": "a7b010e2bab5264ccd7f2c4341f19cf607fd10465a5260143f03a47599ab76e9",
+    "tests/foundation/test_b204_resilience.py": "73b420565f1ed0a920b6f05f32102060c2a975c523f644aadf3bbbdfc8a8aba0",
+    "docs/product/schemas/folder-session.schema.json": "7e2f48be6d9a14795f6e26a6bc16d4245221d58efa54cd90c2a2bbaf19876235"
+  }
+}

@@ -1,0 +1,4257 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Personal Assistant",
+    "identifier": "dev.fyp.assistant",
+    "version": "0.1.0",
+    "platform": "linux-x86_64",
+    "developer_toolchain_required_on_target": false,
+    "companion_assistant_runtime_required": false
+  },
+  "build_toolchains_locked": {
+    "schema_version": 1,
+    "python": "3.11.15",
+    "node": {
+      "version": "24.16.0",
+      "platform": "linux-x64",
+      "archive": "node-v24.16.0-linux-x64.tar.xz",
+      "url": "https://nodejs.org/dist/v24.16.0/node-v24.16.0-linux-x64.tar.xz",
+      "sha256": "d804845d34eddc21dc1092b519d643ef40b1f58ec5dec5c22b1f4bd8fabde6c9",
+      "checksums_source": "https://nodejs.org/dist/v24.16.0/SHASUMS256.txt"
+    },
+    "npm": "11.19.0",
+    "platform_scope": "Linux x86_64 development target"
+  },
+  "vendored_sources": [
+    {
+      "id": "llama_cpp_selected",
+      "upstream": "ggml-org/llama.cpp",
+      "revision": "7d7f0287530bc8981690f361d8c1627dbae1c99a",
+      "license": "MIT",
+      "selected_files_count": 1862,
+      "local_patches": [
+        {
+          "file": "src/models/qwen3next.cpp",
+          "original_sha256": "a2dee38e7215aee81016c9b0402de5096d87d5275e82da2ae3b69724a05983b8",
+          "sha256": "7aaf89e1a0f098c598613874c9dd854293d4a25ef52ec606d654617e9c83273e",
+          "patch": "vendor/patches/qwen3next-legacy-dt.patch",
+          "patch_sha256": "5bb8113853b75d44dd5eda210847871a7fdfc128e84d2692143e657bd2bfb59b",
+          "source": "https://github.com/ollama/ollama/blob/02480ca2a47153e1f9c31cbe1e05536da97ce1ba/compatmigrate/qwen3next.go",
+          "source_revision": "02480ca2a47153e1f9c31cbe1e05536da97ce1ba",
+          "license": "MIT",
+          "description": "Adapt documented legacy ssm_dt alias and collapse KV-head array to its non-zero maximum, gated by the legacy tensor marker. Weight bytes unchanged; native-format path unchanged."
+        }
+      ],
+      "provenance_manifest": "vendor/llama.cpp.provenance.json",
+      "bundled_notices": [
+        "NOTICES/LICENSE.llama.cpp",
+        "NOTICES/LICENSE.registry-compat"
+      ],
+      "companion_runtime_required": false
+    },
+    {
+      "id": "nlohmann_json",
+      "upstream": "nlohmann/json (header embedded in selected llama.cpp source)",
+      "revision": "7d7f0287530bc8981690f361d8c1627dbae1c99a",
+      "license": "MIT",
+      "sha256": "08f19bbcc66ff3082f5caf58867b1232987dba98d82e2b29d870722fce42776b",
+      "bundled_notices": [
+        "NOTICES/LICENSE.nlohmann",
+        "NOTICES/NOTICE.json.hpp"
+      ],
+      "companion_runtime_required": false
+    },
+    {
+      "id": "qwen_model_templates",
+      "upstream": "Qwen/Qwen3-Coder-Next & Qwen/Qwen3 chat/tool templates",
+      "revision": "a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb",
+      "license": "Apache-2.0",
+      "sha256": "0b5c439b5b14126c0ae8b14ca93240c3cef1e7e29d684102b07f10727523dbdb",
+      "additional_templates": [
+        {
+          "file": "qwen3.jinja",
+          "sha256": "87a2728cb8dc9fe424d624542f6060ec05a1d285ebbec578bb078900e33396b5",
+          "license": "Apache-2.0"
+        }
+      ],
+      "provenance_manifest": "vendor/model-templates/provenance.json",
+      "bundled_notices": [
+        "NOTICES/LICENSE.Qwen"
+      ],
+      "companion_runtime_required": false
+    },
+    {
+      "id": "deepseek_acp_selected",
+      "upstream": "https://github.com/deepseek-ai/deepseek-harness",
+      "revision": "fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159",
+      "license": "MIT",
+      "selected_files_count": 6,
+      "provenance_manifest": "vendor/deepseek-acp/provenance.json",
+      "adapted_into": [
+        "services/supervisor/src/fyp_supervisor/acp_worker.mjs",
+        "services/supervisor/src/fyp_supervisor/harness.py"
+      ],
+      "bundled_notices": [
+        "NOTICES/LICENSE.deepseek-acp",
+        "NOTICES/SAFETY.deepseek-acp.md"
+      ],
+      "companion_runtime_required": false
+    }
+  ],
+  "python_packages": {
+    "lockfile": "uv.lock",
+    "lockfile_sha256": "54fe9789002e108e807e04696f1a95b21bb79f00b08aa780acc64adde343f025",
+    "package_count": 35,
+    "packages": [
+      {
+        "name": "altgraph",
+        "version": "0.17.5",
+        "role": "build_tool",
+        "license": "MIT",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:c87b395dd12fabde9c99573a9749d67da8d29ef9de0125c7f536699b4a9bc9e7",
+        "wheel_hashes": [
+          "sha256:f3a22400bce1b0c701683820ac4f3b159cd301acab067c51c653e06961600597"
+        ]
+      },
+      {
+        "name": "annotated-doc",
+        "version": "0.0.5",
+        "role": "runtime",
+        "license": "MIT",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:c7e58ce09192557605d8bbd92836d7e1d520ac9580096042c0bfd197efacf1bb",
+        "wheel_hashes": [
+          "sha256:117bac03a25ede5df5440e855b32d556049ca169ead221505badf432fed4b101"
+        ]
+      },
+      {
+        "name": "annotated-types",
+        "version": "0.8.0",
+        "role": "runtime",
+        "license": "MIT",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:13b2beaad985e05e2d6407ee4c4f35590b11f8d693a258a561055cac8f64cab7",
+        "wheel_hashes": [
+          "sha256:f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"
+        ]
+      },
+      {
+        "name": "anyio",
+        "version": "4.16.0",
+        "role": "runtime",
+        "license": "MIT",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb",
+        "wheel_hashes": [
+          "sha256:c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026"
+        ]
+      },
+      {
+        "name": "certifi",
+        "version": "2026.10.23",
+        "role": "dev_test",
+        "license": "MPL-2.0",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:a9895e6e2758b371e0545e321a3a8fd1fcfd9829ada8824a936dfb16aaaf36cd",
+        "wheel_hashes": [
+          "sha256:e9b54de76e530bb6cf0ccd036787103acb58fd42ba930ea8bf948ddbaa2f61d1"
+        ]
+      },
+      {
+        "name": "click",
+        "version": "8.5.1",
+        "role": "runtime",
+        "license": "BSD-3-Clause",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:9bbfada76703fd1d784b83eea012e3e8c6a001a876543ef104fa56aaaeb072b4",
+        "wheel_hashes": [
+          "sha256:8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37"
+        ]
+      },
+      {
+        "name": "colorama",
+        "version": "0.4.6",
+        "role": "platform_unused_linux",
+        "license": "BSD-3-Clause",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:08695f5cb7ed6e0531a20572697297273c47b8cae5a63ffc6d6ed5c201be6e44",
+        "wheel_hashes": [
+          "sha256:4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+        ]
+      },
+      {
+        "name": "fastapi",
+        "version": "0.162.2",
+        "role": "runtime",
+        "license": "MIT",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:9ebd2a69b579141315b2447d8e3f518e6fd909abd6c01cac5cc6b06d5c8841f4",
+        "wheel_hashes": [
+          "sha256:d0584f9662317e01140df94c64f4bed1d8b059fe35496e30c9c92f70e6e5ff15"
+        ]
+      },
+      {
+        "name": "fyp-contracts",
+        "version": "0.1.0",
+        "role": "first_party",
+        "license": "First-party workspace package",
+        "source": {
+          "editable": "packages/contracts"
+        },
+        "sdist_hash": null,
+        "wheel_hashes": []
+      },
+      {
+        "name": "fyp-supervisor",
+        "version": "0.1.0",
+        "role": "first_party",
+        "license": "First-party workspace package",
+        "source": {
+          "editable": "services/supervisor"
+        },
+        "sdist_hash": null,
+        "wheel_hashes": []
+      },
+      {
+        "name": "fyp-workspace",
+        "version": "0.1.0",
+        "role": "first_party",
+        "license": "First-party workspace package",
+        "source": {
+          "virtual": "."
+        },
+        "sdist_hash": null,
+        "wheel_hashes": []
+      },
+      {
+        "name": "h11",
+        "version": "0.16.0",
+        "role": "runtime",
+        "license": "MIT",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:4e35b956cf45792e4caa5885e69fba00bdbc6ffafbfa020300e549b208ee5ff1",
+        "wheel_hashes": [
+          "sha256:63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+        ]
+      },
+      {
+        "name": "httpcore",
+        "version": "1.0.9",
+        "role": "dev_test",
+        "license": "BSD-3-Clause",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:6e34463af53fd2ab5d807f399a9b45ea31c3dfa2276f15a2c3f00afff6e176e8",
+        "wheel_hashes": [
+          "sha256:2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55"
+        ]
+      },
+      {
+        "name": "httpx",
+        "version": "0.28.1",
+        "role": "dev_test",
+        "license": "BSD-3-Clause",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:75e98c5f16b0f35b567856f597f06ff2270a374470a5c2392242528e3e3e42fc",
+        "wheel_hashes": [
+          "sha256:d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad"
+        ]
+      },
+      {
+        "name": "idna",
+        "version": "3.20",
+        "role": "runtime",
+        "license": "BSD-3-Clause",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44",
+        "wheel_hashes": [
+          "sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
+        ]
+      },
+      {
+        "name": "iniconfig",
+        "version": "2.3.1",
+        "role": "dev_test",
+        "license": "MIT",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:67f4b9c50da0dedf52af349e7749a80a9057a5031199791b906c3bb3ae878960",
+        "wheel_hashes": [
+          "sha256:9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7"
+        ]
+      },
+      {
+        "name": "macholib",
+        "version": "1.16.4",
+        "role": "platform_unused_linux",
+        "license": "MIT",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:f408c93ab2e995cd2c46e34fe328b130404be143469e41bc366c807448979362",
+        "wheel_hashes": [
+          "sha256:da1a3fa8266e30f0ce7e97c6a54eefaae8edd1e5f86f3eb8b95457cae90265ea"
+        ]
+      },
+      {
+        "name": "opentelemetry-api",
+        "version": "1.45.2",
+        "role": "runtime",
+        "license": "Apache-2.0",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:d7b0008e21e5fd61cbe7a7f34ca3b6905a78ab677d9bc395e299359c75cda6b4",
+        "wheel_hashes": [
+          "sha256:2cbd737377e710ee740d261c94e93fa0f08e6d037c18f17513cc0a2d94479a34"
+        ]
+      },
+      {
+        "name": "packaging",
+        "version": "26.3",
+        "role": "build_tool",
+        "license": "Apache-2.0 OR BSD-2-Clause",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79",
+        "wheel_hashes": [
+          "sha256:d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+        ]
+      },
+      {
+        "name": "pefile",
+        "version": "2024.8.26",
+        "role": "platform_unused_linux",
+        "license": "MIT",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:3ff6c5d8b43e8c37bb6e6dd5085658d658a7a0bdcd20b6a07b1fcfc1c4e9d632",
+        "wheel_hashes": [
+          "sha256:76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f"
+        ]
+      },
+      {
+        "name": "pluggy",
+        "version": "1.7.0",
+        "role": "dev_test",
+        "license": "MIT",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:d1eaa46ebb595891b860ab086b4d09c8588af65ebd4361b8e8f4bb8920b90ba8",
+        "wheel_hashes": [
+          "sha256:7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec"
+        ]
+      },
+      {
+        "name": "pydantic",
+        "version": "2.14.3",
+        "role": "runtime",
+        "license": "MIT",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:1054f237f4d4733e5a30e1e2333bd33a2004ab9ab1510bd053a9a31bb48e232d",
+        "wheel_hashes": [
+          "sha256:3f7b347782ab7e4cf4c798496ae3a82787d9f21ec12676a9c564355eeef8daa8"
+        ]
+      },
+      {
+        "name": "pydantic-core",
+        "version": "2.50.4",
+        "role": "runtime",
+        "license": "MIT",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:aead3b74b68396bf0feab5d57e050b730ded7df55853c1e048a87e00aaf033c6",
+        "wheel_hashes": [
+          "sha256:0574866e05f6adeecc520d87e87dd06210c0a51706341f6ef8421572f5a64444",
+          "sha256:15bece43a02ad543c621c8305e67dedb5f27d378c5ba741e5a2c36523f8ef37f",
+          "sha256:2039e323acee9abfec1fb5f661776e8965fe5928f3b7f8431900a774cba5c317",
+          "sha256:2f42584e5785385f681163a42506cab0d51295e17599a648396c52a7046c1372",
+          "sha256:30d4dc35bc0eea52202a90b3820445ee0072c820241bfa710a623a078c9b267b",
+          "sha256:39f489ce31272073e6e146f6781690f9c1ee8c126836e6403361ef91154d89fe",
+          "sha256:3b8ee2589a082739c522c1fe4be227412fcf108b903abb6672ae2f5570558882",
+          "sha256:3e0b395648c6cb871bceb2906907f255dc876ec425f2d5b024e129985cea8519",
+          "sha256:3e547ceec1da7382f01f9e13963023e53367a71802c88778b21b9645a077cbdf",
+          "sha256:474f7e598c7902165662a5d5160d3fce31037890a2975a9871ebf7c05862300b",
+          "sha256:4eda7e3fdef382b7d4492745988a5baaf6953923a337f8b9dde5f76fa8afde20",
+          "sha256:57fa0a9490785139f1a4e4f43891830d55dfe4408845c0c9cb5eff4aeaf75f69",
+          "sha256:5b26e5f1793b96cdc60242bf38da86ff24a27a708aa396214cac9b534bf571c7",
+          "sha256:71ade6d2e445839350d589ff99bbddfde16f3f32db28da5c894a09f99c8b2a03",
+          "sha256:7210398a1607ad607dc73196e575b3148b00a333cbb602ddbe1b60ba54554f43",
+          "sha256:7472c39480ccc11dda69a196d1b7c7a6b48eb6594b77f05d945599d3e47f731c",
+          "sha256:789f88dea57841cdebef392b5d6e90444d767117e9ff2e0d9172df5c9de6690c",
+          "sha256:8923fcd49f875e8a0448d7223d1fdf1a9973ae2d1f20d4158753ceb8909facd2",
+          "sha256:aec3c2d741a8e3ee993de7f95f37afb51e31b169c95dbd29da4cf6688f340914",
+          "sha256:b42f64825f5d750228f08318a9bf4d723b7ecb4c472aedcb3013c3ec2dc1f949",
+          "sha256:b67d38e8bb0ade7e6e84575e4bb153fab35b122458077273aeb08fdf12be9d2c",
+          "sha256:c813ada7a651193acda85b6bc1cf12abd4b37cd25c7c6a75d7183512cc374969",
+          "sha256:d690121e80ab16e623415351ab24713534d4e500b3cadff216409cb6826063d4",
+          "sha256:d7d406709ae924cf0b08b8282ca2f0e1c90526911d93bc040557cbc83b74c55f",
+          "sha256:dcf2c7eaaa4cafe8e49b017e5bb49e76e084ab6f0cd712ee4019c812b5cf68b8",
+          "sha256:e498900bfbf7ddddd862f810440c09e9b81674739e8a11d619b40906dccd4a9a",
+          "sha256:fc04affef30be98c1f36f0c422a4061ef618fdc1dde79f5ad5458dd496fecffa"
+        ]
+      },
+      {
+        "name": "pygments",
+        "version": "2.21.0",
+        "role": "dev_test",
+        "license": "BSD-2-Clause",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c",
+        "wheel_hashes": [
+          "sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+        ]
+      },
+      {
+        "name": "pyinstaller",
+        "version": "6.17.0",
+        "role": "build_tool_bootloader",
+        "license": "GPL-2.0-or-later WITH Bootloader-exception",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:be372bd911392b88277e510940ac32a5c2a6ce4b8d00a311c78fa443f4f27313",
+        "wheel_hashes": [
+          "sha256:060b122e43e7c0b23e759a4153be34bd70914135ab955bb18a67181e0dca85a2",
+          "sha256:2a147b83cdebb07855bd5a663600891550062373a2ca375c58eacead33741a27",
+          "sha256:3c92a335e338170df7e615f75279cfeea97ade89e6dd7694943c8c185460f7b7",
+          "sha256:4e446b8030c6e5a2f712e3f82011ecf6c7ead86008357b0d23a0ec4bcde31dac",
+          "sha256:89c0d18ba8b62c6607abd8cf2299ae5ffa5c36d8c47f39608ce8c3f357f6099f",
+          "sha256:97f4c1942f7b4cd73f9e38b49cc8f5f8a6fbb44922cb60dd3073a189b77ee1ae",
+          "sha256:aa9fd87aaa28239c6f0d0210114029bd03f8cac316a90bab071a5092d7c85ad7",
+          "sha256:b019940dbf7a01489d6b26f9fb97db74b504e0a757010f7ad078675befc85a82",
+          "sha256:cd213d1a545c97dfe4a3c40e8213ff7c5127fc115c49229f27a3fa541503444b",
+          "sha256:ce0be227a037fd4be672226db709088565484f597d6b230bceec19850fdd4c85",
+          "sha256:f8cfbbfa6708e54fb936df6dd6eafaf133e84efb0d2fe25b91cfeefa793c4ca4"
+        ]
+      },
+      {
+        "name": "pyinstaller-hooks-contrib",
+        "version": "2026.9",
+        "role": "build_tool",
+        "license": "Apache-2.0 OR GPL-2.0-only",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:2748767901acb5cecd1304652b6c7add5bffcff1d71d01207fe24a5d42942a56",
+        "wheel_hashes": [
+          "sha256:fb3e67dd64122561724c48ad0366ac9e8c16e638b63bf7d85de03bf3fdbf06c3"
+        ]
+      },
+      {
+        "name": "pytest",
+        "version": "9.0.1",
+        "role": "dev_test",
+        "license": "MIT",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:3e9c069ea73583e255c3b21cf46b8d3c56f6e3a1a8f6da94ccb0fcf57b9d73c8",
+        "wheel_hashes": [
+          "sha256:67be0030d194df2dfa7b556f2e56fb3c3315bd5c8822c6951162b92b32ce7dad"
+        ]
+      },
+      {
+        "name": "pywin32-ctypes",
+        "version": "0.2.3",
+        "role": "platform_unused_linux",
+        "license": "BSD-3-Clause",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:d162dc04946d704503b2edc4d55f3dba5c1d539ead017afa00142c38b9885755",
+        "wheel_hashes": [
+          "sha256:8a1513379d709975552d202d942d9837758905c8d01eb82b8bcc30918929e7b8"
+        ]
+      },
+      {
+        "name": "setuptools",
+        "version": "84.2.1",
+        "role": "build_tool",
+        "license": "MIT",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc",
+        "wheel_hashes": [
+          "sha256:ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"
+        ]
+      },
+      {
+        "name": "starlette",
+        "version": "1.10.0",
+        "role": "runtime",
+        "license": "BSD-3-Clause",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:b8399098d4c1e3522734f7235dc79b1fc967f96cf139c81e0fa30479e0685f9b",
+        "wheel_hashes": [
+          "sha256:478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4"
+        ]
+      },
+      {
+        "name": "typing-extensions",
+        "version": "4.16.0",
+        "role": "runtime",
+        "license": "PSF-2.0",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5",
+        "wheel_hashes": [
+          "sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+        ]
+      },
+      {
+        "name": "typing-inspection",
+        "version": "0.4.5",
+        "role": "runtime",
+        "license": "MIT",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:7f16c411e7930dc79596d42ab44672a3fe5f60eb34b781a1647e7872363120c7",
+        "wheel_hashes": [
+          "sha256:bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39"
+        ]
+      },
+      {
+        "name": "uvicorn",
+        "version": "0.54.0",
+        "role": "runtime",
+        "license": "BSD-3-Clause",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:a2e33cbfaa0306f8e6b0c13e0cb89d7d7a2da3e62b90c66e18c33d9807b28620",
+        "wheel_hashes": [
+          "sha256:505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf"
+        ]
+      },
+      {
+        "name": "websockets",
+        "version": "15.0.1",
+        "role": "runtime",
+        "license": "BSD-3-Clause",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:82544de02076bafba038ce055ee6412d68da13ab47f0c60cab827346de828dee",
+        "wheel_hashes": [
+          "sha256:16b6c1b3e57799b9d38427dda63edcbe4926352c47cf88588c0be4ace18dac85",
+          "sha256:27ccee0071a0e75d22cb35849b1db43f2ecd3e161041ac1ee9d2352ddf72f065",
+          "sha256:54479983bd5fb469c38f2f5c7e3a24f9a4e70594cd68cd1fa6b9340dadaff7cf",
+          "sha256:66dd88c918e3287efc22409d426c8f729688d89a0c587c88971a0faa2c2f3792",
+          "sha256:678999709e68425ae2593acf2e3ebcbcf2e69885a5ee78f9eb80e6e371f1bf57",
+          "sha256:693f0192126df6c2327cce3baa7c06f2a117575e32ab2308f7f8216c29d9e2e3",
+          "sha256:823c248b690b2fd9303ba00c4f66cd5e2d8c3ba4aa968b2779be9532a4dad431",
+          "sha256:8dd8327c795b3e3f219760fa603dcae1dcc148172290a8ab15158cf85a953413",
+          "sha256:8fdc51055e6ff4adeb88d58a11042ec9a5eae317a0a53d12c062c8a8865909e8",
+          "sha256:d50fd1ee42388dcfb2b3676132c78116490976f1300da28eb629272d5d93e905",
+          "sha256:d99e5546bf73dbad5bf3547174cd6cb8ba7273062a23808ffea025ecb1cf8562",
+          "sha256:f7a866fbc1e97b5c617ee4116daaa09b722101d4a3c170c787450ba409f9736f"
+        ]
+      },
+      {
+        "name": "zstandard",
+        "version": "0.25.0",
+        "role": "dev_test",
+        "license": "BSD-3-Clause",
+        "source": {
+          "registry": "https://pypi.org/simple"
+        },
+        "sdist_hash": "sha256:7713e1179d162cf5c7906da876ec2ccb9c3a9dcbdffef0cc7f70c3667a205f0b",
+        "wheel_hashes": [
+          "sha256:01582723b3ccd6939ab7b3a78622c573799d5d8737b534b86d0e06ac18dbde4a",
+          "sha256:06acb75eebeedb77b69048031282737717a63e71e4ae3f77cc0c3b9508320df6",
+          "sha256:0bbc9a0c65ce0eea3c34a691e3c4b6889f5f3909ba4822ab385fab9057099431",
+          "sha256:22a06c5df3751bb7dc67406f5374734ccee8ed37fc5981bf1ad7041831fa1137",
+          "sha256:22a086cff1b6ceca18a8dd6096ec631e430e93a8e70a9ca5efa7561a00f826fa",
+          "sha256:5f1ad7bf88535edcf30038f6919abe087f606f62c00a87d7e33e7fc57cb69fcc",
+          "sha256:6c0e5a65158a7946e7a7affa6418878ef97ab66636f13353b8502d7ea03c8097",
+          "sha256:72d35d7aa0bba323965da807a462b0966c91608ef3a48ba761678cb20ce5d8b7",
+          "sha256:9300d02ea7c6506f00e627e287e0492a5eb0371ec1670ae852fefffa6164b072",
+          "sha256:933b65d7680ea337180733cf9e87293cc5500cc0eb3fc8769f4d3c88d724ec5c",
+          "sha256:98750a309eb2f020da61e727de7d7ba3c57c97cf6213f6f6277bb7fb42a8e065",
+          "sha256:a3f79487c687b1fc69f19e487cd949bf3aae653d181dfb5fde3bf6d18894706f",
+          "sha256:bfd06b1c5584b657a2892a6014c2f4c20e0db0208c159148fa78c65f7e0b0277",
+          "sha256:c8e167d5adf59476fa3e37bee730890e389410c354771a62e3c076c86f9f7778",
+          "sha256:daab68faadb847063d0c56f361a289c4f268706b598afbf9ad113cbe5c38b6b2",
+          "sha256:f373da2c1757bb7f1acaf09369cdc1d51d84131e50d5fa9863982fd626466313",
+          "sha256:f5aeea11ded7320a84dcdd62a3d95b5186834224a9e55b92ccae35d21a8b63d4"
+        ]
+      }
+    ]
+  },
+  "frontend_packages": {
+    "lockfile": "apps/desktop/package-lock.json",
+    "lockfile_sha256": "384948ae5b7fa445e13e49f400084b27db6e02928a5292d75ba4bffbf0a9f020",
+    "package_count": 81,
+    "packages": [
+      {
+        "path": "node_modules/@apidevtools/json-schema-ref-parser",
+        "name": "@apidevtools/json-schema-ref-parser",
+        "version": "11.9.3",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-60vepv88RwcJtSHrD6MjIL6Ta3SOYbgfnkHb+ppAVK+o9mXprRtulx7VlRl3lN3bbvysAfCS7WMVfhUYemB0IQ=="
+      },
+      {
+        "path": "node_modules/@jsdevtools/ono",
+        "name": "@jsdevtools/ono",
+        "version": "7.1.3",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-4JQNk+3mVzK3xh2rqd6RB4J46qUR19azEHBneZyTZM+c456qOrbbM/5xcR8huNCCcbVt7+UmizG6GuUvPvKUYg=="
+      },
+      {
+        "path": "node_modules/@oxc-project/types",
+        "name": "@oxc-project/types",
+        "version": "0.156.0",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-1Duyg48TdJNdyhEB8Xn1L36bT9Pv6GUtlKjHxOys8xkaF/rQq3XJE+bAurSK/AgIz5mGFsb77cn9Pb20+WCScw=="
+      },
+      {
+        "path": "node_modules/@rolldown/binding-android-arm-eabi",
+        "name": "@rolldown/binding-android-arm-eabi",
+        "version": "1.2.16",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-ia3DwAs0OsMGS7+IConptSiyk9pEXkOx/AbJ2n/lAGxH3QkWQus1t8d7gnAT38FCU2sQu8lUbeR6AiZFv4JxaA=="
+      },
+      {
+        "path": "node_modules/@rolldown/binding-android-arm64",
+        "name": "@rolldown/binding-android-arm64",
+        "version": "1.2.16",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-kx5wBiMB6E7TEvpl2B9gjLU004BkvEm2Dr941BFjx/SontPwSzNuQUIoVKxHHoSjpFIfHMmcguyLOtyn0hObRg=="
+      },
+      {
+        "path": "node_modules/@rolldown/binding-darwin-arm64",
+        "name": "@rolldown/binding-darwin-arm64",
+        "version": "1.2.16",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-qslZrXnKJU4cUpjoAmtAo/KQM9e2IRMlmpig6Zpwj+8KWxW8v+nkAf9216Bsek9lOC1jvg2yCjygCFo2f83msQ=="
+      },
+      {
+        "path": "node_modules/@rolldown/binding-darwin-x64",
+        "name": "@rolldown/binding-darwin-x64",
+        "version": "1.2.16",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-FdF+y48ND13eAyM2mQn+85kvAqNlvRWROy2rhgA463X/0Gv4vGtazZtfaF1mRBLscYvtOlh4QnLjOWiFzX69OQ=="
+      },
+      {
+        "path": "node_modules/@rolldown/binding-freebsd-x64",
+        "name": "@rolldown/binding-freebsd-x64",
+        "version": "1.2.16",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-ddjqFM5e95AgLbUPtKIS7V1KTVlA0RUgCVr5mn+/IEhsdy3pr+Vuj/HZ7nlMN2FyxIwUktOH1LEPIQXO1v9y1Q=="
+      },
+      {
+        "path": "node_modules/@rolldown/binding-linux-arm-gnueabihf",
+        "name": "@rolldown/binding-linux-arm-gnueabihf",
+        "version": "1.2.16",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-tHdKWbFkFBI687iim3LIyIvyL7j66VvQYkDPss5Stn/qyE2tWkR1YD0dXmXPFKKqT/o5ZEJVsaRsWS2meQwGOA=="
+      },
+      {
+        "path": "node_modules/@rolldown/binding-linux-arm64-gnu",
+        "name": "@rolldown/binding-linux-arm64-gnu",
+        "version": "1.2.16",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-FJiLGAblPBMlBEdbOqw6kW6QcXDWAf/oJu7gYs9ZJZwmg+K+/zjFLxPTIY9izJUzxzc24FHvmseyA0IvJSl17w=="
+      },
+      {
+        "path": "node_modules/@rolldown/binding-linux-arm64-musl",
+        "name": "@rolldown/binding-linux-arm64-musl",
+        "version": "1.2.16",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-hrJpblMsrQ58U9veWpbXzkhV5zStunds6HWLprqq1qauvgBr1E6P+24kLj6lSLI9vjRn/RYpjprhkHQPKGWpNg=="
+      },
+      {
+        "path": "node_modules/@rolldown/binding-linux-ppc64-gnu",
+        "name": "@rolldown/binding-linux-ppc64-gnu",
+        "version": "1.2.16",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-qJd/dC6j6CwLG9/s/RP2nb1RZ0GIgj7Ioj7x/SYa3RzjVrlzrmH0fhIOpfvqQDeIsdP0loi+kHaMhJzY1PBIaA=="
+      },
+      {
+        "path": "node_modules/@rolldown/binding-linux-s390x-gnu",
+        "name": "@rolldown/binding-linux-s390x-gnu",
+        "version": "1.2.16",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-Vx7Xg5uUJuNcujJjI70OICaH0EYj80BtOLZTSN7uOYg8QOLlyKnaG0IW7Fn/J0IpJsaKzmDKMhOQv1JBM9m9vg=="
+      },
+      {
+        "path": "node_modules/@rolldown/binding-linux-x64-gnu",
+        "name": "@rolldown/binding-linux-x64-gnu",
+        "version": "1.2.16",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-TNKhgE3uJTsTzatUSSYt0Kgo+Oa2uSlSjz4r1aEIea7HX6ULBym4fAlYUhG1i6pjNf2njfCUAfKwr6C3E9Xg1w=="
+      },
+      {
+        "path": "node_modules/@rolldown/binding-linux-x64-musl",
+        "name": "@rolldown/binding-linux-x64-musl",
+        "version": "1.2.16",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-7chXdpjXZ8qG0+mIxECN3cT9kvhZ3/oZhMX6Pp876P7CDrIy8nJswva6Mq357JR7eYXfuskwZxMeV1SzoZdHrA=="
+      },
+      {
+        "path": "node_modules/@rolldown/binding-openharmony-arm64",
+        "name": "@rolldown/binding-openharmony-arm64",
+        "version": "1.2.16",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-Kwjt+7uNTJK5/MDkGWGVO2KQPnj8yAV75dMpfwyHZrJSXWHrniOB0aUEWlVYf3H1hOqFLIStLdM5QXq6bnKmOQ=="
+      },
+      {
+        "path": "node_modules/@rolldown/binding-win32-arm64-msvc",
+        "name": "@rolldown/binding-win32-arm64-msvc",
+        "version": "1.2.16",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-/LH6WfjDRXXJz/p5xl4TmU+jpcnwcxbKEQBW/GZE0JHfN0lGIyTtsUEGaQ/q/GikkGJ2yLKe6pwm7AnEWO8pdw=="
+      },
+      {
+        "path": "node_modules/@rolldown/binding-win32-x64-msvc",
+        "name": "@rolldown/binding-win32-x64-msvc",
+        "version": "1.2.16",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-1lv1KvX0Z871zfk7vw+dnXMMnHNyDwMzWG8Kv3HxDXMOhzCX4SHc7HK319fInP0i+0p9D8brkfzL7pJOaGl+tw=="
+      },
+      {
+        "path": "node_modules/@rolldown/pluginutils",
+        "name": "@rolldown/pluginutils",
+        "version": "1.0.1",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw=="
+      },
+      {
+        "path": "node_modules/@tauri-apps/api",
+        "name": "@tauri-apps/api",
+        "version": "2.12.1",
+        "role": "bundled_ui",
+        "license": "Apache-2.0 OR MIT",
+        "integrity": "sha512-DeyFHa3wynpyoqTDikDEDGTJIq4LQ5USfolQGRmGIWT6JMADyxZBTDa5cAdT3tDg73rUXufPaCwN7aXBos4OnQ=="
+      },
+      {
+        "path": "node_modules/@types/json-schema",
+        "name": "@types/json-schema",
+        "version": "7.0.15",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA=="
+      },
+      {
+        "path": "node_modules/@types/lodash",
+        "name": "@types/lodash",
+        "version": "4.17.27",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-VenMRv/eKNrspX9v3H4dbmjsrnCOYdYBG3kxXKk3dG6X+urBGcj2Prww3xw1U5K4FV/mE4h5GbWd0szEKf+9ew=="
+      },
+      {
+        "path": "node_modules/@types/react",
+        "name": "@types/react",
+        "version": "19.3.0",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg=="
+      },
+      {
+        "path": "node_modules/@types/react-dom",
+        "name": "@types/react-dom",
+        "version": "19.3.0",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-aix-ppc64",
+        "name": "@typescript/typescript-aix-ppc64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-darwin-arm64",
+        "name": "@typescript/typescript-darwin-arm64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-gowzar9MwS/aRWp6f3a4KUqzRjAZjOsmGNCM6LcTgXum+dBfgsBVMN+AgvOCCbguXyick6LJhpBszxMebJ8syA=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-darwin-x64",
+        "name": "@typescript/typescript-darwin-x64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-SZ9xZInqApNlNGc9s0W1VSsktYSOe9cFqNOIqmN1Gs8SmkjKZYFt017G4VwPxASInODuAdbTW7sXiFUf893RgA=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-freebsd-arm64",
+        "name": "@typescript/typescript-freebsd-arm64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-W5NH4y/J0plIIS5b2xvTEkU7JFxyqdMAOgf+Ilhl0vHQXKO5dZoxd+C/jEtq56c4F3wk71RB4BMRQ2XdI+bwYQ=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-freebsd-x64",
+        "name": "@typescript/typescript-freebsd-x64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-UMGDx5sTpzNw3WiPebH7l90IWfJggEd+egHt/q6p7/Cm3zqoV7VxkGXt+3DxPIw8CcmvAB0j3sVVfbhX+M4Tpw=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-linux-arm",
+        "name": "@typescript/typescript-linux-arm",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-gffT3xPz9sR7j/YJExkyPntrI0P2EP9XbOyWzth2/Gs0RstK+90RBcO0ncXoXy/beYll1SXw846Nf2zdnEz0QQ=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-linux-arm64",
+        "name": "@typescript/typescript-linux-arm64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-Qh4eU4/y3yDjnfjjyPYihMj5/ODIlmt+Bzu17OI+fiSRDW57QmU5SiN63exPRNJPKUzcc1INa1NXdrJ+MqHjUQ=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-linux-loong64",
+        "name": "@typescript/typescript-linux-loong64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-uEHck9i8hoAzXPiYRib1O7miOnz23SxIeVl6F4LXox+qov1K35jHcEW6VHKvZI+pyvl7fZEP4MCU5LYvIq1GuQ=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-linux-mips64el",
+        "name": "@typescript/typescript-linux-mips64el",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-R4KvAMnE43W5Qeqb0Ly56O3mWMWIAgsMyz36DCaycd5nbg/9kzm0liw3JocfRqyJY0KPmzFjbswozXyW0DnIYA=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-linux-ppc64",
+        "name": "@typescript/typescript-linux-ppc64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-DORx5b3sd/4S7eayxm4FQv+A7CrkUIGRaHiwI8oiHTAI1fAPWhF4J0vAlkC8biAlHSVVwxMQ3tjZ2/DVbnQiiA=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-linux-riscv64",
+        "name": "@typescript/typescript-linux-riscv64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-wf0jqEDOjrPRnKwYRyyJDRo11KMbvMFrU+q4zqKyChODBzvlkbhNQfKvLxQCcwTpdDaXSHZTVuh0JoCrKCUMHQ=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-linux-s390x",
+        "name": "@typescript/typescript-linux-s390x",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-IkwJc3L7yhytWd/ewjyxNDfOmswCm9GWMJT/ue/dU4aZNbwZeYAetq42VyLmsmSjvoX7z74X6ZaYCtzAr0EuGw=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-linux-x64",
+        "name": "@typescript/typescript-linux-x64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-EYdf2cNg7rgCWJnxCdJ+F3V39O8ihb37eHAu1LK8oAFizgTQbPOK7zHHXbPt8rX24COqODXeI3sIf0fCXG7H/A=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-netbsd-arm64",
+        "name": "@typescript/typescript-netbsd-arm64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-+polYF4MF04aPpO5FTkHran9yUQDSXqy5GiSDKpsll5jy3l3+g9QLhpf39T+ePtefhXLOGrLl0QIjkQP6VnelA=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-netbsd-x64",
+        "name": "@typescript/typescript-netbsd-x64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-8YIT0EHM/3dq10ZOVF/A7pc/YSMtbcecct4rWtexrnSCHOPcpC2KTLXfTCR6vDpnSiY12heNb1GiN/wu+T/FyA=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-openbsd-arm64",
+        "name": "@typescript/typescript-openbsd-arm64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-APT8+ClYnuYm1u9+kgGXoMj2VzWzcymwh2gNSQVySHfkRDGOTVkoWLjCmOQSaO+PoqQ57B0flRp9SA+7GnnkzQ=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-openbsd-x64",
+        "name": "@typescript/typescript-openbsd-x64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-yX7s+Q0Dln0Dt9tEzZsAjXXR/+ytBM7AlglaqyeMPxQszJ1JhlJdZ6jLA+IzldHtflX81em7lDao1xXu+aRRkg=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-sunos-x64",
+        "name": "@typescript/typescript-sunos-x64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-dLJDGaLZ1D4HPQn62u1n8mBDkJREwMsAkCdkwd4Ieqw+x3TUyTsqY0YiBCtE6H6OzzgGk3iuZ3vFWRS+E8/d1g=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-win32-arm64",
+        "name": "@typescript/typescript-win32-arm64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-Gyl1Vy6OsWesLzmq+EP0Fb7b4Nid5232AvcA2SFcdYreldpNtYFFofPjnt62y9hQy7VTaZp65ICJjuAQRaVcIQ=="
+      },
+      {
+        "path": "node_modules/@typescript/typescript-win32-x64",
+        "name": "@typescript/typescript-win32-x64",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-0BQ3HkAHHlKLSp1qRvf3SUhGpGsDuhB/jgFw75guyqbxJqEaS0Cw/VFO8i2nHglJUzQCRtMMR/IBAKE3ETMC4g=="
+      },
+      {
+        "path": "node_modules/@vitejs/plugin-react",
+        "name": "@vitejs/plugin-react",
+        "version": "6.1.2",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-fhJNGUdscQa4HkI0xFxwonWyhnVReCPDbXI7FH7jmzpnVCrFQI7PRrhWecO263610vOrs9tr2Y4xcf8uAdFxbw=="
+      },
+      {
+        "path": "node_modules/argparse",
+        "name": "argparse",
+        "version": "2.0.1",
+        "role": "dev_build",
+        "license": "Python-2.0",
+        "integrity": "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q=="
+      },
+      {
+        "path": "node_modules/csstype",
+        "name": "csstype",
+        "version": "3.2.3",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ=="
+      },
+      {
+        "path": "node_modules/detect-libc",
+        "name": "detect-libc",
+        "version": "2.1.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ=="
+      },
+      {
+        "path": "node_modules/fdir",
+        "name": "fdir",
+        "version": "6.5.0",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg=="
+      },
+      {
+        "path": "node_modules/fsevents",
+        "name": "fsevents",
+        "version": "2.3.3",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw=="
+      },
+      {
+        "path": "node_modules/is-extglob",
+        "name": "is-extglob",
+        "version": "2.1.1",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-SbKbANkN603Vi4jEZv49LeVJMn4yGwsbzZworEoyEiutsN3nJYdbO36zfhGJ6QEDpOZIFkDtnq5JRxmvl3jsoQ=="
+      },
+      {
+        "path": "node_modules/is-glob",
+        "name": "is-glob",
+        "version": "4.0.3",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-xelSayHH36ZgE7ZWhli7pW34hNbNl8Ojv5KVmkJD4hBdD3th8Tfk9vYasLM+mXWOZhFkgZfxhLSnrwRr4elSSg=="
+      },
+      {
+        "path": "node_modules/js-yaml",
+        "name": "js-yaml",
+        "version": "4.3.2",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA=="
+      },
+      {
+        "path": "node_modules/json-schema-to-typescript",
+        "name": "json-schema-to-typescript",
+        "version": "15.0.4",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-Su9oK8DR4xCmDsLlyvadkXzX6+GGXJpbhwoLtOGArAG61dvbW4YQmSEno2y66ahpIdmLMg6YUf/QHLgiwvkrHQ=="
+      },
+      {
+        "path": "node_modules/lightningcss",
+        "name": "lightningcss",
+        "version": "1.33.0",
+        "role": "dev_build",
+        "license": "MPL-2.0",
+        "integrity": "sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA=="
+      },
+      {
+        "path": "node_modules/lightningcss-android-arm64",
+        "name": "lightningcss-android-arm64",
+        "version": "1.33.0",
+        "role": "dev_build",
+        "license": "MPL-2.0",
+        "integrity": "sha512-gEpRTalKdosp4Bb8qWtc2iOgE5SeIHlpS1up9bFq2wAyYhl1UdTObYiHe98zEM9SQvSoqQZ1IQD0JNpg3Ml5pg=="
+      },
+      {
+        "path": "node_modules/lightningcss-darwin-arm64",
+        "name": "lightningcss-darwin-arm64",
+        "version": "1.33.0",
+        "role": "dev_build",
+        "license": "MPL-2.0",
+        "integrity": "sha512-Sciaz8eenNTKn9b3t7+xr0ipTp9YxKQY4npwQ3mrRuL0BAVHBLyZxofhaKBAVtzmtRZ/zTyo0/to4B1uWG/Djg=="
+      },
+      {
+        "path": "node_modules/lightningcss-darwin-x64",
+        "name": "lightningcss-darwin-x64",
+        "version": "1.33.0",
+        "role": "dev_build",
+        "license": "MPL-2.0",
+        "integrity": "sha512-Z5UPAxzrjlWNNyGy6i65cJzzvgJ5D3T6wMvs+gWpY9d7qRhANrxqAp6LhxIgZhWEw18RfJTGcRxjuLIBr+m8XQ=="
+      },
+      {
+        "path": "node_modules/lightningcss-freebsd-x64",
+        "name": "lightningcss-freebsd-x64",
+        "version": "1.33.0",
+        "role": "dev_build",
+        "license": "MPL-2.0",
+        "integrity": "sha512-QQM/Ti/hQajJwCY+RiWuCZ9sdtI/XQk7nDK5vC8kkdwixezOlDgvDx7+RT+QjK6FcFT4MpsuoBnHIo/O3StRRg=="
+      },
+      {
+        "path": "node_modules/lightningcss-linux-arm-gnueabihf",
+        "name": "lightningcss-linux-arm-gnueabihf",
+        "version": "1.33.0",
+        "role": "dev_build",
+        "license": "MPL-2.0",
+        "integrity": "sha512-N7FVBe6iS24MlM6R/4RBTxGhQheZGs7tiQ9U32UtF75NzP5Q7xWPRqLBCKxlRQRk3rY1jCIPLzx7WzOhuUIRLQ=="
+      },
+      {
+        "path": "node_modules/lightningcss-linux-arm64-gnu",
+        "name": "lightningcss-linux-arm64-gnu",
+        "version": "1.33.0",
+        "role": "dev_build",
+        "license": "MPL-2.0",
+        "integrity": "sha512-j2v/itmy4HlNxlc6voKXYgBqNi0Ng2LShg4z7GufpEgs05P+2suBVyi9I6YHq5uoVFx9ETin3eCEhLVyXGQnKg=="
+      },
+      {
+        "path": "node_modules/lightningcss-linux-arm64-musl",
+        "name": "lightningcss-linux-arm64-musl",
+        "version": "1.33.0",
+        "role": "dev_build",
+        "license": "MPL-2.0",
+        "integrity": "sha512-yiO5ROMuYQgXbC60yjZU5CYSFZGKXL0HFATXt9mHJn1+zW55oCtMI9NfcVhYLMFDL7gV7oBPon/EmMMGg2OvtQ=="
+      },
+      {
+        "path": "node_modules/lightningcss-linux-x64-gnu",
+        "name": "lightningcss-linux-x64-gnu",
+        "version": "1.33.0",
+        "role": "dev_build",
+        "license": "MPL-2.0",
+        "integrity": "sha512-ar+Ju7LmcN0Jo4FpL4hpFybwNG9/3A/Br5KW2n2jyODg3MEZXaDYADdemoNS+BDNfMgKvylJLj4S5tyRActuAg=="
+      },
+      {
+        "path": "node_modules/lightningcss-linux-x64-musl",
+        "name": "lightningcss-linux-x64-musl",
+        "version": "1.33.0",
+        "role": "dev_build",
+        "license": "MPL-2.0",
+        "integrity": "sha512-RYiYbkokw0trfKqqzfF55lginwEPrD3OJDfTuJzFs1MK6iFnDenaz1fqLLtX4ITG3OktJQXOeTaw1awrBAlZPw=="
+      },
+      {
+        "path": "node_modules/lightningcss-win32-arm64-msvc",
+        "name": "lightningcss-win32-arm64-msvc",
+        "version": "1.33.0",
+        "role": "dev_build",
+        "license": "MPL-2.0",
+        "integrity": "sha512-1K+MPfLSFVpphzpdbfkhlWk6wBrTObBzS2T6db10PNOZgR9GoVsAWzwNyuhUYYbTp23j+4RrncfujZ4uAzXvwA=="
+      },
+      {
+        "path": "node_modules/lightningcss-win32-x64-msvc",
+        "name": "lightningcss-win32-x64-msvc",
+        "version": "1.33.0",
+        "role": "dev_build",
+        "license": "MPL-2.0",
+        "integrity": "sha512-OlEICDx/Xl0FqSp4bry8zFnCvGpig3Gl4gCquvYwHuqJKEC1+n9NgDniFvqHGmMv1ZkqDJrDqKKSykTDX+ehuA=="
+      },
+      {
+        "path": "node_modules/lodash",
+        "name": "lodash",
+        "version": "4.18.1",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="
+      },
+      {
+        "path": "node_modules/minimist",
+        "name": "minimist",
+        "version": "1.2.8",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA=="
+      },
+      {
+        "path": "node_modules/nanoid",
+        "name": "nanoid",
+        "version": "3.3.20",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ=="
+      },
+      {
+        "path": "node_modules/picocolors",
+        "name": "picocolors",
+        "version": "1.1.1",
+        "role": "dev_build",
+        "license": "ISC",
+        "integrity": "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA=="
+      },
+      {
+        "path": "node_modules/picomatch",
+        "name": "picomatch",
+        "version": "4.0.7",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA=="
+      },
+      {
+        "path": "node_modules/postcss",
+        "name": "postcss",
+        "version": "8.5.32",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-LJlKCCAUFKOuZxipUdYw1NzIITEsPcgyOG9LkvRJvuKj/bRzbuRY0ARXvL0pWGpsZvn8jku+LMep2eU0seHp8g=="
+      },
+      {
+        "path": "node_modules/prettier",
+        "name": "prettier",
+        "version": "3.9.10",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-skGHTH1Yb9QvaTC4hWnRTzEYtCpApF0UMBPz+t/0ZPzP8ihefo/btKd+QA7pUE0fEwA1SbS/NmhyEcstdXOIdA=="
+      },
+      {
+        "path": "node_modules/react",
+        "name": "react",
+        "version": "19.3.0",
+        "role": "bundled_ui",
+        "license": "MIT",
+        "integrity": "sha512-E8LUcbtBWt20bbl2YoHfx4ZDBdxVTfOKtCZn9cDSJ4l6/nuoApcpIBcj47t2wZoVX8g2ZHuMHbiShgCR1T5Sog=="
+      },
+      {
+        "path": "node_modules/react-dom",
+        "name": "react-dom",
+        "version": "19.3.0",
+        "role": "bundled_ui",
+        "license": "MIT",
+        "integrity": "sha512-JDk8dgif51OjFoDE70+OT9ICyYr+69HlmihNwp1+Nsfbna3t5sIiCa9ZJktDmQ4/1b/rn26hIAR2uYXDMr5r0Q=="
+      },
+      {
+        "path": "node_modules/rolldown",
+        "name": "rolldown",
+        "version": "1.2.16",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-bWvlMpFKiTfDKfnK7FC2MPgPeWCf/Kpwsq49ApdW+FQaBZb6O6dZ4MAPbPUjp7hYQrw/RobqCzn64BRrQecGHw=="
+      },
+      {
+        "path": "node_modules/scheduler",
+        "name": "scheduler",
+        "version": "0.28.0",
+        "role": "bundled_ui",
+        "license": "MIT",
+        "integrity": "sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw=="
+      },
+      {
+        "path": "node_modules/source-map-js",
+        "name": "source-map-js",
+        "version": "1.2.2",
+        "role": "dev_build",
+        "license": "BSD-3-Clause",
+        "integrity": "sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw=="
+      },
+      {
+        "path": "node_modules/tinyglobby",
+        "name": "tinyglobby",
+        "version": "0.2.17",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g=="
+      },
+      {
+        "path": "node_modules/typescript",
+        "name": "typescript",
+        "version": "7.0.2",
+        "role": "dev_build",
+        "license": "Apache-2.0",
+        "integrity": "sha512-8FYau96o3NKOhbjKi/qNvG/W5jhzxkbdm5sj9AbZ/5T5sWqn3hJgLfGx27sRKZWTvyzCP8dLRBTf5tBTSRVUNA=="
+      },
+      {
+        "path": "node_modules/vite",
+        "name": "vite",
+        "version": "8.3.4",
+        "role": "dev_build",
+        "license": "MIT",
+        "integrity": "sha512-IftLE8phJhdNRIGNEV4JCCvfNScoZQVfcXaN8TQropWGJtOHcu+iAB9pHcuGvmEb/kddw0LBe/jS8ztdC6xdiQ=="
+      }
+    ]
+  },
+  "rust_crates": {
+    "lockfile": "apps/desktop/src-tauri/Cargo.lock",
+    "lockfile_sha256": "9483c39fee36a32eb1a07959ee9f12639dc9aeeaf05c8e90d6dbffac1ca10022",
+    "direct_dependencies": {
+      "tauri": "Apache-2.0 OR MIT",
+      "tauri-build": "Apache-2.0 OR MIT",
+      "reqwest": "Apache-2.0 OR MIT",
+      "serde": "Apache-2.0 OR MIT",
+      "serde_json": "Apache-2.0 OR MIT"
+    },
+    "crate_count": 450,
+    "crates": [
+      {
+        "name": "adler2",
+        "version": "2.0.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa"
+      },
+      {
+        "name": "aho-corasick",
+        "version": "1.1.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "c982642fa9e8606056828ee9a8505737230110bb1099153c79efe865c59d12ba"
+      },
+      {
+        "name": "alloc-no-stdlib",
+        "version": "3.0.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "c2fb6cfd47bf496ff64095c20eaba0c201404ee38714d4142fcfa1dc334fcc7a"
+      },
+      {
+        "name": "alloc-stdlib",
+        "version": "0.3.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "0b5c1865780388bfa186411ab5f247819487fc4864c6e9c3106611fa347586e1"
+      },
+      {
+        "name": "android_system_properties",
+        "version": "0.1.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ae221649c9976a6f6c56ae1facf410f3ddb33cc661c4b7b61020a912d4237fbc"
+      },
+      {
+        "name": "anyhow",
+        "version": "1.0.104",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "330a5ed07fa54e4702c9d6c4174f74427fc0ef6e214bbd677ae50a5099946470"
+      },
+      {
+        "name": "atk",
+        "version": "0.18.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "241b621213072e993be4f6f3a9e4b45f65b7e6faad43001be957184b7bb1824b"
+      },
+      {
+        "name": "atk-sys",
+        "version": "0.18.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "c5e48b684b0ca77d2bbadeef17424c2ea3c897d44d566a1617e7e8f30614d086"
+      },
+      {
+        "name": "atomic-waker",
+        "version": "1.1.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1505bd5d3d116872e7271a6d4e16d81d0c8570876c8de68093a09ac269d8aac0"
+      },
+      {
+        "name": "autocfg",
+        "version": "1.5.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53"
+      },
+      {
+        "name": "aws-lc-rs",
+        "version": "1.19.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "048006790404103c488e6c5616b3e7e702a71292aadda08e8f7698a9e0d2eb53"
+      },
+      {
+        "name": "aws-lc-sys",
+        "version": "0.47.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8bfbe32ac36b3c428696ce315464181bc4029d689fd58e3f2a4e58c252242f52"
+      },
+      {
+        "name": "base64",
+        "version": "0.21.7",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "9d297deb1925b89f2ccc13d7635fa0714f12c87adce1c75356b39ca9b7178567"
+      },
+      {
+        "name": "base64",
+        "version": "0.23.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5"
+      },
+      {
+        "name": "bit-set",
+        "version": "0.8.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "08807e080ed7f9d5433fa9b275196cfc35414f66a0c79d864dc51a0d825231a3"
+      },
+      {
+        "name": "bit-vec",
+        "version": "0.8.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "5e764a1d40d510daf35e07be9eb06e75770908c27d411ee6c92109c9840eaaf7"
+      },
+      {
+        "name": "bitflags",
+        "version": "1.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "bef38d45163c2f1dde094a7dfd33ccf595c92905c8f8f4fdc18d06fb1037718a"
+      },
+      {
+        "name": "bitflags",
+        "version": "2.13.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06"
+      },
+      {
+        "name": "block-buffer",
+        "version": "0.10.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3078c7629b62d3f0439517fa394996acacc5cbc91c5a20d8c658e77abd503a71"
+      },
+      {
+        "name": "block2",
+        "version": "0.6.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "cdeb9d870516001442e364c5220d3574d2da8dc765554b4a617230d33fa58ef5"
+      },
+      {
+        "name": "brotli",
+        "version": "9.1.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "627b7cfb0578f0eafce087a90fcd40add1231900b69e4d4de2d456260a4f5d81"
+      },
+      {
+        "name": "brotli-decompressor",
+        "version": "6.3.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "97d9071e5b45944c5a9c06baf13a7a65ffa2c88c204015967852c90869692c05"
+      },
+      {
+        "name": "bs58",
+        "version": "0.5.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "bf88ba1141d185c399bee5288d850d63b8369520c1eafc32a0430b5b6c287bf4"
+      },
+      {
+        "name": "bumpalo",
+        "version": "3.20.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "72f5acc6cb2ba439de613abc23857ec3d78374d8ed5ac84e9d11336e87da8649"
+      },
+      {
+        "name": "bytemuck",
+        "version": "1.25.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "95832e849adfb21180ccb6826a99da14e5d266ae5c2e668e1602cf234f153797"
+      },
+      {
+        "name": "byteorder",
+        "version": "1.5.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1fd0f2584146f6f2ef48085050886acf353beff7305ebd1ae69500e27c67f64b"
+      },
+      {
+        "name": "bytes",
+        "version": "1.12.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "fc652a48c352aef3ea3aed32080501cf3ef6ed5da78602a020c991775b0aff04"
+      },
+      {
+        "name": "cairo-rs",
+        "version": "0.18.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8ca26ef0159422fb77631dc9d17b102f253b876fe1586b03b803e63a309b4ee2"
+      },
+      {
+        "name": "cairo-sys-rs",
+        "version": "0.18.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "685c9fa8e590b8b3d678873528d83411db17242a73fccaed827770ea0fedda51"
+      },
+      {
+        "name": "camino",
+        "version": "1.2.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "bbbad30e4b4c14a39e3cc8aed085a12a327257c316619c93581e017bc52be591"
+      },
+      {
+        "name": "cargo-platform",
+        "version": "0.1.9",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e35af189006b9c0f00a064685c727031e3ed2d8020f7ba284d78cc2671bd36ea"
+      },
+      {
+        "name": "cargo_metadata",
+        "version": "0.19.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "dd5eb614ed4c27c5d706420e4320fbe3216ab31fa1c33cd8246ac36dae4479ba"
+      },
+      {
+        "name": "cargo_toml",
+        "version": "1.0.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "82f4b26e751e711a5302649417f2da046dce6391b2ea30a4820f37462314f0b9"
+      },
+      {
+        "name": "cc",
+        "version": "1.11.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "4ff2a8126fff0f8c839080d619675a585e61720bb12d2baceae45769fd66f155"
+      },
+      {
+        "name": "cesu8",
+        "version": "1.1.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "6d43a04d8753f35258c91f8ec639f792891f748a1edbd759cf1dcea3382ad83c"
+      },
+      {
+        "name": "cfb",
+        "version": "0.14.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "a347dcabdae9c31b0825fd6a8bed285ec9c2acb89c47827126d52fa4f59cece3"
+      },
+      {
+        "name": "cfg-expr",
+        "version": "0.15.8",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d067ad48b8650848b989a59a86c6c36a995d02d2bf778d45c3c5d57bc2718f02"
+      },
+      {
+        "name": "cfg-if",
+        "version": "1.0.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
+      },
+      {
+        "name": "cfg_aliases",
+        "version": "0.2.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527"
+      },
+      {
+        "name": "chacha20",
+        "version": "0.10.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "65c35e4b699c7e15ccbe7ee35c005e4fc0a278d22238a2857e6ce2dadeda1b06"
+      },
+      {
+        "name": "chrono",
+        "version": "0.4.45",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1aa79e62e7697b8e29b513a68abacf485adcd1fe8284a4316c5ae868e6633327"
+      },
+      {
+        "name": "cmake",
+        "version": "0.1.58",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "c0f78a02292a74a88ac736019ab962ece0bc380e3f977bf72e376c5d78ff0678"
+      },
+      {
+        "name": "combine",
+        "version": "4.6.9",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "4356eba6976435498d05a311ee9fc486da3bc81c200d3f0d7dd9703b41913f92"
+      },
+      {
+        "name": "cookie",
+        "version": "0.18.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1a373e3602691c3cdea496d2f0ee5935151e6168fe87739483c463db1b2f2f87"
+      },
+      {
+        "name": "core-foundation",
+        "version": "0.10.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b2a6cd9ae233e7f62ba4e9353e81a88df7fc8a5987b8d445b4d90c879bd156f6"
+      },
+      {
+        "name": "core-foundation-sys",
+        "version": "0.8.7",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "773648b94d0e5d620f64f280777445740e61fe701025087ec8b57f45c791888b"
+      },
+      {
+        "name": "core-graphics",
+        "version": "0.25.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "064badf302c3194842cf2c5d61f56cc88e54a759313879cdf03abdd27d0c3b97"
+      },
+      {
+        "name": "core-graphics-types",
+        "version": "0.2.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3d44a101f213f6c4cdc1853d4b78aef6db6bdfa3468798cc1d9912f4735013eb"
+      },
+      {
+        "name": "cpufeatures",
+        "version": "0.2.17",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "59ed5838eebb26a2bb2e58f6d5b5316989ae9d08bab10e0e6d103e656d1b0280"
+      },
+      {
+        "name": "cpufeatures",
+        "version": "0.3.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "5ca28b0ae3115b884660db4118d803791fd6756b6e88f39c0f3f7859060d7566"
+      },
+      {
+        "name": "crc32fast",
+        "version": "1.5.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "5f97d3416d5337d15c4b0d78c8c91df922ca143f57ec20e2d1c188333047ef04"
+      },
+      {
+        "name": "crossbeam-channel",
+        "version": "0.5.17",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "98b0cc327b5bc766e7fda9c9260cc0fa81b43a8e240440422dff70788e3f9ef1"
+      },
+      {
+        "name": "crossbeam-utils",
+        "version": "0.8.23",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "a31eee39dddec8330830986fcd7625edb5a24ec90ea038215273bbc3adb08ac6"
+      },
+      {
+        "name": "crypto-common",
+        "version": "0.1.7",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "78c8292055d1c1df0cce5d180393dc8cce0abec0a7102adb6c7b1eef6016d60a"
+      },
+      {
+        "name": "cssparser",
+        "version": "0.37.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8c9cdaae01d5ed7882b04d795e7f752f46ff52d2fa3b50a20d28c464510bba98"
+      },
+      {
+        "name": "cssparser-macros",
+        "version": "0.7.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d045de693cb712d0b22c6a64be5b953f67b3ce00ab5ad3dd5d8b441886ab8e1a"
+      },
+      {
+        "name": "ctor",
+        "version": "1.0.13",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "914a755b7c2d4af2bdcff7ce1739e2db9a1b81a9b07123d8015786ae03c0980d"
+      },
+      {
+        "name": "darling",
+        "version": "0.24.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ed17f5901b6630b993ca003def43f2f8ef4014fc13b047b57aad617ff32bc2ec"
+      },
+      {
+        "name": "darling_core",
+        "version": "0.24.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "6837e2cf7485aaae18f86181d2f0e9a7ed297a025e220aeabf63fdebd3a2ddff"
+      },
+      {
+        "name": "darling_macro",
+        "version": "0.24.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "2ac7135c3ef02b2f7833bbeb1be5ba7f966dcde8a87c6b87f65a778d71a02785"
+      },
+      {
+        "name": "dbus",
+        "version": "0.9.12",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3ab69f03cc8c4340c9c8e315114e1658e6775a9b16a04357973aa21cec22b32e"
+      },
+      {
+        "name": "deranged",
+        "version": "0.5.9",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "9e9de72ce2ad1f90dc62fa25f0f430ef85eb4b0d8fa0be4f30373bc40a21d28e"
+      },
+      {
+        "name": "derive_more",
+        "version": "2.1.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d751e9e49156b02b44f9c1815bcb94b984cdcc4396ecc32521c739452808b134"
+      },
+      {
+        "name": "derive_more-impl",
+        "version": "2.1.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "799a97264921d8623a957f6c3b9011f3b5492f557bbb7a5a19b7fa6d06ba8dcb"
+      },
+      {
+        "name": "digest",
+        "version": "0.10.7",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "9ed9a281f7bc9b7576e61468ba615a66a5c8cfdff42420a70aa82701a3b1e292"
+      },
+      {
+        "name": "dirs",
+        "version": "7.0.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8d57d423b3c82e89b9a24ca3091fee61f456a26edbd28d26c65906f4bc1dcd8f"
+      },
+      {
+        "name": "dirs-sys",
+        "version": "0.5.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e01a3366d27ee9890022452ee61b2b63a67e6f13f58900b651ff5665f0bb1fab"
+      },
+      {
+        "name": "dispatch2",
+        "version": "0.3.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1e0e367e4e7da84520dedcac1901e4da967309406d1e51017ae1abfb97adbd38"
+      },
+      {
+        "name": "displaydoc",
+        "version": "0.2.7",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "c6232dd377dcc64799954cbd3a9bb882e9cdc1308ccd87b1c098f1fb2eaf82a8"
+      },
+      {
+        "name": "dlopen2",
+        "version": "0.8.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "5e2c5bd4158e66d1e215c49b837e11d62f3267b30c92f1d171c4d3105e3dc4d4"
+      },
+      {
+        "name": "dlopen2_derive",
+        "version": "0.4.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "0fbbb781877580993a8707ec48672673ec7b81eeba04cfd2310bd28c08e47c8f"
+      },
+      {
+        "name": "dom_query",
+        "version": "0.28.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "fac5fca71e65e94cc718a6e2af65d6e0f9c6027751c2aa562fbb5087fda639bc"
+      },
+      {
+        "name": "dpi",
+        "version": "0.1.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d8b14ccef22fc6f5a8f4d7d768562a182c04ce9a3b3157b91390b52ddfdf1a76"
+      },
+      {
+        "name": "dtoa",
+        "version": "1.0.11",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "4c3cf4824e2d5f025c7b531afcb2325364084a16806f6d47fbc1f5fbd9960590"
+      },
+      {
+        "name": "dtoa-short",
+        "version": "0.3.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "cd1511a7b6a56299bd043a9c167a6d2bfb37bf84a6dfceaba651168adfb43c87"
+      },
+      {
+        "name": "dunce",
+        "version": "1.0.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "92773504d58c093f6de2459af4af33faa518c13451eb8f2b5698ed3d36e7c813"
+      },
+      {
+        "name": "dyn-clone",
+        "version": "1.0.20",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d0881ea181b1df73ff77ffaaf9c7544ecc11e82fba9b5f27b262a3c73a332555"
+      },
+      {
+        "name": "embed-resource",
+        "version": "3.0.12",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "6168487b5e7eb2673e6efe1200b1848016e436a6ca0b8031bf04bd9d493a249f"
+      },
+      {
+        "name": "embed_plist",
+        "version": "1.2.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "4ef6b89e5b37196644d8796de5268852ff179b44e96276cf4290264843743bb7"
+      },
+      {
+        "name": "equivalent",
+        "version": "1.0.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826"
+      },
+      {
+        "name": "erased-serde",
+        "version": "0.4.11",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1e59b668157f32d3459d4bd634861a06ffa2503a461ca5f0916b9f0252605e66"
+      },
+      {
+        "name": "fastrand",
+        "version": "2.5.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223"
+      },
+      {
+        "name": "fdeflate",
+        "version": "0.3.7",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1e6853b52649d4ac5c0bd02320cddc5ba956bdb407c4b75a2c6b75bf51500f8c"
+      },
+      {
+        "name": "field-offset",
+        "version": "0.3.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "38e2275cc4e4fc009b0669731a1e5ab7ebf11f469eaede2bab9309a5b4d6057f"
+      },
+      {
+        "name": "find-msvc-tools",
+        "version": "0.1.15",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1c66915cc5391097de7a2b0b972e8505aa33c0df401fd3a6811dbdb32881ba48"
+      },
+      {
+        "name": "flate2",
+        "version": "1.1.11",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "626d4928326b646e70f65ed36fc7cf9f206bdb68a0019ee7c6b4709da4e084c4"
+      },
+      {
+        "name": "fnv",
+        "version": "1.0.7",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3f9eec918d3f24069decb9af1554cad7c880e2da24a9afd88aca000531ab82c1"
+      },
+      {
+        "name": "foldhash",
+        "version": "0.2.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb"
+      },
+      {
+        "name": "foreign-types",
+        "version": "0.5.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d737d9aa519fb7b749cbc3b962edcf310a8dd1f4b67c91c4f83975dbdd17d965"
+      },
+      {
+        "name": "foreign-types-macros",
+        "version": "0.2.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ea5190182e6915eb873ddbc16e23b711b6eb1f9c00a0d0a3a91b5f6228475225"
+      },
+      {
+        "name": "foreign-types-shared",
+        "version": "0.3.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "aa9a19cbb55df58761df49b23516a86d432839add4af60fc256da840f66ed35b"
+      },
+      {
+        "name": "form_urlencoded",
+        "version": "1.2.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "cb4cb245038516f5f85277875cdaa4f7d2c9a0fa0468de06ed190163b1581fcf"
+      },
+      {
+        "name": "fs_extra",
+        "version": "1.3.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "42703706b716c37f96a77aea830392ad231f44c9e9a67872fa5548707e11b11c"
+      },
+      {
+        "name": "futures-channel",
+        "version": "0.3.34",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b1f9e3d69d39e4862ffed03ed071a76f9a13ba1d9109d355b0f0aa6b15e393c4"
+      },
+      {
+        "name": "futures-core",
+        "version": "0.3.34",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "92d699e522242e69e3003b94ecc1f960f3a5e015aa7c5d7486e65ad01dd94f5e"
+      },
+      {
+        "name": "futures-executor",
+        "version": "0.3.34",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "031b47cf1a3c6cc8bc2fc76cd437f521619387907d469316e7c0bc278f1f5432"
+      },
+      {
+        "name": "futures-io",
+        "version": "0.3.34",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "53c0fa8157de1303bfffdaa1cc2a673bfffb60102f76b0ef4441659124373fed"
+      },
+      {
+        "name": "futures-macro",
+        "version": "0.3.34",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "9fb9654ba8355388abeb8dcb4fc62f511300867002afc858860463bdd9fe0c44"
+      },
+      {
+        "name": "futures-sink",
+        "version": "0.3.34",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1944426bf7d03f1d14f708785e4b33efd750b36d48a157b836b3efc15ede8e1d"
+      },
+      {
+        "name": "futures-task",
+        "version": "0.3.34",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "cd417de3d1d015fc3bfd2b1ea46dfc7bab72ef86f1cc7cc9c78e728b34a6d1fd"
+      },
+      {
+        "name": "futures-util",
+        "version": "0.3.34",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "0d50a92467f8ba5dd6e3ee5d4bd04d73ab2e4e1c44474a0674821dfce14b79bc"
+      },
+      {
+        "name": "fyp-desktop",
+        "version": "0.1.0",
+        "source": "workspace",
+        "checksum": null
+      },
+      {
+        "name": "gdk",
+        "version": "0.18.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d9f245958c627ac99d8e529166f9823fb3b838d1d41fd2b297af3075093c2691"
+      },
+      {
+        "name": "gdk-pixbuf",
+        "version": "0.18.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "50e1f5f1b0bfb830d6ccc8066d18db35c487b1b2b1e8589b5dfe9f07e8defaec"
+      },
+      {
+        "name": "gdk-pixbuf-sys",
+        "version": "0.18.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3f9839ea644ed9c97a34d129ad56d38a25e6756f99f3a88e15cd39c20629caf7"
+      },
+      {
+        "name": "gdk-sys",
+        "version": "0.18.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "5c2d13f38594ac1e66619e188c6d5a1adb98d11b2fcf7894fc416ad76aa2f3f7"
+      },
+      {
+        "name": "gdkwayland-sys",
+        "version": "0.18.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "140071d506d223f7572b9f09b5e155afbd77428cd5cc7af8f2694c41d98dfe69"
+      },
+      {
+        "name": "gdkx11",
+        "version": "0.18.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3caa00e14351bebbc8183b3c36690327eb77c49abc2268dd4bd36b856db3fbfe"
+      },
+      {
+        "name": "gdkx11-sys",
+        "version": "0.18.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "6e2e7445fe01ac26f11601db260dd8608fe172514eb63b3b5e261ea6b0f4428d"
+      },
+      {
+        "name": "generic-array",
+        "version": "0.14.7",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "85649ca51fd72272d7821adaf274ad91c288277713d9c18820d8499a7ff69e9a"
+      },
+      {
+        "name": "getrandom",
+        "version": "0.2.17",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ff2abc00be7fca6ebc474524697ae276ad847ad0a6b3faa4bcb027e9a4614ad0"
+      },
+      {
+        "name": "getrandom",
+        "version": "0.3.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "899def5c37c4fd7b2664648c28120ecec138e4d395b459e5ca34f9cce2dd77fd"
+      },
+      {
+        "name": "getrandom",
+        "version": "0.4.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099"
+      },
+      {
+        "name": "gio",
+        "version": "0.18.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d4fc8f532f87b79cbc51a79748f16a6828fb784be93145a322fa14d06d354c73"
+      },
+      {
+        "name": "gio-sys",
+        "version": "0.18.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "37566df850baf5e4cb0dfb78af2e4b9898d817ed9263d1090a2df958c64737d2"
+      },
+      {
+        "name": "glib",
+        "version": "0.18.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "233daaf6e83ae6a12a52055f568f9d7cf4671dabb78ff9560ab6da230ce00ee5"
+      },
+      {
+        "name": "glib-macros",
+        "version": "0.18.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "0bb0228f477c0900c880fd78c8759b95c7636dbd7842707f49e132378aa2acdc"
+      },
+      {
+        "name": "glib-sys",
+        "version": "0.18.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "063ce2eb6a8d0ea93d2bf8ba1957e78dbab6be1c2220dd3daca57d5a9d869898"
+      },
+      {
+        "name": "glob",
+        "version": "0.3.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e4eba85ea1d0a966a983acd07deee566e67395d2d96b6fb39e62b5a833f1eb0b"
+      },
+      {
+        "name": "gobject-sys",
+        "version": "0.18.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "0850127b514d1c4a4654ead6dedadb18198999985908e6ffe4436f53c785ce44"
+      },
+      {
+        "name": "gtk",
+        "version": "0.18.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "fd56fb197bfc42bd5d2751f4f017d44ff59fbb58140c6b49f9b3b2bdab08506a"
+      },
+      {
+        "name": "gtk-sys",
+        "version": "0.18.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8f29a1c21c59553eb7dd40e918be54dccd60c52b049b75119d5d96ce6b624414"
+      },
+      {
+        "name": "gtk3-macros",
+        "version": "0.18.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "52ff3c5b21f14f0736fed6dcfc0bfb4225ebf5725f3c0209edeec181e4d73e9d"
+      },
+      {
+        "name": "hashbrown",
+        "version": "0.12.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8a9ee70c43aaf417c914396645a0fa852624801b24ebb7ae78fe8272889ac888"
+      },
+      {
+        "name": "hashbrown",
+        "version": "0.17.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a"
+      },
+      {
+        "name": "heck",
+        "version": "0.4.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "95505c38b4572b2d910cecb0281560f54b440a19336cbbcb27bf6ce6adc6f5a8"
+      },
+      {
+        "name": "heck",
+        "version": "0.5.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea"
+      },
+      {
+        "name": "hex",
+        "version": "0.4.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70"
+      },
+      {
+        "name": "html5ever",
+        "version": "0.39.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "46a1761807faccc9a19e86944bbf40610014066306f96edcdedc2fb714bcb7b8"
+      },
+      {
+        "name": "http",
+        "version": "1.5.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "918d3568bebf352712bc2ef3d46a8bcf1a75b373be6539de198e9105cbbf9ce0"
+      },
+      {
+        "name": "http-body",
+        "version": "1.1.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ca2a8f2913ee65f60facd6a5905613afaa448497a0230cc41ce022d93290bc2c"
+      },
+      {
+        "name": "http-body-util",
+        "version": "0.1.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "23169fe34a5fbcdd3f3862e78fb9b6fccd5f02a6dc6f732547005d45631ce71c"
+      },
+      {
+        "name": "httparse",
+        "version": "1.10.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "6dbf3de79e51f3d586ab4cb9d5c3e2c14aa28ed23d180cf89b4df0454a69cc87"
+      },
+      {
+        "name": "hyper",
+        "version": "1.12.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "2c3e324da4c95177d6291d4c8730197c0d1822f8a9766814a4a44fa5ab797c9c"
+      },
+      {
+        "name": "hyper-rustls",
+        "version": "0.27.10",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "dfa8e654703247911e29c23fbeaa261834bd9bb74efba2f9acddc37bfb127f53"
+      },
+      {
+        "name": "hyper-util",
+        "version": "0.1.21",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ddc03d96684f9226b8a787cdb71488417b53ab5ea8fdb1dac946cb9431cc8bff"
+      },
+      {
+        "name": "iana-time-zone",
+        "version": "0.1.65",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e31bc9ad994ba00e440a8aa5c9ef0ec67d5cb5e5cb0cc7f8b744a35b389cc470"
+      },
+      {
+        "name": "iana-time-zone-haiku",
+        "version": "0.1.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "f31827a206f56af32e590ba56d5d2d085f558508192593743f16b2306495269f"
+      },
+      {
+        "name": "ico",
+        "version": "0.6.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d75e94d66081e4d8dcd098bd8dc5254800fea14a26389b298410158d834de167"
+      },
+      {
+        "name": "icu_collections",
+        "version": "2.4.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "fe090a42a0d3140fed8c63263ed1fecc02422cb2f4bfe55cd8de2de1b8e105dd"
+      },
+      {
+        "name": "icu_locale_core",
+        "version": "2.4.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "25d29b57c17c6528d0dc4c2141cfa2d08200465acb537a3909c8b9b8a4a984c0"
+      },
+      {
+        "name": "icu_normalizer",
+        "version": "2.4.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "404a3b8c486f205c87fe7f23ab6894d84a4ad76d6e4671ae1981ba7def87c599"
+      },
+      {
+        "name": "icu_normalizer_data",
+        "version": "2.4.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "20f0088bfb7441f7a37fa0c9e20cb1e9cba1cac6b9ce8cd2a6dc44294f8e8cbc"
+      },
+      {
+        "name": "icu_properties",
+        "version": "2.4.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "2ea83d991c56158f7cf898bf86436c1dfe7c07ee82fe88951f2695c9f37a379f"
+      },
+      {
+        "name": "icu_properties_data",
+        "version": "2.4.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b98f29af82d02b163fe50161388350e743bb3107cc8e8c2f7314cb505faddfcf"
+      },
+      {
+        "name": "icu_provider",
+        "version": "2.4.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "413099315636c588ee8f011190b329b971a09a8fae9d157e01dcae8379468514"
+      },
+      {
+        "name": "ident_case",
+        "version": "1.0.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b9e0384b61958566e926dc50660321d12159025e767c18e043daf26b70104c39"
+      },
+      {
+        "name": "idna",
+        "version": "1.1.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3b0875f23caa03898994f6ddc501886a45c7d3d62d04d2d90788d47be1b1e4de"
+      },
+      {
+        "name": "idna_adapter",
+        "version": "1.2.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "cb68373c0d6620ef8105e855e7745e18b0d00d3bdb07fb532e434244cdb9a714"
+      },
+      {
+        "name": "indexmap",
+        "version": "1.9.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "bd070e393353796e801d209ad339e89596eb4c8d430d18ede6a1cced8fafbd99"
+      },
+      {
+        "name": "indexmap",
+        "version": "2.14.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855"
+      },
+      {
+        "name": "infer",
+        "version": "0.22.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "f4200d433cbd5178df7797c9c2e75b348b728e39631cf14520d1e2fc424201f4"
+      },
+      {
+        "name": "ipnet",
+        "version": "2.12.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "791930b43c0d5973160d90a8f3894509f2b273430f5c5c73b668636d0287c5c0"
+      },
+      {
+        "name": "itoa",
+        "version": "1.0.18",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682"
+      },
+      {
+        "name": "javascriptcore-rs",
+        "version": "1.1.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ca5671e9ffce8ffba57afc24070e906da7fc4b1ba66f2cabebf61bf2ea257fcc"
+      },
+      {
+        "name": "javascriptcore-rs-sys",
+        "version": "1.1.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "af1be78d14ffa4b75b66df31840478fef72b51f8c2465d4ca7c194da9f7a5124"
+      },
+      {
+        "name": "jiff",
+        "version": "0.2.41",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "fcefdcefac59ac8f8401852e3427d55610481fc41e6625c39bac62d2d771623a"
+      },
+      {
+        "name": "jiff-core",
+        "version": "0.1.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "77a24020db0ee88d1c681d677681bd31f9f4ea189a455425223d52ce4f1508aa"
+      },
+      {
+        "name": "jiff-static",
+        "version": "0.2.41",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "203edf9b0ce4083ec8fbf4adc823eac89768ea994b4953fc0dab1b90083234dd"
+      },
+      {
+        "name": "jiff-tzdb",
+        "version": "0.1.9",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "fa8377070c6bae868759445e5a77f66d84f0b72f3a054bfb00e6d038b8282da7"
+      },
+      {
+        "name": "jiff-tzdb-platform",
+        "version": "0.1.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "875a5a69ac2bab1a891711cf5eccbec1ce0341ea805560dcd90b7a2e925132e8"
+      },
+      {
+        "name": "jni",
+        "version": "0.21.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1a87aa2bb7d2af34197c04845522473242e1aa17c12f4935d5856491a7fb8c97"
+      },
+      {
+        "name": "jni",
+        "version": "0.22.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "5efd9a482cf3a427f00d6b35f14332adc7902ce91efb778580e180ff90fa3498"
+      },
+      {
+        "name": "jni-macros",
+        "version": "0.22.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "a00109accc170f0bdb141fed3e393c565b6f5e072365c3bd58f5b062591560a3"
+      },
+      {
+        "name": "jni-sys",
+        "version": "0.3.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "41a652e1f9b6e0275df1f15b32661cf0d4b78d4d87ddec5e0c3c20f097433258"
+      },
+      {
+        "name": "jni-sys",
+        "version": "0.4.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "c6377a88cb3910bee9b0fa88d4f42e1d2da8e79915598f65fb0c7ee14c878af2"
+      },
+      {
+        "name": "jni-sys-macros",
+        "version": "0.4.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "38c0b942f458fe50cdac086d2f946512305e5631e720728f2a61aabcd47a6264"
+      },
+      {
+        "name": "jobserver",
+        "version": "0.1.35",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1c00acbd29eabad4a2392fa0e921c874934dbbf4194312ad20f04a0ed67a3cb3"
+      },
+      {
+        "name": "js-sys",
+        "version": "0.3.107",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8dc09d2154098bbf4ef54eab6b117a3c24cbbffe94046b16ee6d6d4510584d3a"
+      },
+      {
+        "name": "json-patch",
+        "version": "4.2.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "7421438de105a0827e44fadd05377727847d717c80ce29a229f85fd04c427b72"
+      },
+      {
+        "name": "jsonptr",
+        "version": "0.7.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "a5a3cc660ba5d72bce0b3bb295bf20847ccbb40fd423f3f05b61273672e561fe"
+      },
+      {
+        "name": "keyboard-types",
+        "version": "0.8.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "0fbe853b403ae61a04233030ae8a79d94975281ed9770a1f9e246732b534b28d"
+      },
+      {
+        "name": "libappindicator",
+        "version": "0.9.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "03589b9607c868cc7ae54c0b2a22c8dc03dd41692d48f2d7df73615c6a95dc0a"
+      },
+      {
+        "name": "libappindicator-sys",
+        "version": "0.9.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "6e9ec52138abedcc58dc17a7c6c0c00a2bdb4f3427c7f63fa97fd0d859155caf"
+      },
+      {
+        "name": "libc",
+        "version": "0.2.191",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
+      },
+      {
+        "name": "libdbus-sys",
+        "version": "0.2.7",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "328c4789d42200f1eeec05bd86c9c13c7f091d2ba9a6ea35acdf51f31bc0f043"
+      },
+      {
+        "name": "libloading",
+        "version": "0.7.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b67380fd3b2fbe7527a606e18729d21c6f3951633d0500574c4dc22d2d638b9f"
+      },
+      {
+        "name": "libredox",
+        "version": "0.1.25",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "61ff90caf6077a803a240f62fdbe88645a890bbca49ef8174c3cb0404362171d"
+      },
+      {
+        "name": "litemap",
+        "version": "0.8.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "47d9d19d1d6efa0109d2f65ff4c85cddd50bd572e5a00127ab10987290bcefae"
+      },
+      {
+        "name": "lock_api",
+        "version": "0.4.14",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "224399e74b87b5f3557511d98dff8b14089b3dadafcab6bb93eab67d3aace965"
+      },
+      {
+        "name": "log",
+        "version": "0.4.35",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
+      },
+      {
+        "name": "lru-slab",
+        "version": "0.1.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "4050469837a6ff301cd14c1f8f24f88549e6d548f24f64e2148eb0f72cebc51f"
+      },
+      {
+        "name": "markup5ever",
+        "version": "0.39.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "7122d987ec5f704ee56f6e5b41a7d93722e9aae27ae07cafa4036c4d3f9757de"
+      },
+      {
+        "name": "memchr",
+        "version": "2.8.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
+      },
+      {
+        "name": "memoffset",
+        "version": "0.9.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "488016bfae457b036d996092f6cb448677611ce4449e970ceaf42695203f218a"
+      },
+      {
+        "name": "mime",
+        "version": "0.3.18",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d5848f5a9e8117cf94f2f90faac24a87ff81600ff8628c1e3deaab572e76bfa1"
+      },
+      {
+        "name": "miniz_oxide",
+        "version": "0.8.9",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1fa76a2c86f704bdb222d66965fb3d63269ce38518b83cb0575fca855ebb6316"
+      },
+      {
+        "name": "miniz_oxide",
+        "version": "0.9.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b63fbc4a50860e98e7b2aa7804ded1db5cbc3aff9193adaff57a6931bf7c4b4c"
+      },
+      {
+        "name": "mio",
+        "version": "1.2.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1788edb87fdc09c7e26304471e2f5be8cdefb1b6930d6e3985fc02ff53bf86ee"
+      },
+      {
+        "name": "muda",
+        "version": "0.20.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "cca139e57da4383727f189e43e66e84fa372347027fc996f9f1a007ec0a37996"
+      },
+      {
+        "name": "ndk",
+        "version": "0.9.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "c3f42e7bbe13d351b6bead8286a43aac9534b82bd3cc43e47037f012ebfd62d4"
+      },
+      {
+        "name": "ndk-context",
+        "version": "0.1.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "27b02d87554356db9e9a873add8782d4ea6e3e58ea071a9adb9a2e8ddb884a8b"
+      },
+      {
+        "name": "ndk-sys",
+        "version": "0.6.0+11769913",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ee6cda3051665f1fb8d9e08fc35c96d5a244fb1be711a03b71118828afc9a873"
+      },
+      {
+        "name": "new_debug_unreachable",
+        "version": "1.0.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "650eef8c711430f1a879fdd01d4745a7deea475becfb90269c06775983bbf086"
+      },
+      {
+        "name": "num-conv",
+        "version": "0.2.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "521739c6d2bac4aa25192232afe6841231376b2b26d4d9fae5ecf8ca5772e441"
+      },
+      {
+        "name": "num-traits",
+        "version": "0.2.19",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841"
+      },
+      {
+        "name": "num_enum",
+        "version": "0.7.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "5d0bca838442ec211fa11de3a8b0e0e8f3a4522575b5c4c06ed722e005036f26"
+      },
+      {
+        "name": "num_enum_derive",
+        "version": "0.7.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "680998035259dcfcafe653688bf2aa6d3e2dc05e98be6ab46afb089dc84f1df8"
+      },
+      {
+        "name": "objc2",
+        "version": "0.6.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "08849bbd4767dfae9457696856ae1c84fe4e0281bbe4a7abff2d0e06fb7981f8"
+      },
+      {
+        "name": "objc2-app-kit",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d49e936b501e5c5bf01fda3a9452ff86dc3ea98ad5f283e1455153142d97518c"
+      },
+      {
+        "name": "objc2-cloud-kit",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "73ad74d880bb43877038da939b7427bba67e9dd42004a18b809ba7d87cee241c"
+      },
+      {
+        "name": "objc2-core-data",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "0b402a653efbb5e82ce4df10683b6b28027616a2715e90009947d50b8dd298fa"
+      },
+      {
+        "name": "objc2-core-foundation",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "2a180dd8642fa45cdb7dd721cd4c11b1cadd4929ce112ebd8b9f5803cc79d536"
+      },
+      {
+        "name": "objc2-core-graphics",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e022c9d066895efa1345f8e33e584b9f958da2fd4cd116792e15e07e4720a807"
+      },
+      {
+        "name": "objc2-core-image",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e5d563b38d2b97209f8e861173de434bd0214cf020e3423a52624cd1d989f006"
+      },
+      {
+        "name": "objc2-core-location",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ca347214e24bc973fc025fd0d36ebb179ff30536ed1f80252706db19ee452009"
+      },
+      {
+        "name": "objc2-core-text",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "0cde0dfb48d25d2b4862161a4d5fcc0e3c24367869ad306b0c9ec0073bfed92d"
+      },
+      {
+        "name": "objc2-encode",
+        "version": "4.1.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ef25abbcd74fb2609453eb695bd2f860d389e457f67dc17cafc8b8cbc89d0c33"
+      },
+      {
+        "name": "objc2-exception-helper",
+        "version": "0.1.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "c7a1c5fbb72d7735b076bb47b578523aedc40f3c439bea6dfd595c089d79d98a"
+      },
+      {
+        "name": "objc2-foundation",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e3e0adef53c21f888deb4fa59fc59f7eb17404926ee8a6f59f5df0fd7f9f3272"
+      },
+      {
+        "name": "objc2-io-surface",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "180788110936d59bab6bd83b6060ffdfffb3b922ba1396b312ae795e1de9d81d"
+      },
+      {
+        "name": "objc2-quartz-core",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "96c1358452b371bf9f104e21ec536d37a650eb10f7ee379fff67d2e08d537f1f"
+      },
+      {
+        "name": "objc2-ui-kit",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d87d638e33c06f577498cbcc50491496a3ed4246998a7fbba7ccb98b1e7eab22"
+      },
+      {
+        "name": "objc2-user-notifications",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "9df9128cbbfef73cda168416ccf7f837b62737d748333bfe9ab71c245d76613e"
+      },
+      {
+        "name": "objc2-web-kit",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b2e5aaab980c433cf470df9d7af96a7b46a9d892d521a2cbbb2f8a4c16751e7f"
+      },
+      {
+        "name": "once_cell",
+        "version": "1.21.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
+      },
+      {
+        "name": "openssl-probe",
+        "version": "0.2.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "7e036b411754132fd6b74e94b74e9a13c5cf606fa93d1885c35860d3060820b1"
+      },
+      {
+        "name": "option-ext",
+        "version": "0.2.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "04744f49eae99ab78e0d5c0b603ab218f515ea8cfe5a456d7629ad883a3b6e7d"
+      },
+      {
+        "name": "pango",
+        "version": "0.18.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "7ca27ec1eb0457ab26f3036ea52229edbdb74dee1edd29063f5b9b010e7ebee4"
+      },
+      {
+        "name": "pango-sys",
+        "version": "0.18.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "436737e391a843e5933d6d9aa102cb126d501e815b83601365a948a518555dc5"
+      },
+      {
+        "name": "parking_lot",
+        "version": "0.12.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "93857453250e3077bd71ff98b6a65ea6621a19bb0f559a85248955ac12c45a1a"
+      },
+      {
+        "name": "parking_lot_core",
+        "version": "0.9.12",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "2621685985a2ebf1c516881c026032ac7deafcda1a2c9b7850dc81e3dfcb64c1"
+      },
+      {
+        "name": "percent-encoding",
+        "version": "2.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220"
+      },
+      {
+        "name": "phf",
+        "version": "0.13.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "c1562dc717473dbaa4c1f85a36410e03c047b2e7df7f45ee938fbef64ae7fadf"
+      },
+      {
+        "name": "phf_codegen",
+        "version": "0.13.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "49aa7f9d80421bca176ca8dbfebe668cc7a2684708594ec9f3c0db0805d5d6e1"
+      },
+      {
+        "name": "phf_generator",
+        "version": "0.13.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "135ace3a761e564ec88c03a77317a7c6b80bb7f7135ef2544dbe054243b89737"
+      },
+      {
+        "name": "phf_macros",
+        "version": "0.13.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "812f032b54b1e759ccd5f8b6677695d5268c588701effba24601f6932f8269ef"
+      },
+      {
+        "name": "phf_shared",
+        "version": "0.13.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e57fef6bc5981e38c2ce2d63bfa546861309f875b8a75f092d1d54ae2d64f266"
+      },
+      {
+        "name": "pin-project-lite",
+        "version": "0.2.17",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd"
+      },
+      {
+        "name": "pkg-config",
+        "version": "0.3.34",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "f6b464fbc74e149a392436b17d523f769e057cb6877f6a5c4618bc6f11800548"
+      },
+      {
+        "name": "plist",
+        "version": "1.10.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "327a4cb2ad49dc48adfdc9da89e22c64d488b508c67a044d71ba729e4521a285"
+      },
+      {
+        "name": "png",
+        "version": "0.18.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "60769b8b31b2a9f263dae2776c37b1b28ae246943cf719eb6946a1db05128a61"
+      },
+      {
+        "name": "portable-atomic",
+        "version": "1.15.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "05c8b63e8d9609db387f0324918f81d68fe27748f084ef092fb35954d0539a85"
+      },
+      {
+        "name": "portable-atomic-util",
+        "version": "0.2.8",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "10ab3eb7f3becc3a1cbc4f2c6f20267996cfc1a6467a873763411b136a122715"
+      },
+      {
+        "name": "potential_utf",
+        "version": "0.1.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d83eb9bc6d8e5cf568e7a1101d60ee05e81ed50ea106026f3d18deeb046d7661"
+      },
+      {
+        "name": "powerfmt",
+        "version": "0.2.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "4a6394b9e965e73d0a289ee54f589087e2c676aedf60885baf52c76b771e4958"
+      },
+      {
+        "name": "precomputed-hash",
+        "version": "0.1.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "925383efa346730478fb4838dbe9137d2a47675ad789c546d150a6e1dd4ab31c"
+      },
+      {
+        "name": "proc-macro-crate",
+        "version": "1.3.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "7f4c021e1093a56626774e81216a4ce732a735e5bad4868a03f3ed65ca0c3919"
+      },
+      {
+        "name": "proc-macro-crate",
+        "version": "2.0.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b00f26d3400549137f92511a46ac1cd8ce37cb5598a96d382381458b992a5d24"
+      },
+      {
+        "name": "proc-macro-crate",
+        "version": "3.5.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e67ba7e9b2b56446f1d419b1d807906278ffa1a658a8a5d8a39dcb1f5a78614f"
+      },
+      {
+        "name": "proc-macro-error",
+        "version": "1.0.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "da25490ff9892aab3fcf7c36f08cfb902dd3e71ca0f9f9517bea02a73a5ce38c"
+      },
+      {
+        "name": "proc-macro-error-attr",
+        "version": "1.0.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "a1be40180e52ecc98ad80b184934baf3d0d29f979574e439af5a55274b35f869"
+      },
+      {
+        "name": "proc-macro2",
+        "version": "1.0.107",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9"
+      },
+      {
+        "name": "quick-xml",
+        "version": "0.42.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "41b1177fdf999d2321d3fb46ff47159d9c1fb9ad66a4879f8c50a0b504615e9b"
+      },
+      {
+        "name": "quinn",
+        "version": "0.11.12",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "4051e23e9185c255a7e33ef59cdbca87a22d359052eecd22fc6b901fb37d9d11"
+      },
+      {
+        "name": "quinn-proto",
+        "version": "0.11.19",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "0e750cca55fe4f0439a15d0bb529da9651e79993e8e72c61a899a36d462befbe"
+      },
+      {
+        "name": "quinn-udp",
+        "version": "0.5.16",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "af66907df18639dcf4db56ca65490cabc4b27a97dbadd96f2926cca73298f016"
+      },
+      {
+        "name": "quote",
+        "version": "1.0.47",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001"
+      },
+      {
+        "name": "r-efi",
+        "version": "5.3.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "69cdb34c158ceb288df11e18b4bd39de994f6657d83847bdffdbd7f346754b0f"
+      },
+      {
+        "name": "r-efi",
+        "version": "6.0.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf"
+      },
+      {
+        "name": "rand",
+        "version": "0.10.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "65c9fb96cbc91e3478eaae79a69fcd3f1ae4ad052e471fe6732fff548984b4af"
+      },
+      {
+        "name": "rand_core",
+        "version": "0.10.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "63b8176103e19a2643978565ca18b50549f6101881c443590420e4dc998a3c69"
+      },
+      {
+        "name": "rand_pcg",
+        "version": "0.10.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "caa0f4137e1c0a72f4c651489402276c8e8e1cf081f3b0ba156d2cbeef09e86a"
+      },
+      {
+        "name": "raw-window-handle",
+        "version": "0.6.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "20675572f6f24e9e76ef639bc5552774ed45f1c30e2951e1e99c59888861c539"
+      },
+      {
+        "name": "redox_syscall",
+        "version": "0.5.18",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ed2bf2547551a7053d6fdfafda3f938979645c44812fbfcda098faae3f1a362d"
+      },
+      {
+        "name": "redox_users",
+        "version": "0.5.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "60dc65c0ff1a7ae1294b0c67b9f14baf70b644404010370171787bfac1038fc0"
+      },
+      {
+        "name": "ref-cast",
+        "version": "1.0.27",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "7e440fb4e4b4147295338efb76001ab9e4efc0e5839df2c47fc5ac2381d365c3"
+      },
+      {
+        "name": "ref-cast-impl",
+        "version": "1.0.27",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "92ecd8964f8453721699a1ed72037b0db49ce2f5a5138486ee89bed6f67cdf3a"
+      },
+      {
+        "name": "regex",
+        "version": "1.13.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "f020237b6c8eed93db2e2cb53c00c60a8e1bc73da7d073199a1180401450218d"
+      },
+      {
+        "name": "regex-automata",
+        "version": "0.4.18",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ad8553b9b26413251cbf30e620595c7a41b3887f03da04579c0e6b0d6a06b4b2"
+      },
+      {
+        "name": "regex-syntax",
+        "version": "0.8.11",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d6f6ff9a378485b298a5286656da665ba74413d36db0979633275d2e708145d4"
+      },
+      {
+        "name": "reqwest",
+        "version": "0.13.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "16a1cfa75cc186dd73d5818e510e042e40927bccc9c236b061cea97e1eb08029",
+        "direct_dependency": true,
+        "license": "Apache-2.0 OR MIT"
+      },
+      {
+        "name": "ring",
+        "version": "0.17.14",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "a4689e6c2294d81e88dc6261c768b63bc4fcdb852be6d1352498b114f61383b7"
+      },
+      {
+        "name": "rustc-hash",
+        "version": "2.1.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "6b1e7f9a428571be2dc5bc0505c13fb6bf936822b894ec87abf8a08a4e51742d"
+      },
+      {
+        "name": "rustc_version",
+        "version": "0.4.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "cfcb3a22ef46e85b45de6ee7e79d063319ebb6594faafcf1c225ea92ab6e9b92"
+      },
+      {
+        "name": "rustls",
+        "version": "0.23.46",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "48e13bd8c0e9365c43cfa5c9e8f9ad49d3c8444926c9aac819e0e4dc503c8fdf"
+      },
+      {
+        "name": "rustls-native-certs",
+        "version": "0.8.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "4a073f5dc7469f984c52ad2752b63b0807745133b6de880b7b64c1ac4c48aec4"
+      },
+      {
+        "name": "rustls-pki-types",
+        "version": "1.15.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "2f4925028c7eb5d1fcdaf196971378ed9d2c1c4efc7dc5d011256f76c99c0a96"
+      },
+      {
+        "name": "rustls-platform-verifier",
+        "version": "0.7.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1167586491e2b18b8bfbb293e8180ec17c201c4f076d7cb3070ca964e7598f98"
+      },
+      {
+        "name": "rustls-platform-verifier-android",
+        "version": "0.2.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "eec689c0bc40ff2458a5977b6619cb718087084a18e02a131c599b62d05e1a5f"
+      },
+      {
+        "name": "rustls-webpki",
+        "version": "0.103.16",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "4443b1b6d39d7c663139942cc4558262562d2c84123bb6282ef177009ca8b281"
+      },
+      {
+        "name": "rustversion",
+        "version": "1.0.23",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
+      },
+      {
+        "name": "same-file",
+        "version": "1.0.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "93fc1dc3aaa9bfed95e02e6eadabb4baf7e3078b0bd1b4d7b6b0b68378900502"
+      },
+      {
+        "name": "schannel",
+        "version": "0.1.30",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "9cb23c424d8ee841bb4d813677ca237e2a610067d594fec130f87d6093495ab5"
+      },
+      {
+        "name": "schemars",
+        "version": "0.8.22",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3fbf2ae1b8bc8e02df939598064d22402220cd5bbcca1c76f7d6a310974d5615"
+      },
+      {
+        "name": "schemars",
+        "version": "0.9.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "4cd191f9397d57d581cddd31014772520aa448f65ef991055d7f61582c65165f"
+      },
+      {
+        "name": "schemars",
+        "version": "1.2.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ab508826f74a77ca9d5aba6ff19b522583ee3eaf28a19384ff3d0e5835fadf6e"
+      },
+      {
+        "name": "schemars_derive",
+        "version": "0.8.22",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "32e265784ad618884abaea0600a9adf15393368d840e0222d101a072f3f7534d"
+      },
+      {
+        "name": "scopeguard",
+        "version": "1.2.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49"
+      },
+      {
+        "name": "security-framework",
+        "version": "3.7.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b7f4bc775c73d9a02cde8bf7b2ec4c9d12743edf609006c7facc23998404cd1d"
+      },
+      {
+        "name": "security-framework-sys",
+        "version": "2.17.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "6ce2691df843ecc5d231c0b14ece2acc3efb62c0a398c7e1d875f3983ce020e3"
+      },
+      {
+        "name": "selectors",
+        "version": "0.38.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8adfa1c298912827b8a28b223b3b874357397ae706e6190acd9bf28cee99114d"
+      },
+      {
+        "name": "semver",
+        "version": "1.0.28",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd"
+      },
+      {
+        "name": "serde",
+        "version": "1.0.229",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba",
+        "direct_dependency": true,
+        "license": "Apache-2.0 OR MIT"
+      },
+      {
+        "name": "serde-untagged",
+        "version": "0.1.9",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "f9faf48a4a2d2693be24c6289dbe26552776eb7737074e6722891fadbe6c5058"
+      },
+      {
+        "name": "serde_core",
+        "version": "1.0.229",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48"
+      },
+      {
+        "name": "serde_derive",
+        "version": "1.0.229",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348"
+      },
+      {
+        "name": "serde_derive_internals",
+        "version": "0.29.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "18d26a20a969b9e3fdf2fc2d9f21eda6c40e2de84c9408bb5d3b05d499aae711"
+      },
+      {
+        "name": "serde_json",
+        "version": "1.0.154",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6",
+        "direct_dependency": true,
+        "license": "Apache-2.0 OR MIT"
+      },
+      {
+        "name": "serde_repr",
+        "version": "0.1.21",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8d3b1629de253c70a0508c3899572da79ca359fdab27c7920ff00406df418906"
+      },
+      {
+        "name": "serde_spanned",
+        "version": "0.6.9",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "bf41e0cfaf7226dca15e8197172c295a782857fcb97fad1808a166870dee75a3"
+      },
+      {
+        "name": "serde_spanned",
+        "version": "1.1.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "9c187e0a369471c550af028cba56d4f4fa2a489ad28151ae95a4d340a2a8b782"
+      },
+      {
+        "name": "serde_with",
+        "version": "3.24.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "df9adc193c780ef8f159aee8b61e2d5801aaa555e6eb0947fe45530ec506296f"
+      },
+      {
+        "name": "serde_with_macros",
+        "version": "3.24.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3e17bbc68e28663bbbb90df47e058aa7eda4fb445b89fe70457bb94fbccf6e49"
+      },
+      {
+        "name": "serialize-to-javascript",
+        "version": "0.1.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "04f3666a07a197cdb77cdf306c32be9b7f598d7060d50cfd4d5aa04bfd92f6c5"
+      },
+      {
+        "name": "serialize-to-javascript-impl",
+        "version": "0.1.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "772ee033c0916d670af7860b6e1ef7d658a4629a6d0b4c8c3e67f09b3765b75d"
+      },
+      {
+        "name": "servo_arc",
+        "version": "0.4.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "170fb83ab34de17dc69aa7c67482b22218ddb85da56546f9bd6b929e32a05930"
+      },
+      {
+        "name": "sha2",
+        "version": "0.10.9",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "a7507d819769d01a365ab707794a4084392c824f54a7a6a7862f8c3d0892b283"
+      },
+      {
+        "name": "shlex",
+        "version": "2.0.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba"
+      },
+      {
+        "name": "simd-adler32",
+        "version": "0.3.10",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3a219298ac11a56ea9a6d2120044824d6f01aeb034955e7af7bc16858527deea"
+      },
+      {
+        "name": "simd_cesu8",
+        "version": "1.2.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "11031e251abf8611c80f460e19dbdeb54a66db918e49c65a7065b46ac7aec520"
+      },
+      {
+        "name": "simdutf8",
+        "version": "0.1.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e3a9fe34e3e7a50316060351f37187a3f546bce95496156754b601a5fa71b76e"
+      },
+      {
+        "name": "siphasher",
+        "version": "1.0.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "33f4fe9184a62d842c9ef383018f3306d8ba224fd9d836f56d7288308847c256"
+      },
+      {
+        "name": "slab",
+        "version": "0.4.12",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5"
+      },
+      {
+        "name": "smallvec",
+        "version": "1.16.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "149309498a5f7334b12ddae0cad8aba81ce785fe91755068867e017cf98fee46"
+      },
+      {
+        "name": "socket2",
+        "version": "0.6.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "c3d1e2c7f27f8d4cb10542a02c49005dbd6e93095799d6f3be745fae9f8fedd4"
+      },
+      {
+        "name": "softbuffer",
+        "version": "0.4.8",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "aac18da81ebbf05109ab275b157c22a653bb3c12cf884450179942f81bcbf6c3"
+      },
+      {
+        "name": "soup3",
+        "version": "0.5.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "471f924a40f31251afc77450e781cb26d55c0b650842efafc9c6cbd2f7cc4f9f"
+      },
+      {
+        "name": "soup3-sys",
+        "version": "0.5.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "7ebe8950a680a12f24f15ebe1bf70db7af98ad242d9db43596ad3108aab86c27"
+      },
+      {
+        "name": "stable_deref_trait",
+        "version": "1.2.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596"
+      },
+      {
+        "name": "string_cache",
+        "version": "0.9.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "a18596f8c785a729f2819c0f6a7eae6ebeebdfffbfe4214ae6b087f690e31901"
+      },
+      {
+        "name": "string_cache_codegen",
+        "version": "0.6.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "585635e46db231059f76c5849798146164652513eb9e8ab2685939dd90f29b69"
+      },
+      {
+        "name": "strsim",
+        "version": "0.11.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f"
+      },
+      {
+        "name": "subtle",
+        "version": "2.6.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "13c2bddecc57b384dee18652358fb23172facb8a2c51ccc10d74c157bdea3292"
+      },
+      {
+        "name": "swift-rs",
+        "version": "1.0.9",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "cefd87076fd385308ee4aff597256c902f1fbb4d031de1558efc12f8ffefadd9"
+      },
+      {
+        "name": "syn",
+        "version": "1.0.109",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "72b64191b275b66ffe2469e8af2c1cfe3bafa67b529ead792a6d0160888b4237"
+      },
+      {
+        "name": "syn",
+        "version": "2.0.119",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "872831b642d1a07999a962a351ed35b955ea2cfc8f3862091e2a240a84f17297"
+      },
+      {
+        "name": "syn",
+        "version": "3.0.9",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d78c8dee4c7bf0e14673097256fed6142ce9d3b85a408189d07482442145823b"
+      },
+      {
+        "name": "sync_wrapper",
+        "version": "1.0.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "0bf256ce5efdfa370213c1dabab5935a12e49f2c58d15e9eac2870d3b4f27263"
+      },
+      {
+        "name": "synstructure",
+        "version": "0.14.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "901704edd0dfe137f1987838ee4f259e4e063c31371bdb423f7ae38ec6f77f02"
+      },
+      {
+        "name": "system-deps",
+        "version": "6.2.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "a3e535eb8dded36d55ec13eddacd30dec501792ff23a0b1682c38601b8cf2349"
+      },
+      {
+        "name": "tao",
+        "version": "0.37.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d5777b06fe6435126ae8d816eba269e050e1e10d302cf5461e9c49eccabc3548"
+      },
+      {
+        "name": "tao-macros",
+        "version": "0.1.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "5f7eeb6d99155545da6150a1795945f16ac9c178deb2a5f2e74d776107bd5849"
+      },
+      {
+        "name": "target-lexicon",
+        "version": "0.12.16",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "61c41af27dd6d1e27b1b16b489db798443478cef1f06a660c96db617ba5de3b1"
+      },
+      {
+        "name": "tauri",
+        "version": "2.12.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ed99ee9694a2deb776d91cae48ac7411ddfc89ecae2f9b5041111d8c88f2ace9",
+        "direct_dependency": true,
+        "license": "Apache-2.0 OR MIT"
+      },
+      {
+        "name": "tauri-build",
+        "version": "2.7.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "59563ca5b331fd97f27ee9672ec8d36d33bb3c9e2c9f6710a1a5687256052e45",
+        "direct_dependency": true,
+        "license": "Apache-2.0 OR MIT"
+      },
+      {
+        "name": "tauri-codegen",
+        "version": "2.7.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "fb37631cf71dab5e8ab55e1bdd701e18a52653d90b78e71d0e5598b1e0a61316"
+      },
+      {
+        "name": "tauri-macros",
+        "version": "2.7.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "0cc38db58854c10fb5f91a887ed8bf82d3239bb92b5d8db86eda09e96d9963d1"
+      },
+      {
+        "name": "tauri-runtime",
+        "version": "2.12.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "7c55766d99cea69055904d1735b93c2049302b2e09effd462120deb5581d78e9"
+      },
+      {
+        "name": "tauri-runtime-wry",
+        "version": "2.12.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e1aa9d8b7a120f879f44fdc1053f7b7dbf416bf0bbc6a72b714dec46b782b52f"
+      },
+      {
+        "name": "tauri-utils",
+        "version": "2.10.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "362ab21cd4cc713f2a02b1a9b5688198b1541cfb6907c4281e9190e0f0ef4aa3"
+      },
+      {
+        "name": "tauri-winres",
+        "version": "0.3.7",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "c52bb6904475a6ca662f15ef787f18ade61d5740a1ee12c45d3b748efdb6f796"
+      },
+      {
+        "name": "tendril",
+        "version": "0.5.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "5fed54709c5b3a53d09bb1c113ea4f5ceafd1e772ddcb0030a82e1d56c087b08"
+      },
+      {
+        "name": "thiserror",
+        "version": "1.0.69",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b6aaf5339b578ea85b50e080feb250a3e8ae8cfcdff9a461c9ec2904bc923f52"
+      },
+      {
+        "name": "thiserror",
+        "version": "2.0.21",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e"
+      },
+      {
+        "name": "thiserror-impl",
+        "version": "1.0.69",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "4fee6c4efc90059e10f81e6d42c60a18f76588c3d74cb83a0b242a2b6c7504c1"
+      },
+      {
+        "name": "thiserror-impl",
+        "version": "2.0.21",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524"
+      },
+      {
+        "name": "time",
+        "version": "0.3.55",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "cdb87b95ec50ddfa440816d227a17b2ccbdda963a316a727fda0fc4334f7d134"
+      },
+      {
+        "name": "time-core",
+        "version": "0.1.9",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "9e1c906769ad99c88eaa54e728060edef082f8e358ff32030cb7c7d315e81109"
+      },
+      {
+        "name": "time-macros",
+        "version": "0.2.32",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "7e689342a48d2ea927c87ea50cabf8594854bf940e9310208848d680d668ed85"
+      },
+      {
+        "name": "tinystr",
+        "version": "0.8.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "abc840c238154d58f9e86b2792261edfde565a17696e1cda1a449de27979801a"
+      },
+      {
+        "name": "tinyvec",
+        "version": "1.13.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee"
+      },
+      {
+        "name": "tokio",
+        "version": "1.54.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3"
+      },
+      {
+        "name": "tokio-rustls",
+        "version": "0.26.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "c9cc2678c2cdd569ef8215e2afd7954ada2ae20b4fdd2c5fe6139a3b02d105db"
+      },
+      {
+        "name": "tokio-util",
+        "version": "0.7.20",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e464cf451ba96ebfc6f9b6542f17ee8b8956e33f1e40d9690624e59d7a7f8a4b"
+      },
+      {
+        "name": "toml",
+        "version": "0.8.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "185d8ab0dfbb35cf1399a6344d8484209c088f75f8f68230da55d48d95d43e3d"
+      },
+      {
+        "name": "toml",
+        "version": "1.2.1+spec-1.1.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d5755c51863cdac711f1956baf8eb9588e060755f7d3c4c979e70ea1e1f32cd7"
+      },
+      {
+        "name": "toml_datetime",
+        "version": "0.6.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "7cda73e2f1397b1262d6dfdcef8aafae14d1de7748d66822d3bfeeb6d03e5e4b"
+      },
+      {
+        "name": "toml_datetime",
+        "version": "1.1.3+spec-1.1.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "173f25c883cd2176a2d8212155638c0a60d484a9d84546d270866f40f56b6e49"
+      },
+      {
+        "name": "toml_edit",
+        "version": "0.19.15",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1b5bb770da30e5cbfde35a2d7b9b8a2c4b8ef89548a7a6aeab5c9a576e3e7421"
+      },
+      {
+        "name": "toml_edit",
+        "version": "0.20.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "396e4d48bbb2b7554c944bde63101b5ae446cff6ec4a24227428f15eb72ef338"
+      },
+      {
+        "name": "toml_edit",
+        "version": "0.25.19+spec-1.1.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "dd43688c4858d7264ae1cf9a9f874a67c3feb74a883b1cd7bebd6a4ea8307218"
+      },
+      {
+        "name": "toml_parser",
+        "version": "1.1.5+spec-1.1.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "baa693a8032d7e1cada7d0041e96126df243179ff061456783ac7f12bda4744c"
+      },
+      {
+        "name": "toml_writer",
+        "version": "1.2.0+spec-1.1.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "009dbb7700f11c55ef83aebbe4c0e9cf1f1ac0844bd8d6f00dc38f302026e13a"
+      },
+      {
+        "name": "tower",
+        "version": "0.5.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ebe5ef63511595f1344e2d5cfa636d973292adc0eec1f0ad45fae9f0851ab1d4"
+      },
+      {
+        "name": "tower-http",
+        "version": "0.6.11",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "4cfcf7e2740e6fc6d4d688b4ef00650406bb94adf4731e43c096c3a19fe40840"
+      },
+      {
+        "name": "tower-layer",
+        "version": "0.3.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "121c2a6cda46980bb0fcd1647ffaf6cd3fc79a013de288782836f6df9c48780e"
+      },
+      {
+        "name": "tower-service",
+        "version": "0.3.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8df9b6e13f2d32c91b9bd719c00d1958837bc7dec474d94952798cc8e69eeec3"
+      },
+      {
+        "name": "tracing",
+        "version": "0.1.44",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100"
+      },
+      {
+        "name": "tracing-core",
+        "version": "0.1.36",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "db97caf9d906fbde555dd62fa95ddba9eecfd14cb388e4f491a66d74cd5fb79a"
+      },
+      {
+        "name": "tray-icon",
+        "version": "0.25.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b2b9c52859a94554803ccd4a24b98f74148ebc73b90676d783f3490b1bff9d72"
+      },
+      {
+        "name": "try-lock",
+        "version": "0.2.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e421abadd41a4225275504ea4d6566923418b7f05506fbc9c0fe86ba7396114b"
+      },
+      {
+        "name": "typeid",
+        "version": "1.0.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "bc7d623258602320d5c55d1bc22793b57daff0ec7efc270ea7d55ce1d5f5471c"
+      },
+      {
+        "name": "typenum",
+        "version": "1.20.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20"
+      },
+      {
+        "name": "unicode-ident",
+        "version": "1.0.27",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
+      },
+      {
+        "name": "unicode-segmentation",
+        "version": "1.13.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "c6f5d3c3b1bf09027a88a6bc961fc00497d651009560b5463668dc81b0fa87a8"
+      },
+      {
+        "name": "untrusted",
+        "version": "0.9.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
+      },
+      {
+        "name": "url",
+        "version": "2.5.8",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ff67a8a4397373c3ef660812acab3268222035010ab8680ec4215f38ba3d0eed"
+      },
+      {
+        "name": "urlpattern",
+        "version": "0.6.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "df16f50ef4cc145211879a3867ba757076b25dfee812040dcb0658bd9ae7904b"
+      },
+      {
+        "name": "utf8_iter",
+        "version": "1.1.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "af3bd9d3e571c26fcce9d033b87ea5ab061b8d2ffe9b7a5675d810d68f03edf0"
+      },
+      {
+        "name": "utf_types",
+        "version": "1.0.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3a3b425286980a367278453f3b6d28cdcb134b574e5a35824a6ff5eebad50bb6"
+      },
+      {
+        "name": "uuid",
+        "version": "1.29.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "4a06f08a856b009bc7bbaf7d3e79808595d032dd19074c0c2ef26e49e03e6bdc"
+      },
+      {
+        "name": "version-compare",
+        "version": "0.2.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "03c2856837ef78f57382f06b2b8563a2f512f7185d732608fd9176cb3b8edf0e"
+      },
+      {
+        "name": "version_check",
+        "version": "0.9.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a"
+      },
+      {
+        "name": "vswhom",
+        "version": "0.1.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "be979b7f07507105799e854203b470ff7c78a1639e330a58f183b5fea574608b"
+      },
+      {
+        "name": "vswhom-sys",
+        "version": "0.1.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "fb067e4cbd1ff067d1df46c9194b5de0e98efd2810bbc95c5d5e5f25a3231150"
+      },
+      {
+        "name": "walkdir",
+        "version": "2.5.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "29790946404f91d9c5d06f9874efddea1dc06c5efe94541a7d6863108e3a5e4b"
+      },
+      {
+        "name": "want",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ec4cdd0dd910afe868b7ef477227d8d538b46b3075031afee8a9f2acb0a2ed0b"
+      },
+      {
+        "name": "wasi",
+        "version": "0.11.1+wasi-snapshot-preview1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ccf3ec651a847eb01de73ccad15eb7d99f80485de043efb2f370cd654f4ea44b"
+      },
+      {
+        "name": "wasip2",
+        "version": "1.0.4+wasi-0.2.12",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b67efb37e106e55ce722a510d6b5f9c17f083e5fc79afc2badeb12cc313d9487"
+      },
+      {
+        "name": "wasm-bindgen",
+        "version": "0.2.130",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "a0181c14ddd6c7b8b0b0132a5f1ea2f32be0d893cd3ea97b6e3b28886b8a3d1c"
+      },
+      {
+        "name": "wasm-bindgen-futures",
+        "version": "0.4.80",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "5e14e0327cb5368ad60ccb22d04a9827a693c95a926d8d125e9fa39e0baec501"
+      },
+      {
+        "name": "wasm-bindgen-macro",
+        "version": "0.2.130",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "6e931a02a39abdbf66966fc35902b5ed58344750a70885bed4ebb3d8eaf28ed9"
+      },
+      {
+        "name": "wasm-bindgen-macro-support",
+        "version": "0.2.130",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "2ca4b54280e455bd831e33a6b8e734baf432fe63fbc35c42ac14ce67a043a53a"
+      },
+      {
+        "name": "wasm-bindgen-shared",
+        "version": "0.2.130",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3b1f9c3798725016c6ee5f2f57869ec0831e8bbc0ab0310a86e787e97f41389e"
+      },
+      {
+        "name": "wasm-streams",
+        "version": "0.5.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "9d1ec4f6517c9e11ae630e200b2b65d193279042e28edd4a2cda233e46670bbb"
+      },
+      {
+        "name": "web-sys",
+        "version": "0.3.107",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "d7d179596ff5ec0f6de4db64d54011bde6289cc49603d3a6e4ce3f329207ab88"
+      },
+      {
+        "name": "web-time",
+        "version": "1.1.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "5a6580f308b1fad9207618087a65c04e7a10bc77e02c8e84e9b00dd4b12fa0bb"
+      },
+      {
+        "name": "web_atoms",
+        "version": "0.2.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ba8b815c1b593dc0baf78dd0f4fc8fdb2de53198fb1163738093e9a311c33fb3"
+      },
+      {
+        "name": "webkit2gtk",
+        "version": "2.0.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "a1027150013530fb2eaf806408df88461ae4815a45c541c8975e61d6f2fc4793"
+      },
+      {
+        "name": "webkit2gtk-sys",
+        "version": "2.0.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "916a5f65c2ef0dfe12fff695960a2ec3d4565359fdbb2e9943c974e06c734ea5"
+      },
+      {
+        "name": "webpki-root-certs",
+        "version": "1.0.11",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e49d0e65abc00c142e8f9428da991da9f1a250c39be97459901eb12b9b49f62a"
+      },
+      {
+        "name": "webview2-com",
+        "version": "0.39.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3f89fca7a704cee10dcb3654c1dbb8941d1783132f1917358af75bec37a7d7e6"
+      },
+      {
+        "name": "webview2-com-macros",
+        "version": "0.8.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "67a921c1b6914c367b2b823cd4cde6f96beec77d30a939c8199bb377cf9b9b54"
+      },
+      {
+        "name": "webview2-com-sys",
+        "version": "0.39.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b3a07132775117d6065853d9d1178157b8c90e228de47129d6bce2c7edebedfb"
+      },
+      {
+        "name": "winapi",
+        "version": "0.3.9",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "5c839a674fcd7a98952e593242ea400abe93992746761e38641405d28b00f419"
+      },
+      {
+        "name": "winapi-i686-pc-windows-gnu",
+        "version": "0.4.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ac3b87c63620426dd9b991e5ce0329eff545bccbbb34f3be09ff6fb6ab51b7b6"
+      },
+      {
+        "name": "winapi-util",
+        "version": "0.1.11",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
+      },
+      {
+        "name": "winapi-x86_64-pc-windows-gnu",
+        "version": "0.4.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "712e227841d057c1ee1cd2fb22fa7e5a5461ae8e48fa2ca79ec42cfc1931183f"
+      },
+      {
+        "name": "window-vibrancy",
+        "version": "0.8.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "111e51caca442cafd9bab396628ac4d814880eaea4e63dfd76a12e9f342b5580"
+      },
+      {
+        "name": "windows",
+        "version": "0.62.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "527fadee13e0c05939a6a05d5bd6eec6cd2e3dbd648b9f8e447c6518133d8580"
+      },
+      {
+        "name": "windows-collections",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "23b2d95af1a8a14a3c7367e1ed4fc9c20e0a26e79551b1454d72583c97cc6610"
+      },
+      {
+        "name": "windows-core",
+        "version": "0.62.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b8e83a14d34d0623b51dce9581199302a221863196a1dde71a7663a4c2be9deb"
+      },
+      {
+        "name": "windows-future",
+        "version": "0.3.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e1d6f90251fe18a279739e78025bd6ddc52a7e22f921070ccdc67dde84c605cb"
+      },
+      {
+        "name": "windows-implement",
+        "version": "0.60.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "053e2e040ab57b9dc951b72c264860db7eb3b0200ba345b4e4c3b14f67855ddf"
+      },
+      {
+        "name": "windows-interface",
+        "version": "0.59.3",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3f316c4a2570ba26bbec722032c4099d8c8bc095efccdc15688708623367e358"
+      },
+      {
+        "name": "windows-link",
+        "version": "0.2.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5"
+      },
+      {
+        "name": "windows-numerics",
+        "version": "0.3.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "6e2e40844ac143cdb44aead537bbf727de9b044e107a0f1220392177d15b0f26"
+      },
+      {
+        "name": "windows-result",
+        "version": "0.4.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "7781fa89eaf60850ac3d2da7af8e5242a5ea78d1a11c49bf2910bb5a73853eb5"
+      },
+      {
+        "name": "windows-strings",
+        "version": "0.5.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "7837d08f69c77cf6b07689544538e017c1bfcf57e34b4c0ff58e6c2cd3b37091"
+      },
+      {
+        "name": "windows-sys",
+        "version": "0.45.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "75283be5efb2831d37ea142365f009c02ec203cd29a3ebecbc093d52315b66d0"
+      },
+      {
+        "name": "windows-sys",
+        "version": "0.52.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "282be5f36a8ce781fad8c8ae18fa3f9beff57ec1b52cb3de0789201425d9a33d"
+      },
+      {
+        "name": "windows-sys",
+        "version": "0.61.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc"
+      },
+      {
+        "name": "windows-targets",
+        "version": "0.42.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8e5180c00cd44c9b1c88adb3693291f1cd93605ded80c250a75d472756b4d071"
+      },
+      {
+        "name": "windows-targets",
+        "version": "0.52.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "9b724f72796e036ab90c1021d4780d4d3d648aca59e491e6b98e725b84e99973"
+      },
+      {
+        "name": "windows-threading",
+        "version": "0.2.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3949bd5b99cafdf1c7ca86b43ca564028dfe27d66958f2470940f73d86d75b37"
+      },
+      {
+        "name": "windows-version",
+        "version": "0.1.7",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e4060a1da109b9d0326b7262c8e12c84df67cc0dbc9e33cf49e01ccc2eb63631"
+      },
+      {
+        "name": "windows_aarch64_gnullvm",
+        "version": "0.42.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "597a5118570b68bc08d8d59125332c54f1ba9d9adeedeef5b99b02ba2b0698f8"
+      },
+      {
+        "name": "windows_aarch64_gnullvm",
+        "version": "0.52.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "32a4622180e7a0ec044bb555404c800bc9fd9ec262ec147edd5989ccd0c02cd3"
+      },
+      {
+        "name": "windows_aarch64_msvc",
+        "version": "0.42.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e08e8864a60f06ef0d0ff4ba04124db8b0fb3be5776a5cd47641e942e58c4d43"
+      },
+      {
+        "name": "windows_aarch64_msvc",
+        "version": "0.52.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "09ec2a7bb152e2252b53fa7803150007879548bc709c039df7627cabbd05d469"
+      },
+      {
+        "name": "windows_i686_gnu",
+        "version": "0.42.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "c61d927d8da41da96a81f029489353e68739737d3beca43145c8afec9a31a84f"
+      },
+      {
+        "name": "windows_i686_gnu",
+        "version": "0.52.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8e9b5ad5ab802e97eb8e295ac6720e509ee4c243f69d781394014ebfe8bbfa0b"
+      },
+      {
+        "name": "windows_i686_gnullvm",
+        "version": "0.52.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "0eee52d38c090b3caa76c563b86c3a4bd71ef1a819287c19d586d7334ae8ed66"
+      },
+      {
+        "name": "windows_i686_msvc",
+        "version": "0.42.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "44d840b6ec649f480a41c8d80f9c65108b92d89345dd94027bfe06ac444d1060"
+      },
+      {
+        "name": "windows_i686_msvc",
+        "version": "0.52.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "240948bc05c5e7c6dabba28bf89d89ffce3e303022809e73deaefe4f6ec56c66"
+      },
+      {
+        "name": "windows_x86_64_gnu",
+        "version": "0.42.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8de912b8b8feb55c064867cf047dda097f92d51efad5b491dfb98f6bbb70cb36"
+      },
+      {
+        "name": "windows_x86_64_gnu",
+        "version": "0.52.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "147a5c80aabfbf0c7d901cb5895d1de30ef2907eb21fbbab29ca94c5b08b1a78"
+      },
+      {
+        "name": "windows_x86_64_gnullvm",
+        "version": "0.42.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "26d41b46a36d453748aedef1486d5c7a85db22e56aff34643984ea85514e94a3"
+      },
+      {
+        "name": "windows_x86_64_gnullvm",
+        "version": "0.52.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "24d5b23dc417412679681396f2b49f3de8c1473deb516bd34410872eff51ed0d"
+      },
+      {
+        "name": "windows_x86_64_msvc",
+        "version": "0.42.2",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "9aec5da331524158c6d1a4ac0ab1541149c0b9505fde06423b02f5ef0106b9f0"
+      },
+      {
+        "name": "windows_x86_64_msvc",
+        "version": "0.52.6",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "589f6da84c646204747d1270a2a5661ea66ed1cced2631d546fdfb155959f9ec"
+      },
+      {
+        "name": "winnow",
+        "version": "0.5.40",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "f593a95398737aeed53e489c785df13f3618e41dbcd6718c6addbf1395aa6876"
+      },
+      {
+        "name": "winnow",
+        "version": "1.0.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "8c3b93199df0ab874cdf0c6a94f0a0dc3423fe41f1cafb62b8bd7b1deb277aef"
+      },
+      {
+        "name": "winreg",
+        "version": "0.56.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "7d6f32a0ff4a9f6f01231eb2059cc85479330739333e0e58cadf03b6af2cca10"
+      },
+      {
+        "name": "wit-bindgen",
+        "version": "0.57.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "1ebf944e87a7c253233ad6766e082e3cd714b5d03812acc24c318f549614536e"
+      },
+      {
+        "name": "writeable",
+        "version": "0.6.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "3ad82d2a33cdc9674dc7465672f271e096168fcdbe0f799d9e6db8c5892679dc"
+      },
+      {
+        "name": "wry",
+        "version": "0.57.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "759c50ddad0ef9913bb5496cb9d509a50433a3b78cb0238d61105526589cf0e9"
+      },
+      {
+        "name": "x11",
+        "version": "2.21.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "502da5464ccd04011667b11c435cb992822c2c0dbde1770c988480d312a0db2e"
+      },
+      {
+        "name": "x11-dl",
+        "version": "2.21.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "38735924fedd5314a6e548792904ed8c6de6636285cb9fec04d5b1db85c1516f"
+      },
+      {
+        "name": "yoke",
+        "version": "0.8.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "417ef3fcf6c300b7dbd25c85531a746931c02ad536f3cf4786ed1e88223340b3"
+      },
+      {
+        "name": "yoke-derive",
+        "version": "0.8.4",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "ec8ebde2db3681e8c9980cc27822030e68752690ddfa9473e739aeb4dbde6d71"
+      },
+      {
+        "name": "zerofrom",
+        "version": "0.1.8",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "0ec05a11813ea801ff6d75110ad09cd0824ddba17dfe17128ea0d5f68e6c5272"
+      },
+      {
+        "name": "zerofrom-derive",
+        "version": "0.1.8",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "f75b4683f6c7f45248d4d64056a24298c6281e0993356d7d1b4a1a962ef10d4a"
+      },
+      {
+        "name": "zeroize",
+        "version": "1.9.1",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "e13084392c5e4bc371903e2935a5eaeed24905a7511356b883835e18a78f6879"
+      },
+      {
+        "name": "zerotrie",
+        "version": "0.2.5",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "4ea269c3bd32f0a32c321907a2ae912ba6f4649bb0fc764a15627e99a7095a3f"
+      },
+      {
+        "name": "zerovec",
+        "version": "0.11.9",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "f58a2799cfe9a1670c7ea8edbd52ef8edb93cb37a7f83bf31ba9e35d9dae6a40"
+      },
+      {
+        "name": "zerovec-derive",
+        "version": "0.11.7",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "c3743ddbf47738d929cd1ae2e199d40d0162979dfe31aef8ae646d2bf00bf97a"
+      },
+      {
+        "name": "zlib-rs",
+        "version": "0.6.8",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "b268e58e7c693d7c271f93ffc4ba3b380412554231c85bf61ca7af91042a4112"
+      },
+      {
+        "name": "zmij",
+        "version": "1.0.23",
+        "source": "registry+https://github.com/rust-lang/crates.io-index",
+        "checksum": "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b"
+      }
+    ]
+  },
+  "host_runtime_contracts": {
+    "bubblewrap_confinement": {
+      "tracking_id": "FLG-048",
+      "binary_path": "/usr/bin/bwrap",
+      "ownership_requirement": "root-owned / non-user-writable system binary",
+      "kernel_requirement": "unprivileged user namespaces enabled (`--unshare-all` confinement probe)",
+      "distro_packages": {
+        "fedora": "bubblewrap",
+        "ubuntu_debian": "bubblewrap"
+      },
+      "ubuntu_24_04_apparmor_guidance": "Ubuntu 24.04+ sets kernel.apparmor_restrict_unprivileged_userns=1 by default. Provide an AppArmor profile granting userns to /usr/bin/bwrap (as shipped by Ubuntu's bubblewrap package when enabled) or set kernel.apparmor_restrict_unprivileged_userns=0.",
+      "fail_closed_behavior": "If /usr/bin/bwrap is absent or unprivileged user namespaces are blocked, confined shell/web/browser/ACP tools report unavailable (missing_capability) and refuse execution; local chat, memory, and link-free in-process file tools remain functional."
+    },
+    "firefox_webdriver_bidi": {
+      "tracking_id": "F404-1",
+      "binary_path": "/usr/bin/firefox",
+      "license": "MPL-2.0 (host OS package; never bundled or modified)",
+      "protocol": "W3C WebDriver BiDi (--headless --remote-debugging-port 0, direct WebSocket session)",
+      "min_major_version": 128,
+      "profile_isolation": "Private 0700 <profile>/browser/profile directory; never touches ~/.mozilla",
+      "distro_packages": {
+        "fedora": "firefox (>= 128)",
+        "ubuntu_debian": "firefox or firefox-esr (>= 128, non-confined deb/system binary at /usr/bin/firefox)"
+      },
+      "fail_closed_behavior": "If /usr/bin/firefox is missing, user-writable, or older than Firefox 128, interactive browser tools report unavailable with the exact version/remediation reason."
+    },
+    "https_web_reader": {
+      "binary_path": "/usr/bin/curl",
+      "distro_packages": {
+        "fedora": "curl",
+        "ubuntu_debian": "curl"
+      },
+      "fail_closed_behavior": "web.read reports unavailable if /usr/bin/curl or bubblewrap is absent."
+    },
+    "remote_worker_ssh": {
+      "binary_path": "/usr/bin/ssh",
+      "distro_packages": {
+        "fedora": "openssh-clients",
+        "ubuntu_debian": "openssh-client"
+      },
+      "fail_closed_behavior": "SSH remote-worker transport requires /usr/bin/ssh; pinned HTTPS transport uses Python stdlib ssl."
+    },
+    "confined_acp_nodejs_optional": {
+      "binary_path": "/usr/bin/node",
+      "min_major_version": 22,
+      "distro_packages": {
+        "fedora": "nodejs (>= 22)",
+        "ubuntu_debian": "nodejs (>= 22)"
+      },
+      "fail_closed_behavior": "Optional: used only for the confined DeepSeek ACP delegated-harness worker inside bubblewrap. Native skills, customizations, chat, tools, and persistent agents require no Node.js runtime."
+    }
+  },
+  "native_abi_qualification": {
+    "architecture": "x86_64",
+    "elf_binary_count": 8,
+    "artifact_glibc_floor": "2.43",
+    "artifact_glibcxx_floor": "3.4.32",
+    "artifact_cxxabi_floor": "1.3.15",
+    "component_glibc_floors": {
+      "desktop_carrier": "2.39",
+      "frozen_supervisor": "2.17",
+      "native_inference_worker": "2.43"
+    },
+    "bundled_libgcc_s": [],
+    "libgcc_s_excluded": true,
+    "external_shared_libraries_needed": [
+      "ld-linux-x86-64.so.2",
+      "libatk-1.0.so.0",
+      "libc.so.6",
+      "libcairo-gobject.so.2",
+      "libcairo.so.2",
+      "libdbus-1.so.3",
+      "libdl.so.2",
+      "libgcc_s.so.1",
+      "libgdk-3.so.0",
+      "libgdk_pixbuf-2.0.so.0",
+      "libgio-2.0.so.0",
+      "libglib-2.0.so.0",
+      "libgobject-2.0.so.0",
+      "libgtk-3.so.0",
+      "libjavascriptcoregtk-4.1.so.0",
+      "libm.so.6",
+      "libpango-1.0.so.0",
+      "libpthread.so.0",
+      "librt.so.1",
+      "libsoup-3.0.so.0",
+      "libstdc++.so.6",
+      "libutil.so.1",
+      "libwebkit2gtk-4.1.so.0"
+    ],
+    "target_compatibility_note": "Artifact ABI floor is determined by the C++ native inference worker built on the current host toolchain (FLG-020). The Linux installer checks the target host's GNU libc version against artifact_glibc_floor before activation and refuses incompatible older-glibc hosts with actionable rebuild/target guidance rather than failing at dynamic-link time.",
+    "binaries": {
+      "bin/fyp-desktop": {
+        "sha256": "50318db14aab9de95d67ac821523882aac0b0f4b71158976d4dbc67140fe4c59",
+        "needed_shared_libraries": [
+          "ld-linux-x86-64.so.2",
+          "libatk-1.0.so.0",
+          "libc.so.6",
+          "libcairo-gobject.so.2",
+          "libcairo.so.2",
+          "libdbus-1.so.3",
+          "libgcc_s.so.1",
+          "libgdk-3.so.0",
+          "libgdk_pixbuf-2.0.so.0",
+          "libgio-2.0.so.0",
+          "libglib-2.0.so.0",
+          "libgobject-2.0.so.0",
+          "libgtk-3.so.0",
+          "libjavascriptcoregtk-4.1.so.0",
+          "libm.so.6",
+          "libpango-1.0.so.0",
+          "libsoup-3.0.so.0",
+          "libwebkit2gtk-4.1.so.0"
+        ],
+        "external_shared_libraries": [
+          "ld-linux-x86-64.so.2",
+          "libatk-1.0.so.0",
+          "libc.so.6",
+          "libcairo-gobject.so.2",
+          "libcairo.so.2",
+          "libdbus-1.so.3",
+          "libgcc_s.so.1",
+          "libgdk-3.so.0",
+          "libgdk_pixbuf-2.0.so.0",
+          "libgio-2.0.so.0",
+          "libglib-2.0.so.0",
+          "libgobject-2.0.so.0",
+          "libgtk-3.so.0",
+          "libjavascriptcoregtk-4.1.so.0",
+          "libm.so.6",
+          "libpango-1.0.so.0",
+          "libsoup-3.0.so.0",
+          "libwebkit2gtk-4.1.so.0"
+        ],
+        "glibc_floor": "2.39",
+        "glibcxx_floor": null,
+        "cxxabi_floor": null
+      },
+      "lib/Personal Assistant/service/_internal/libcrypto.so.3": {
+        "sha256": "695648ac8dc5e6a2b70e5e72399940de0f84bf24fddb7dd18949ba40bc575c72",
+        "needed_shared_libraries": [
+          "libc.so.6",
+          "libz.so.1"
+        ],
+        "external_shared_libraries": [
+          "libc.so.6"
+        ],
+        "glibc_floor": "2.38",
+        "glibcxx_floor": null,
+        "cxxabi_floor": null
+      },
+      "lib/Personal Assistant/service/_internal/libpython3.11.so.1.0": {
+        "sha256": "d4f6e6b465f99ebc8a833179255c7b26c48cc61d66ddd9fc4d34f5831d05311f",
+        "needed_shared_libraries": [
+          "libc.so.6",
+          "libdl.so.2",
+          "libm.so.6",
+          "libpthread.so.0",
+          "librt.so.1",
+          "libutil.so.1"
+        ],
+        "external_shared_libraries": [
+          "libc.so.6",
+          "libdl.so.2",
+          "libm.so.6",
+          "libpthread.so.0",
+          "librt.so.1",
+          "libutil.so.1"
+        ],
+        "glibc_floor": "2.17",
+        "glibcxx_floor": null,
+        "cxxabi_floor": null
+      },
+      "lib/Personal Assistant/service/_internal/libz.so.1": {
+        "sha256": "bbde8faec092a7c67b8bd76bbba4a826e61b05c171b97004ce6b308c5a090351",
+        "needed_shared_libraries": [
+          "libc.so.6"
+        ],
+        "external_shared_libraries": [
+          "libc.so.6"
+        ],
+        "glibc_floor": "2.14",
+        "glibcxx_floor": null,
+        "cxxabi_floor": null
+      },
+      "lib/Personal Assistant/service/_internal/pydantic_core/_pydantic_core.cpython-311-x86_64-linux-gnu.so": {
+        "sha256": "c809f311cb9d97539506327765236f92cab2ebfe6d08c1aa206b55c409cae5ce",
+        "needed_shared_libraries": [
+          "ld-linux-x86-64.so.2",
+          "libc.so.6",
+          "libdl.so.2",
+          "libgcc_s.so.1",
+          "libpthread.so.0",
+          "librt.so.1"
+        ],
+        "external_shared_libraries": [
+          "ld-linux-x86-64.so.2",
+          "libc.so.6",
+          "libdl.so.2",
+          "libgcc_s.so.1",
+          "libpthread.so.0",
+          "librt.so.1"
+        ],
+        "glibc_floor": "2.14",
+        "glibcxx_floor": null,
+        "cxxabi_floor": null
+      },
+      "lib/Personal Assistant/service/_internal/websockets/speedups.cpython-311-x86_64-linux-gnu.so": {
+        "sha256": "2b5a74da523db6fba1aa20c5b7db72285d28b8d12d975c41cb5ba1eac40738eb",
+        "needed_shared_libraries": [
+          "libc.so.6",
+          "libpthread.so.0"
+        ],
+        "external_shared_libraries": [
+          "libc.so.6",
+          "libpthread.so.0"
+        ],
+        "glibc_floor": "2.2.5",
+        "glibcxx_floor": null,
+        "cxxabi_floor": null
+      },
+      "lib/Personal Assistant/service/fyp-supervisor": {
+        "sha256": "78d6cd523ea7472b2e469b5d73e1334d0ec145e6521024f957a6e3d43f8701b2",
+        "needed_shared_libraries": [
+          "libc.so.6",
+          "libdl.so.2",
+          "libpthread.so.0",
+          "libz.so.1"
+        ],
+        "external_shared_libraries": [
+          "libc.so.6",
+          "libdl.so.2",
+          "libpthread.so.0"
+        ],
+        "glibc_floor": "2.14",
+        "glibcxx_floor": null,
+        "cxxabi_floor": null
+      },
+      "lib/Personal Assistant/service/native/fyp-inference": {
+        "sha256": "6d7899c8b187562cf6fb0e49866cd8eec490d766577b1ccde022201fc5d21d7d",
+        "needed_shared_libraries": [
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6",
+          "libstdc++.so.6"
+        ],
+        "external_shared_libraries": [
+          "libc.so.6",
+          "libgcc_s.so.1",
+          "libm.so.6",
+          "libstdc++.so.6"
+        ],
+        "glibc_floor": "2.43",
+        "glibcxx_floor": "3.4.32",
+        "cxxabi_floor": "1.3.15"
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="885" height="496" viewBox="0 0 885 496">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3b4754"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#3b4754" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-white" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b5941"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8a5a18"/>
+    </marker>
+    <marker id="arrow-crimson" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8c3329"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="885" height="496" fill="#ffffff"/>
+<rect x="10" y="10" width="865" height="476" rx="8" fill="#ffffff" stroke="#cbd5e0"/>
+<text x="442.5" y="34.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="442.5" dy="0">Sequence Diagram: Workspace Registration, .session Projection Outbox &amp; Crash Recovery</tspan></text>
+<rect x="39.0" y="46" width="147" height="42" rx="5" fill="#edf3f9" stroke="#1d3557" stroke-width="1.5"/>
+<text x="112.5" y="69.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="112.5" dy="0">User / UI</tspan></text>
+<text x="112.5" y="82.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="112.5" dy="0">Projects.tsx</tspan></text>
+<line x1="112.5" y1="88.0" x2="112.5" y2="464.0" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="5,4"/>
+<rect x="204.0" y="46" width="147" height="42" rx="5" fill="#edf3f9" stroke="#1d3557" stroke-width="1.5"/>
+<text x="277.5" y="69.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="277.5" dy="0">Workspaces</tspan></text>
+<text x="277.5" y="82.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="277.5" dy="0">workspaces.py</tspan></text>
+<line x1="277.5" y1="88.0" x2="277.5" y2="464.0" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="5,4"/>
+<rect x="369.0" y="46" width="147" height="42" rx="5" fill="#ebf3ee" stroke="#2b5941" stroke-width="1.5"/>
+<text x="442.5" y="69.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#2b5941" text-anchor="middle"><tspan x="442.5" dy="0">Canonical Store</tspan></text>
+<text x="442.5" y="82.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="442.5" dy="0">SQLite v19</tspan></text>
+<line x1="442.5" y1="88.0" x2="442.5" y2="464.0" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="5,4"/>
+<rect x="534.0" y="46" width="147" height="42" rx="5" fill="#ebf3ee" stroke="#2b5941" stroke-width="1.5"/>
+<text x="607.5" y="69.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#2b5941" text-anchor="middle"><tspan x="607.5" dy="0">Projector</tspan></text>
+<text x="607.5" y="82.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="607.5" dy="0">projections.py</tspan></text>
+<line x1="607.5" y1="88.0" x2="607.5" y2="464.0" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="5,4"/>
+<rect x="699.0" y="46" width="147" height="42" rx="5" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.5"/>
+<text x="772.5" y="69.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="772.5" dy="0">OS Filesystem</tspan></text>
+<text x="772.5" y="82.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="772.5" dy="0">Project Tree</tspan></text>
+<line x1="772.5" y1="88.0" x2="772.5" y2="464.0" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="112.5" y1="116.0" x2="277.5" y2="116.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="73.0" y="98.2" width="244.1" height="15.5" rx="3" fill="#ffffff"/><text x="195.0" y="109.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">1. register_workspace(root_path, exclusions)</text>
+<line x1="277.5" y1="154.0" x2="772.5" y2="154.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="363.1" y="136.2" width="323.9" height="15.5" rx="3" fill="#ffffff"/><text x="525.0" y="147.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">2. incremental scan (skip .git, node_modules, symlinks out)</text>
+<line x1="772.5" y1="192.0" x2="277.5" y2="192.0" stroke="#2b5941" stroke-width="1.35" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+<rect x="384.3" y="174.2" width="281.3" height="15.5" rx="3" fill="#ffffff"/><text x="525.0" y="185.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#2b5941" text-anchor="middle">3. eligible directories + device_inode fingerprints</text>
+<line x1="277.5" y1="230.0" x2="442.5" y2="230.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="195.4" y="212.2" width="329.2" height="15.5" rx="3" fill="#ffffff"/><text x="360.0" y="223.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">4. commit folders + session_folder_links + projection outbox</text>
+<line x1="442.5" y1="268.0" x2="607.5" y2="268.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="379.0" y="250.2" width="292.0" height="15.5" rx="3" fill="#ffffff"/><text x="525.0" y="261.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">5. dequeue pending folder projection job (serialized)</text>
+<line x1="607.5" y1="306.0" x2="772.5" y2="306.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="504.1" y="288.2" width="371.8" height="15.5" rx="3" fill="#ffffff"/><text x="690.0" y="299.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">6. write temp .fyp-session-*.tmp, fsync(), atomic rename -&gt; .session</text>
+<line x1="607.5" y1="344.0" x2="442.5" y2="344.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="387.0" y="326.2" width="276.0" height="15.5" rx="3" fill="#ffffff"/><text x="525.0" y="337.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">7. record projected_revision = revision in folders</text>
+<rect x="57.5" y="370.0" width="770.0" height="24" rx="4" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1"/>
+<text x="442.5" y="385.3" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="442.5" dy="0">if foreign .session or folder renamed/copied -&gt; mark reconcile_needed</tspan></text>
+<line x1="277.5" y1="420.0" x2="112.5" y2="420.0" stroke="#2b5941" stroke-width="1.35" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+<rect x="22.4" y="402.2" width="345.2" height="15.5" rx="3" fill="#ffffff"/><text x="195.0" y="413.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#2b5941" text-anchor="middle">9. surface coverage counts &amp; interactive reconciliation choices</text></svg>

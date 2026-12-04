@@ -1,0 +1,21 @@
+{
+  "started_at_utc": "2026-11-08T18:51:46.600893+00:00",
+  "finished_at_utc": "2026-11-08T18:51:53.207222+00:00",
+  "command": "python3.11 -m unittest discover -s tests -v",
+  "python_version": "3.11.15",
+  "exit_code": 0,
+  "test_count": 32,
+  "seconds": 6.504,
+  "passed": true,
+  "source_sha256": {
+    "tests/test_model_store.py": "5c4565bf1c6df4ffddbe2b218906a6a4660c9a5d88920679b5c4c7e014536c6c",
+    "tests/test_cloud_gateway.py": "de7c919033e93e0a592813454ee60918e3d2847819ad3775485155e29a060832",
+    "tests/test_evaluation_separation.py": "c7fb45f5357b37caca55a738e1cd9ff196960f8ace2248c35f388459ae172188",
+    "tests/test_adapter_boundary.py": "c87c1a217cb2915dd2eed096840d1e7e3a2410a24bd644434797d1f3b748cb62",
+    "experiments/m0/adapter_boundary.py": "bc859648b138119fff84624098ae44772cf25053279dfdb4362340f169855e91",
+    "experiments/m0/delegated_worker.py": "924e8a6c911dcb919c02148face03dc067340dcb3c6df15449bbe4c6118994c1",
+    "experiments/m0/run_adapter_poc.py": "be4f2cf6b6e96329f215d4d402b6f3f6ebce24599a92be4e1121e0eede287230",
+    "experiments/m0/routing_probe.py": "63e11096cb864ee086575dab11fa9178b71053192e0415d9da2a64441bbb4364",
+    "experiments/m0/tool_policy_probe.py": "a346553c419507013267bcd19cf19d1fad0682b3ffbecced2d081afd21517925"
+  }
+}

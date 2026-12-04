@@ -1,0 +1,9 @@
+{
+  "started_at_utc": "2026-11-08T23:53:19.121358+00:00",
+  "m0_state_copied": false,
+  "private_state_copied": false,
+  "bootstrap_exit_code": 0,
+  "check_exit_code": 1,
+  "passed": false,
+  "finished_at_utc": "2026-11-08T23:54:38.199538+00:00"
+}

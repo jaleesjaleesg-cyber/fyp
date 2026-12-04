@@ -1,0 +1,146 @@
+{
+  "task": "B406",
+  "qualifications": {
+    "qwen3:0.6b": {
+      "version": 1,
+      "model": "qwen3:0.6b",
+      "tier": "format_only_unqualified",
+      "tool_format": "qwen3_json",
+      "tool_format_ready": true,
+      "task_qualified": false,
+      "modalities": [
+        "text"
+      ],
+      "reasoning_capable": true,
+      "summary": "Small memory-saver variant. Passes the single-call JSON format probe, but task-level tool quality is NOT qualified (failed M0 tool task).",
+      "recommended_alternatives": [
+        "qwen3:1.7b"
+      ],
+      "warning": "qwen3:0.6b passed the structured tool format probe, but its task-level tool quality is not qualified. Switch to installed qwen3:1.7b for qualified tool and coding tasks."
+    },
+    "qwen3:1.7b": {
+      "version": 1,
+      "model": "qwen3:1.7b",
+      "tier": "qualified",
+      "tool_format": "qwen3_json",
+      "tool_format_ready": true,
+      "task_qualified": true,
+      "modalities": [
+        "text"
+      ],
+      "reasoning_capable": true,
+      "summary": "Task-qualified local CPU/GPU profile (verified conversation, recall, read-only tool execution, and bounded ACP delegation).",
+      "recommended_alternatives": [],
+      "warning": null
+    }
+  },
+  "reasoning_control_flg015": {
+    "off": {
+      "prompt_tokens": 99,
+      "used_input_tokens": 99,
+      "output_tokens": 1,
+      "seconds": 1.368,
+      "reasoning_chars": 0,
+      "visible_answer": "Paris",
+      "configuration_sha256": "a21a820f8dbe3f7a631a7089511b752200ab32324e76280137bcc2d19b384908"
+    },
+    "on": {
+      "prompt_tokens": 812,
+      "used_input_tokens": 812,
+      "output_tokens": 211,
+      "seconds": 58.124,
+      "reasoning_chars": 411,
+      "reasoning_excerpt": "Okay, let's see. The user asked if x + 5 equals 12, what is 3 times x. So first, I need to solve for x.\n\nStarting with the equation x + 5 = 12. To find x, I subtract 5 from both sides. That gives x = 12 - 5, which is 7. ",
+      "visible_answer": "The solution involves solving the equation $ x + 5 = 12 $. Subtract 5 from both sides to find $ x = 7 $. Then, calculate $ 3 \\times x = 3 \\times 7 = 21 $. \n\nFin",
+      "configuration_sha256": "cd86353b7bb362d1859229738145c2e40197019551b740c74092f933dd2fcabf"
+    },
+    "auto_heuristic": {
+      "simple_greeting_enabled": false,
+      "step_by_step_proof_enabled": true
+    }
+  },
+  "tool_subset_routing_flg055": {
+    "without_tools_factual": {
+      "tools_offered_count": 0,
+      "framing_tokens": 0,
+      "prompt_tokens": 99,
+      "seconds": 1.368,
+      "succeeded": true
+    },
+    "without_tools_workspace": {
+      "tools_offered_count": 0,
+      "framing_tokens": 0,
+      "prompt_tokens": 98,
+      "seconds": 6.13,
+      "workspace_token_recovered": false,
+      "reply_excerpt": "I cannot read or analyze files directly. Please provide the content of plan.md, and I will assist you with the information you need."
+    },
+    "all_mode": {
+      "tools_offered_count": 16,
+      "tools_offered": [
+        "browser_back",
+        "browser_follow",
+        "browser_open",
+        "browser_press",
+        "browser_read",
+        "browser_screenshot",
+        "browser_scroll",
+        "browser_type",
+        "files_read",
+        "files_search",
+        "files_write",
+        "memory_search",
+        "shell_inspect",
+        "shell_run",
+        "time_now",
+        "web_read"
+      ],
+      "tool_calls_executed": [
+        "files.read"
+      ],
+      "framing_tokens": 1749,
+      "prompt_tokens": 1914,
+      "seconds": 57.087,
+      "succeeded": true
+    },
+    "auto_mode": {
+      "tools_offered_count": 4,
+      "tools_offered": [
+        "files_read",
+        "files_search",
+        "memory_search",
+        "time_now"
+      ],
+      "tool_calls_executed": [
+        "files.read"
+      ],
+      "framing_tokens": 558,
+      "prompt_tokens": 723,
+      "seconds": 24.108,
+      "succeeded": true
+    },
+    "prompt_tokens_saved": 1191,
+    "framing_tokens_saved": 1191,
+    "latency_delta_seconds": 32.979
+  },
+  "arbitration_a16": {
+    "status_latency_seconds": 0.0014,
+    "cancel_latency_seconds": 0.0011,
+    "subsecond_responsive": true,
+    "final_arbitration": {
+      "version": 1,
+      "priority_policy": "interactive_first",
+      "state": "idle",
+      "detail": "Idle; interactive chat has immediate priority over background tasks",
+      "interactive_active": 0,
+      "interactive_waiting_io": 0,
+      "background_active": [],
+      "background_deferred": [],
+      "preemptions_count": 0,
+      "deferrals_count": 1,
+      "last_preempted_source": null,
+      "last_preempted_at": null
+    }
+  },
+  "missing_capability_and_strict_local_a03_a10_verified": true
+}

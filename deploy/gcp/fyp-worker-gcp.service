@@ -1,0 +1,29 @@
+[Unit]
+Description=FYP Self-Contained Remote Worker Daemon (Google Cloud Compute Engine VM Profile)
+Documentation=file:%h/.local/share/fyp-worker/README.txt
+After=network-online.target
+Wants=network-online.target
+ConditionPathExists=%h/.local/share/fyp-worker/worker_daemon.py
+ConditionPathExists=%h/.local/share/fyp-worker/enrollment.json
+
+[Service]
+Type=simple
+UMask=0077
+WorkingDirectory=%h/.local/share/fyp-worker
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/env python3 %h/.local/share/fyp-worker/worker_daemon.py daemon --state-dir %h/.local/share/fyp-worker --poll-interval 0.5
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=15
+
+# Resource & privilege hardening (user-owned GCE VM; zero public TCP ports)
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=%h/.local/share/fyp-worker
+MemoryMax=768M
+CPUQuota=75%
+TasksMax=64
+
+[Install]
+WantedBy=default.target

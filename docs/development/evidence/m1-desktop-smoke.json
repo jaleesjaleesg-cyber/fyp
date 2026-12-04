@@ -1,0 +1,187 @@
+{
+  "started_at_utc": "2026-11-15T01:50:18.957073+00:00",
+  "from_installer": true,
+  "archive_sha256": "41b5943c296ba03afb1faa382d416997bea50e98f27e052d0ffe8bcea3de9311",
+  "verified_files": 58,
+  "exit_code": 0,
+  "isolation": {
+    "external_errno": 101,
+    "source_hidden": true,
+    "development_python_hidden": true,
+    "installed_via_rootless_installer": true
+  },
+  "desktop": {
+    "agent_local_run": true,
+    "arbitration_reported": true,
+    "authenticated_health": true,
+    "browser_detail": {
+      "error": "unknown error: Error: NS_ERROR_PROXY_BAD_GATEWAY",
+      "network": null,
+      "running": true,
+      "status": "failed"
+    },
+    "browser_offline_handled": true,
+    "cancellation": true,
+    "chat_cancelled": true,
+    "chat_completed": true,
+    "chat_file_approval": true,
+    "chat_file_detail": {
+      "status": "complete",
+      "text": "The file `hello-402.txt` has been created and is pending review by the owner. It has not been executed yet. You may proceed to review it or wait for further ins",
+      "tools": [
+        "files.write:needs_approval"
+      ]
+    },
+    "chat_persisted": true,
+    "chat_reply_seconds": 11.327,
+    "chat_tool_use": true,
+    "confined_command": true,
+    "context_budget": true,
+    "credential_rotated": true,
+    "cross_folder_history": true,
+    "delegated_harness_run": true,
+    "detailed_history_persisted": true,
+    "durable_job_completed": true,
+    "event_connection": true,
+    "export_path": "/home/goraya/Desktop/fyp/.local/product/smoke/46004c915b7a8c2a/output/data-fixture/personal-assistant-export-20261115T015030Z-e5ad05.json",
+    "external_offline_refused": true,
+    "file_detail": {
+      "gone": {
+        "error": "That file does not exist",
+        "kind": "missing_data",
+        "status": "failed"
+      },
+      "read": {
+        "error": null,
+        "expected": "37ffc3f84df7782c2ac252f823ab65e8f88182ce2e84ebb6e62466a525c7b1d9",
+        "sha": "37ffc3f84df7782c2ac252f823ab65e8f88182ce2e84ebb6e62466a525c7b1d9",
+        "status": "succeeded"
+      },
+      "undone": "reverted",
+      "written": {
+        "change": "applied",
+        "diff": "--- /dev/null\n+++ b/notes-402.md\n@@ -0,0 +1 @@\n+smoke 402\n",
+        "error": null,
+        "status": "succeeded"
+      }
+    },
+    "frame_presented": false,
+    "hardware_reported": true,
+    "harness_confined": true,
+    "history_artifact_verified": true,
+    "identity_persisted": true,
+    "job_recovered": true,
+    "memory_extraction": true,
+    "memory_lifecycle": true,
+    "memory_persisted": true,
+    "model_loaded": true,
+    "native_backend": true,
+    "native_bridge": true,
+    "onboarding_settings_persisted": true,
+    "outbox_acknowledged": true,
+    "passed": true,
+    "projection_scrubbed": true,
+    "reply_trace_detail": {
+      "compute": "cpu",
+      "context_tokens": 4096,
+      "context_tokens_used": 3282,
+      "grants": [
+        "model.generate",
+        "tool.observe"
+      ],
+      "model": "qwen3:1.7b",
+      "model_sha256": "3d0b790534fe4b79525fc3692950408dca41171676ed7e21db57af5c65ef6ab6",
+      "prompt_tokens": 3282,
+      "tool_calls": [
+        "time.now:succeeded:e384381f"
+      ],
+      "tools": [
+        "memory_search",
+        "time_now"
+      ]
+    },
+    "routing_verified": true,
+    "runtime_probe_model": "qwen3:1.7b",
+    "runtime_probe_seconds": 4.175,
+    "runtime_ready": true,
+    "runtime_state": "ready",
+    "runtime_stopped": true,
+    "runtime_supplied": true,
+    "scoped_retrieval": true,
+    "tool_chat_detail": {
+      "error": null,
+      "offered": [
+        "memory_search",
+        "time_now"
+      ],
+      "status": "complete",
+      "text": "Sunday",
+      "tools": [
+        "time.now:succeeded"
+      ]
+    },
+    "tool_events_content_free": true,
+    "tool_invalid_refused": true,
+    "tool_probe_passed": true,
+    "tool_probe_seconds": 4.671,
+    "ui_activity_trace": true,
+    "ui_anthropic_provider": true,
+    "ui_attachment_refused": true,
+    "ui_browser": true,
+    "ui_chat_tool_chip": true,
+    "ui_command_stop": true,
+    "ui_conversation_delete": true,
+    "ui_conversation_rename": true,
+    "ui_customizations": true,
+    "ui_data_export": true,
+    "ui_data_import": true,
+    "ui_deletion_log": true,
+    "ui_encrypted_export": true,
+    "ui_external_preview": true,
+    "ui_external_providers": true,
+    "ui_file_undo": true,
+    "ui_file_write": true,
+    "ui_global_status_strip": true,
+    "ui_history_delete": true,
+    "ui_memory_controls": true,
+    "ui_onboarding_disclosure": true,
+    "ui_reconcile": true,
+    "ui_reply_trace": true,
+    "ui_responsibilities": true,
+    "ui_retention": true,
+    "ui_session_trace": true,
+    "ui_tool_cancel": true,
+    "ui_tool_run": true,
+    "ui_tool_timeout": true,
+    "ui_tool_toggle": true,
+    "ui_troubleshooting": true,
+    "ui_web_sites": true,
+    "ui_worker_diagnostics": true,
+    "ui_workers": true,
+    "upstream_application_required": false,
+    "web_detail": {
+      "error": "The site could not be read: curl: (7) Failed to connect to example.com port 443 after 0 ms: Could not connect to server",
+      "kind": "tool_error",
+      "status": "failed"
+    },
+    "web_offline_refused": true,
+    "worker_strict_local_refused": true,
+    "workspace_coverage": true,
+    "workspace_foreign_preserved": true,
+    "workspace_projection_persisted": true
+  },
+  "descriptor_removed": true,
+  "deleted_marker_absent_on_disk": true,
+  "external_secret_absent_on_disk": true,
+  "worker_secret_absent_on_disk": true,
+  "export_passphrase_absent_on_disk": true,
+  "encrypted_export_redacts_plaintext": true,
+  "export_private": true,
+  "checked_database_files": [
+    "canonical.sqlite"
+  ],
+  "models_supplied_read_only": true,
+  "backend": "source-built fyp-inference included in archive; no Ollama runtime supplied",
+  "passed": true,
+  "finished_at_utc": "2026-11-15T01:57:37.807928+00:00"
+}

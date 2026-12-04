@@ -1,0 +1,7 @@
+{
+  "owned_worker_pids_remaining": [],
+  "host_runtime_port_closed": true,
+  "host_ollama_directory_absent": true,
+  "cloud_allocated_this_run": false,
+  "drive_accessed_this_run": false
+}

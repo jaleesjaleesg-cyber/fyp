@@ -1,0 +1,95 @@
+{
+  "task": "B401",
+  "run_id": "run_20261110T225912Z_claude_b401_8595",
+  "recorded_at_utc": "2026-11-11T00:05:00Z",
+  "host": "Fedora 44 x86_64, CPU only, offline checks",
+  "full_check": {
+    "command": "python3 scripts/dev.py check",
+    "foundation_passed": 330,
+    "frontend_passed": 10,
+    "regression_passed": 32,
+    "exit_code": 0
+  },
+  "rust_bridge_tests": {
+    "command": "cargo test --locked (private SDK env)",
+    "passed": 2
+  },
+  "focused": {
+    "tests/foundation/test_b401_tools.py": 36,
+    "tests/foundation/test_native_tools.py": 44,
+    "all_passed": true
+  },
+  "real_model": {
+    "model": "qwen3:1.7b",
+    "tool_format": "qwen3_json",
+    "tool_probe": {
+      "version": 1,
+      "model": "qwen3:1.7b",
+      "format": "qwen3_json",
+      "passed": true,
+      "seconds": 3.17,
+      "detail": "Structured tool request verified",
+      "checked_at": "2026-11-10T23:37:06.430491+00:00"
+    },
+    "chat_tool_calls": [
+      "succeeded"
+    ],
+    "answer_mentions_tool_weekday": true,
+    "tools_offered_after_idle_reload": true,
+    "tool_called_after_idle_reload": false,
+    "repeat_runs_after_fixes": "5 consecutive passes"
+  },
+  "fresh_source": {
+    "passed": 317,
+    "skipped": 13,
+    "skip_reason": "native worker/model assets absent in a clean copy",
+    "evidence": "evidence/b401-fresh-source-check.json"
+  },
+  "packaged_preview": {
+    "archive": "personal-assistant-preview-linux-x86_64.tar.gz",
+    "sha256": "c8aba365787e3aff5d004abb89433336446fa560d1b42c48df07fd00be290365",
+    "bytes": 29583586,
+    "with_model": {
+      "passed": true,
+      "evidence": "evidence/b401-desktop-smoke.json",
+      "tool_probe_seconds": 4.413,
+      "tool_chat_detail": {
+        "error": null,
+        "offered": [
+          "memory_search",
+          "time_now"
+        ],
+        "status": "complete",
+        "text": "Wednesday",
+        "tools": [
+          "time.now:succeeded"
+        ]
+      }
+    },
+    "without_model": {
+      "passed": true,
+      "evidence": "evidence/b401-desktop-smoke-no-model.json"
+    }
+  },
+  "ui_preview": {
+    "console_errors": 0,
+    "horizontal_overflow_at_375px": false
+  },
+  "findings": {
+    "resolved": [
+      "FLG-003 (B401 part)",
+      "FLG-042",
+      "FLG-046",
+      "FLG-047"
+    ],
+    "mapped": [
+      "FLG-043 -> B402/B403",
+      "FLG-044 -> B402",
+      "FLG-045 -> B406"
+    ]
+  },
+  "not_verified": [
+    "GPU / Qwen3-Coder-Next XML path (unchanged since B202)",
+    "keyboard/screen-reader review of the Tools screen"
+  ]
+}

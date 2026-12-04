@@ -1,0 +1,161 @@
+{
+  "recorded_at_utc": "2026-11-12T18:03:45Z",
+  "run_id": "run_20261112T164645Z_antigravity_b504_limits",
+  "prior_review_run_id": "run_20261112T014401Z_antigravity_m5_review",
+  "prior_exec_run_id": "run_20261111T220546Z_antigravity_m5_exec",
+  "parent_run_id": "run_20261111T220215Z_antigravity_m5_orch",
+  "schema_version": 15,
+  "milestone": "M5",
+  "milestone_status": "Done",
+  "tasks": {
+    "F404-1": {
+      "status": "Blocked",
+      "blocks": ["B904"],
+      "blocker": "Pending owner inspection tomorrow per explicit owner direction (OPS021, 2026-11-11): requires disposable https:// test account via Tools -> Browser -> Open to sign in + one approved submission + FLG-066 profile/account_label wiring."
+    },
+    "B406": {
+      "status": "Done",
+      "note": "Marked Done closing M4 per explicit owner direction (OPS021, 2026-11-11) while F404-1 sign-in check remains pending tomorrow."
+    },
+    "B501": {
+      "status": "Done",
+      "tests": "tests/foundation/test_b501_providers.py (8/8 passed)",
+      "resolved_flags": ["FLG-067", "FLG-071", "FLG-072"],
+      "limits_reference": "docs/product/GEMINI_FREE_TIER_LIMITS.md"
+    },
+    "B502": {
+      "status": "Done",
+      "tests": "tests/foundation/test_b502_external_grants.py (5/5 passed)",
+      "resolved_flags": ["FLG-068", "FLG-071"]
+    },
+    "F404-2": {
+      "status": "Blocked",
+      "blocks": ["B901"],
+      "blocker": "Technical prerequisites B501 & B502 are Done; awaiting owner choice of one target account service (e.g. email or calendar) plus a disposable test account to measure the reliability gate honestly (docs/product/followups/F404-2.md)."
+    },
+    "B503": {
+      "status": "Done",
+      "tests": "tests/foundation/test_b503_outbound_context.py (5/5 passed)",
+      "resolved_flags": ["FLG-069", "FLG-071"]
+    },
+    "B504": {
+      "status": "Done",
+      "tests": "tests/foundation/test_b504_external_acceptance.py (6/6 passed with single Free Tier key; 5 passed, 1 skipped offline)",
+      "resolved_flags": ["FLG-070", "FLG-071", "FLG-072"],
+      "live_vendor_evidence": "docs/development/evidence/b504-live-gemini.json",
+      "free_tier_limits_evidence": "docs/development/evidence/gemini-free-tier-limits.json",
+      "verifier_dry_run_exit_code": 2
+    }
+  },
+  "acceptance_matrix_m5": {
+    "A11_explicit_external_grants_and_local_default": "passed_local_tls13_and_live_vendor_gemini",
+    "A12_grant_expiry_mid_workflow_revocation_and_mode_local_abort": "passed",
+    "A03_A10_local_engine_failure_oom_crash_and_missing_capability_no_fallback": "passed",
+    "A21_prompt_injection_untrusted_channels_confined_acp_and_strict_local_audit": "passed",
+    "live_vendor_gemini_free_quota_call": "passed"
+  },
+  "live_gemini_verification": {
+    "evidence": "docs/development/evidence/b504-live-gemini.json",
+    "endpoint_url": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "model": "gemini-3.5-flash-lite",
+    "billing_tier": "free_quota",
+    "store_remote": false,
+    "credential_fingerprint": "04314a10db72a039",
+    "single_key_only_no_rotation": true,
+    "verifier_live_calls": 2,
+    "pytest_opt_in_live_calls": 4,
+    "total_daily_calls_used_on_key_1": 6,
+    "key_1_daily_free_limit": 500,
+    "other_dotenv_keys_touched": 0,
+    "reply_mentions_codename": true,
+    "excluded_local_only_fact": true,
+    "followup_stayed_local_http_409": true,
+    "raw_key_bytes_absent": true
+  },
+  "verification_suites": {
+    "focused_m5_pytest": {
+      "command": "PYTHONPATH=. .local/dev/venv/bin/pytest tests/foundation/test_b501_providers.py tests/foundation/test_b502_external_grants.py tests/foundation/test_b503_outbound_context.py tests/foundation/test_b504_external_acceptance.py -v",
+      "offline_passed": 23,
+      "offline_skipped": 1,
+      "live_opt_in_passed": 24,
+      "failed": 0
+    },
+    "reuse_boundary_scan": {
+      "command": ".local/dev/venv/bin/python scripts/check_reuse_boundaries.py",
+      "production_python_files": 34,
+      "findings": 0,
+      "passed": true
+    },
+    "contract_sync": {
+      "command": ".local/dev/venv/bin/python scripts/export_contracts.py --check",
+      "passed": true
+    },
+    "foundation_pytest": {
+      "command": "python3 scripts/dev.py check",
+      "passed": 449,
+      "skipped": 3,
+      "failed": 0,
+      "duration_seconds": 432.07
+    },
+    "frontend_build_and_unit_tests": {
+      "typescript_vite_build": "passed",
+      "node_unit_tests_passed": 17,
+      "node_unit_tests_failed": 0
+    },
+    "m0_legacy_regressions": {
+      "passed": 32,
+      "failed": 0
+    },
+    "rust_tauri_bridge": {
+      "command": "cargo test --locked --manifest-path apps/desktop/src-tauri/Cargo.toml",
+      "passed": 2,
+      "failed": 0
+    },
+    "fresh_source_copy": {
+      "evidence": "docs/development/evidence/fresh-source-check.json",
+      "bootstrap_exit_code": 0,
+      "check_exit_code": 0,
+      "pytest_passed": 433,
+      "pytest_skipped": 19,
+      "frontend_passed": 17,
+      "legacy_unittest_passed": 32,
+      "m0_state_copied": false,
+      "private_state_copied": false,
+      "passed": true
+    }
+  },
+  "packaged_preview_archive": {
+    "path": ".local/product/personal-assistant-preview-linux-x86_64.tar.gz",
+    "sha256": "2b1602de30f14ea6f58f9f34b6cfb587dfcf3aa575e4eea0c66c889693a1c30e",
+    "bytes": 29949984,
+    "verified_files": 45,
+    "offline_smoke_no_model": {
+      "evidence": "docs/development/evidence/m5-desktop-smoke-no-model.json",
+      "passed": true,
+      "ui_external_providers": true,
+      "external_offline_refused": true,
+      "ui_external_preview": true,
+      "descriptor_removed": true,
+      "external_secret_absent_on_disk": true,
+      "deleted_marker_absent_on_disk": true,
+      "export_private": true
+    },
+    "offline_smoke_with_model": {
+      "evidence": "docs/development/evidence/m5-desktop-smoke.json",
+      "passed": true,
+      "runtime_ready": true,
+      "chat_completed": true,
+      "chat_tool_use": true,
+      "chat_file_approval": true,
+      "delegated_harness_run": true,
+      "ui_attachment_refused": true,
+      "ui_external_providers": true,
+      "external_offline_refused": true,
+      "ui_external_preview": true,
+      "descriptor_removed": true,
+      "external_secret_absent_on_disk": true,
+      "deleted_marker_absent_on_disk": true,
+      "export_private": true
+    }
+  }
+}

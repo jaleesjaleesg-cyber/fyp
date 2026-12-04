@@ -1,0 +1,10 @@
+# Shared workspace agent instructions
+
+This is an alias entry point requested by the owner. Read [AGENTS.md](AGENTS.md) and the canonical workflow in [.agent](.agent), then [.session](.session), [.progress_tracker](.progress_tracker), [.flagged](.flagged) and [.owner_random_ideas](.owner_random_ideas) before work. Do not maintain a separate workflow here.
+
+## Automatic findings review at every turn
+
+Before each final response or handoff, review the affected app behavior, adjacent risks and plan gaps proportionately to the work. Automatically record important new findings in [`.flagged`](.flagged), including meaningful issues fixed this turn or already covered by a task; deduplicate and distinguish observed defects from suspected concerns. Add evidence, severity/impact and a disposition. Map the precise obligation into a B/F-task, create a follow-up with acceptance/dependencies, defer to a named trigger, or identify an owner decision. Update the plan when scope/order/acceptance changes. Recording and triage need no repeated permission; unrelated implementation and existing consent/cost/publication boundaries remain unchanged.
+
+Record `findings_review` in `.agent` every turn, including review scope, evidence/limits, FLG IDs and planning effects, or explicitly `No new important findings`. This is a scoped review, not a claim that the entire app was freshly audited. Full rules are in [`.agent`](.agent#mandatory-end-of-turn-findings-review).
+

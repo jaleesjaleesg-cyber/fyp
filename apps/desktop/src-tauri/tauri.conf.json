@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Personal Assistant",
+  "version": "0.1.0",
+  "identifier": "dev.fyp.assistant",
+  "build": { "frontendDist": "../dist" },
+  "app": {
+    "windows": [{ "title": "Personal Assistant", "width": 1100, "height": 760, "minWidth": 760, "minHeight": 600 }],
+    "security": { "csp": "default-src 'self'; script-src 'self'; style-src 'self'; connect-src ipc: http://ipc.localhost; img-src 'self' data:; object-src 'none'; base-uri 'none'" }
+  },
+  "bundle": { "active": false, "resources": { "../../../.local/product/service/fyp-supervisor/": "service/" } }
+}

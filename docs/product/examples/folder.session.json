@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "project_id": "project_01a1ba99-bd00-7000-8000-000000000001",
+  "folder_id": "folder_01a1ba99-bd00-7000-8000-000000000002",
+  "relative_path": "docs",
+  "created_at": "2026-11-08T10:00:00Z",
+  "updated_at": "2026-11-08T10:25:00Z",
+  "revision": 2,
+  "summary": "Product documentation lives here. The latest session recorded architecture decisions and left runtime validation for a separate implementation task.",
+  "recent_sessions": [
+    {
+      "session_id": "session_01a1ba99-bd00-7000-8000-000000000003",
+      "last_activity_at": "2026-11-08T10:25:00Z",
+      "summary": "Drafted and reviewed the project architecture. No application code was executed.",
+      "outcome": "succeeded"
+    }
+  ],
+  "open_items": [
+    {
+      "text": "Run the managed-runtime integration experiment before selecting the implementation boundary.",
+      "source_session_id": "session_01a1ba99-bd00-7000-8000-000000000003"
+    }
+  ],
+  "details": {
+    "resolver": "local-history-v1",
+    "project_id": "project_01a1ba99-bd00-7000-8000-000000000001",
+    "folder_id": "folder_01a1ba99-bd00-7000-8000-000000000002"
+  }
+}

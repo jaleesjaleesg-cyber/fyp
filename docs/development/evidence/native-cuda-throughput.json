@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "passed": true,
+  "location": "remote_colab",
+  "engine": "fyp-native",
+  "runs": [
+    {
+      "model": "qwen3-coder-next:q4_K_M",
+      "mode": "gpu",
+      "requested_layers": -1,
+      "offloaded_layers": 49,
+      "total_layers": 49,
+      "load_and_check_seconds": 32.81,
+      "prompt_tokens": 28,
+      "generated_tokens": 256,
+      "first_piece_seconds": 0.023,
+      "decode_tokens_per_second": 221.5,
+      "memory": {
+        "system_gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 50339, 46912",
+        "worker_pid": 27175,
+        "worker_smaps": {
+          "Rss": "874552 kB",
+          "Pss": "871091 kB",
+          "Pss_Dirty": "552944 kB",
+          "Pss_Anon": "508984 kB",
+          "Pss_File": "329315 kB",
+          "Pss_Shmem": "32792 kB",
+          "Shared_Clean": "4164 kB",
+          "Shared_Dirty": "0 kB",
+          "Private_Clean": "317444 kB",
+          "Private_Dirty": "552944 kB",
+          "Referenced": "874552 kB",
+          "Anonymous": "508984 kB",
+          "KSM": "0 kB",
+          "LazyFree": "0 kB",
+          "AnonHugePages": "0 kB",
+          "ShmemPmdMapped": "0 kB",
+          "FilePmdMapped": "0 kB",
+          "Shared_Hugetlb": "0 kB",
+          "Private_Hugetlb": "0 kB",
+          "Swap": "0 kB",
+          "SwapPss": "0 kB",
+          "Locked": "0 kB"
+        },
+        "worker_gpu_mib": [
+          "50330"
+        ]
+      }
+    },
+    {
+      "model": "qwen3-coder-next:q4_K_M",
+      "mode": "gpu",
+      "requested_layers": 24,
+      "offloaded_layers": 24,
+      "total_layers": 49,
+      "load_and_check_seconds": 31.61,
+      "prompt_tokens": 28,
+      "generated_tokens": 128,
+      "first_piece_seconds": 0.216,
+      "decode_tokens_per_second": 36.4,
+      "memory": {
+        "system_gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 24959, 72292",
+        "worker_pid": 27337,
+        "worker_smaps": {
+          "Rss": "51324408 kB",
+          "Pss": "51320847 kB",
+          "Pss_Dirty": "651696 kB",
+          "Pss_Anon": "598292 kB",
+          "Pss_File": "50681479 kB",
+          "Pss_Shmem": "41076 kB",
+          "Shared_Clean": "4284 kB",
+          "Shared_Dirty": "0 kB",
+          "Private_Clean": "50668428 kB",
+          "Private_Dirty": "651696 kB",
+          "Referenced": "51324408 kB",
+          "Anonymous": "598292 kB",
+          "KSM": "0 kB",
+          "LazyFree": "0 kB",
+          "AnonHugePages": "0 kB",
+          "ShmemPmdMapped": "0 kB",
+          "FilePmdMapped": "0 kB",
+          "Shared_Hugetlb": "0 kB",
+          "Private_Hugetlb": "0 kB",
+          "Swap": "0 kB",
+          "SwapPss": "0 kB",
+          "Locked": "0 kB"
+        },
+        "worker_gpu_mib": [
+          "24950"
+        ]
+      }
+    },
+    {
+      "model": "qwen3-coder-next:q4_K_M",
+      "mode": "gpu",
+      "requested_layers": 12,
+      "offloaded_layers": 12,
+      "total_layers": 49,
+      "load_and_check_seconds": 31.61,
+      "prompt_tokens": 28,
+      "generated_tokens": 128,
+      "first_piece_seconds": 0.309,
+      "decode_tokens_per_second": 25.9,
+      "memory": {
+        "system_gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 12687, 84564",
+        "worker_pid": 46155,
+        "worker_smaps": {
+          "Rss": "51364772 kB",
+          "Pss": "51361216 kB",
+          "Pss_Dirty": "691976 kB",
+          "Pss_Anon": "638572 kB",
+          "Pss_File": "50681568 kB",
+          "Pss_Shmem": "41076 kB",
+          "Shared_Clean": "4276 kB",
+          "Shared_Dirty": "0 kB",
+          "Private_Clean": "50668520 kB",
+          "Private_Dirty": "691976 kB",
+          "Referenced": "51364772 kB",
+          "Anonymous": "638572 kB",
+          "KSM": "0 kB",
+          "LazyFree": "0 kB",
+          "AnonHugePages": "0 kB",
+          "ShmemPmdMapped": "0 kB",
+          "FilePmdMapped": "0 kB",
+          "Shared_Hugetlb": "0 kB",
+          "Private_Hugetlb": "0 kB",
+          "Swap": "0 kB",
+          "SwapPss": "0 kB",
+          "Locked": "0 kB"
+        },
+        "worker_gpu_mib": [
+          "12678"
+        ]
+      }
+    },
+    {
+      "model": "qwen3:1.7b",
+      "mode": "cpu",
+      "requested_layers": 0,
+      "offloaded_layers": 0,
+      "total_layers": 29,
+      "load_and_check_seconds": 3.49,
+      "prompt_tokens": 32,
+      "generated_tokens": 128,
+      "first_piece_seconds": 0.114,
+      "decode_tokens_per_second": 83.7,
+      "memory": {
+        "system_gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 0, 97251",
+        "worker_pid": 73273,
+        "worker_smaps": {
+          "Rss": "2486680 kB",
+          "Pss": "2483169 kB",
+          "Pss_Dirty": "1163124 kB",
+          "Pss_Anon": "1163124 kB",
+          "Pss_File": "1320045 kB",
+          "Pss_Shmem": "0 kB",
+          "Shared_Clean": "4240 kB",
+          "Shared_Dirty": "0 kB",
+          "Private_Clean": "1319316 kB",
+          "Private_Dirty": "1163124 kB",
+          "Referenced": "2486680 kB",
+          "Anonymous": "1163124 kB",
+          "KSM": "0 kB",
+          "LazyFree": "0 kB",
+          "AnonHugePages": "0 kB",
+          "ShmemPmdMapped": "0 kB",
+          "FilePmdMapped": "0 kB",
+          "Shared_Hugetlb": "0 kB",
+          "Private_Hugetlb": "0 kB",
+          "Swap": "0 kB",
+          "SwapPss": "0 kB",
+          "Locked": "0 kB"
+        },
+        "worker_gpu_mib": []
+      }
+    },
+    {
+      "model": "qwen3:1.7b",
+      "mode": "gpu",
+      "requested_layers": -1,
+      "offloaded_layers": 29,
+      "total_layers": 29,
+      "load_and_check_seconds": 2.9,
+      "prompt_tokens": 32,
+      "generated_tokens": 256,
+      "first_piece_seconds": 0.007,
+      "decode_tokens_per_second": 543.2,
+      "memory": {
+        "system_gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 2559, 94692",
+        "worker_pid": 74234,
+        "worker_smaps": {
+          "Rss": "693776 kB",
+          "Pss": "690325 kB",
+          "Pss_Dirty": "378496 kB",
+          "Pss_Anon": "334916 kB",
+          "Pss_File": "322621 kB",
+          "Pss_Shmem": "32788 kB",
+          "Shared_Clean": "4152 kB",
+          "Shared_Dirty": "0 kB",
+          "Private_Clean": "311128 kB",
+          "Private_Dirty": "378496 kB",
+          "Referenced": "693776 kB",
+          "Anonymous": "334916 kB",
+          "KSM": "0 kB",
+          "LazyFree": "0 kB",
+          "AnonHugePages": "0 kB",
+          "ShmemPmdMapped": "0 kB",
+          "FilePmdMapped": "0 kB",
+          "Shared_Hugetlb": "0 kB",
+          "Private_Hugetlb": "0 kB",
+          "Swap": "0 kB",
+          "SwapPss": "0 kB",
+          "Locked": "0 kB"
+        },
+        "worker_gpu_mib": [
+          "2550"
+        ]
+      }
+    }
+  ]
+}

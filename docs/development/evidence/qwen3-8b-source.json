@@ -1,0 +1,6 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "sha": "b968826d9c46dd6066d109eabc6255188de91218",
+  "source": "https://huggingface.co/api/models/Qwen/Qwen3-8B",
+  "note": "Resolved after the initial smoke test; that test did not record its exact HF revision. Pin this SHA in subsequent runs, not retroactively in the original result."
+}

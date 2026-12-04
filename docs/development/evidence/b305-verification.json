@@ -1,0 +1,74 @@
+{
+  "completed_at_utc": "2026-11-10T01:15:17.457994+00:00",
+  "task": "B305",
+  "run_id": "run_20261110T005000Z_claude_b305_4c9a",
+  "passed": true,
+  "schema_version": 7,
+  "source_check": {
+    "foundation_passed": 263,
+    "frontend_passed": 7,
+    "regressions_passed": 32,
+    "rust_bridge_tests_passed": 2,
+    "log": ".local/recovery/run_20261110T005000Z_claude_b305_4c9a/logs/check-1.log"
+  },
+  "focused_b305_check": {
+    "passed": 10,
+    "file": "tests/foundation/test_b305_management.py",
+    "includes": [
+      "reject vs forget semantics",
+      "conversation rename persistence",
+      "folder .session to exact sessions after restart",
+      "copy kept separate",
+      "rename with subfolders keeps identity/history/projection",
+      "rename plus copy suggestion",
+      "replaced directory accepted; keep-shadow persists until file changes",
+      "workspace root relocation with refusals",
+      "strict authenticated routes",
+      "genuine v6 to v7 migration with private backup"
+    ]
+  },
+  "fresh_source": {
+    "foundation_passed": 251,
+    "foundation_skipped": 12,
+    "frontend_passed": 7,
+    "regressions_passed": 32,
+    "private_state_copied": false,
+    "m0_state_copied": false,
+    "note": "Expected native/model-asset skips."
+  },
+  "packaged_ui_controls": {
+    "ui_memory_controls": {
+      "no_model": true,
+      "with_model": true
+    },
+    "ui_reconcile": {
+      "no_model": true,
+      "with_model": true
+    },
+    "ui_session_trace": {
+      "no_model": true,
+      "with_model": true
+    },
+    "ui_conversation_rename": {
+      "no_model": false,
+      "with_model": true
+    }
+  },
+  "evidence": [
+    "b305-desktop-smoke.json",
+    "b305-desktop-smoke-no-model.json",
+    "b305-fresh-source-check.json"
+  ],
+  "preview": {
+    "path": ".local/product/personal-assistant-preview-linux-x86_64.tar.gz",
+    "sha256": "e41d17f402e9b87e596b4434104a447d1cb42b1bb0af9cc9e41b2bfbe7a15cec",
+    "bytes": 29452040,
+    "verified_files": 42
+  },
+  "limits": [
+    "No keyboard/screen-reader audit (B902)",
+    "Visual layout reviewed with development fixture only",
+    "No conversation/history/backup deletion, export/restore or retention (B306)",
+    "ui_conversation_rename requires a model and is only exercised in the weighted run"
+  ]
+}

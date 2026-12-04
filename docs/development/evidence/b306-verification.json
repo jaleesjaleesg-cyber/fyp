@@ -1,0 +1,122 @@
+{
+  "completed_at_utc": "2026-11-10T21:47:36.395020+00:00",
+  "task": "B306",
+  "run_id": "run_20261110T210148Z_claude_b306_e3a1",
+  "passed": true,
+  "schema_version": 8,
+  "preview": {
+    "path": ".local/product/personal-assistant-preview-linux-x86_64.tar.gz",
+    "sha256": "b7f43a425f2e87ae2fd6390c8c5f6909b9cb1ccbd5afd8d7dbd703fc45f2ec14",
+    "bytes": 29526762,
+    "verified_files": 42
+  },
+  "source_check": {
+    "foundation_passed": 276,
+    "frontend_passed": 9,
+    "regressions_passed": 32,
+    "rust_bridge_tests_passed": 2,
+    "log": ".local/recovery/run_20261110T210148Z_claude_b306_e3a1/check-2.log"
+  },
+  "focused_b306_check": {
+    "passed": 13,
+    "file": "tests/foundation/test_b306_portability.py",
+    "includes": [
+      "conversation deletion erases records/indexes/caches; derived reply excluded; erased text absent from raw SQLite files after restart",
+      "keep approved facts detaches source; active reply refused",
+      "history deletion rewrites .session; real child process exits during publication; restart repairs without deleted text; payloads blanked",
+      "logical folders never read as projection updates",
+      "retention via settings API deletes old history, keeps approved facts; out-of-range refused",
+      "genuine v7 to v8 migration, partial unique path index, backup listed and deleted via API",
+      "replaced directory split into new identity; old history/memory retained; retired folder refuses new conversations; restart",
+      "cross-workspace copy explained and refused as a move; separate copy works",
+      "export private, excludes commands/grants/manifests and erased text; keeps lineage, suppressions, tombstones, owner decisions",
+      "portable restore: suppression, lineage, quarantined extraction until owner retry, review-first facts, paused workspace until located, owner-written .session preserved, restart",
+      "keep-confirmed import; older exports never revive deleted conversations in same or restored profile",
+      "untrusted import values cannot widen scope, inject commands/extraction or follow symlinks",
+      "authenticated strict owner-only data routes"
+    ]
+  },
+  "fresh_source": {
+    "foundation_passed": 264,
+    "foundation_skipped": 12,
+    "frontend_passed": 9,
+    "regressions_passed": 32,
+    "private_state_copied": false,
+    "m0_state_copied": false,
+    "note": "Expected native/model-asset skips."
+  },
+  "packaged_ui_controls": {
+    "ui_history_delete": {
+      "no_model": true,
+      "with_model": true
+    },
+    "projection_scrubbed": {
+      "no_model": true,
+      "with_model": true
+    },
+    "ui_data_export": {
+      "no_model": true,
+      "with_model": true
+    },
+    "ui_data_import": {
+      "no_model": true,
+      "with_model": true
+    },
+    "ui_retention": {
+      "no_model": true,
+      "with_model": true
+    },
+    "ui_deletion_log": {
+      "no_model": true,
+      "with_model": true
+    },
+    "ui_conversation_delete": {
+      "no_model": false,
+      "with_model": true
+    },
+    "ui_memory_controls": {
+      "no_model": true,
+      "with_model": true
+    },
+    "ui_reconcile": {
+      "no_model": true,
+      "with_model": true
+    },
+    "ui_session_trace": {
+      "no_model": true,
+      "with_model": true
+    },
+    "ui_conversation_rename": {
+      "no_model": false,
+      "with_model": true
+    }
+  },
+  "packaged_on_disk": {
+    "deleted_marker_absent_on_disk": {
+      "no_model": true,
+      "with_model": true
+    },
+    "export_private": {
+      "no_model": true,
+      "with_model": true
+    }
+  },
+  "storage_measurement": {
+    "synthetic_conversations": 1000,
+    "messages": 2000,
+    "context_manifests": 1000,
+    "database_bytes": 9125888,
+    "export_bytes": 2855350,
+    "export_seconds": 0.139,
+    "inspect_seconds": 0.062,
+    "restore_seconds": 0.358,
+    "restored_database_bytes": 4075520,
+    "delete_seconds_per_conversation_mean": 0.0106,
+    "note": "Single run on the development host; synthetic text; restored profile has no cached manifests (they are not exported)."
+  },
+  "evidence": [
+    "b306-desktop-smoke.json",
+    "b306-desktop-smoke-no-model.json",
+    "b306-fresh-source-check.json"
+  ]
+}

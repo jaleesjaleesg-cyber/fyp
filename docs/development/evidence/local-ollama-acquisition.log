@@ -1,0 +1,13 @@
+time=2026-11-08T21:47:20.804+05:00 level=INFO source=routes.go:2474 msg="server config" env="map[CUDA_VISIBLE_DEVICES:-1 GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: LLAMA_ARG_FIT: LLAMA_ARG_FIT_TARGET: NO_PROXY: OLLAMA_CONTEXT_LENGTH:2048 OLLAMA_CREATE_REMOTE:false OLLAMA_DEBUG:INFO OLLAMA_DEBUG_LOG_REQUESTS:false OLLAMA_EDITOR: OLLAMA_FLASH_ATTENTION:false OLLAMA_GO_TEMPLATE:true OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:11539 OLLAMA_IGPU_ENABLE: OLLAMA_KEEP_ALIVE:5m0s OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY:cpu OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:1 OLLAMA_MAX_QUEUE:512 OLLAMA_MAX_TRANSFER_STREAMS:4 OLLAMA_MODELS:/home/goraya/Desktop/fyp/.local/m0/models OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NO_CLOUD:true OLLAMA_NUM_PARALLEL:1 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false OLLAMA_VULKAN:true ROCR_VISIBLE_DEVICES: http_proxy: https_proxy: no_proxy:]"
+time=2026-11-08T21:47:20.804+05:00 level=INFO source=routes.go:2476 msg="Ollama cloud disabled: true"
+time=2026-11-08T21:47:20.804+05:00 level=INFO source=images.go:1033 msg="total blobs: 0"
+time=2026-11-08T21:47:20.804+05:00 level=INFO source=images.go:1042 msg="total unused blobs removed: 0"
+time=2026-11-08T21:47:20.805+05:00 level=INFO source=routes.go:2536 msg="Listening on 127.0.0.1:11539 (version 0.40.15)"
+time=2026-11-08T21:47:20.805+05:00 level=INFO source=model_recommendations.go:177 msg="model recommendations cache sleep scheduled" wait=3h57m39.929543463s consecutive_failures=0
+time=2026-11-08T21:47:20.806+05:00 level=INFO source=runner.go:60 msg="discovering available GPUs..."
+time=2026-11-08T21:47:20.806+05:00 level=WARN source=runner.go:722 msg="user overrode visible devices" CUDA_VISIBLE_DEVICES=-1
+time=2026-11-08T21:47:20.806+05:00 level=WARN source=runner.go:726 msg="if GPUs are not correctly discovered, unset and try again"
+time=2026-11-08T21:47:20.806+05:00 level=INFO source=types.go:50 msg="inference compute" id=cpu library=cpu compute="" name=cpu description=cpu libdirs=ollama driver="" pci_id="" type="" total="15.0 GiB" available="7.3 GiB"
+time=2026-11-08T21:47:20.806+05:00 level=INFO source=routes.go:2586 msg="vram-based default context" total_vram="0 B" default_num_ctx=4096
+[GIN] 2026/11/08 - 21:47:20 | 200 | 100.153µs |       127.0.0.1 | GET      "/api/version"
+[GIN] 2026/11/08 - 21:47:21 | 200 |  50.54ms |       127.0.0.1 | GET      "/api/tags"

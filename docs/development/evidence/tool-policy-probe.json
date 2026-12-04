@@ -1,0 +1,26 @@
+{
+  "scope": "Real OpenJarvis orchestrator and utilities; scripted model requests, no model inference",
+  "denied_results": [
+    {
+      "name": "file_read",
+      "success": false,
+      "content": "[Governance] Tool 'file_read' was not approved (policy denied the call). Adjust your plan and try a different approach."
+    },
+    {
+      "name": "shell_exec",
+      "success": false,
+      "content": "[Governance] Tool 'shell_exec' was not approved (policy denied the call). Adjust your plan and try a different approach."
+    }
+  ],
+  "file_executor_calls": [],
+  "upstream_spawn_unregistered_type": {
+    "agent_id": "b004-fixture",
+    "agent_type": "does-not-exist",
+    "status": "running",
+    "initial_query": "Synthetic task"
+  },
+  "upstream_kill_reported_success": true,
+  "scripted_orchestrator_inference_calls": 2,
+  "passed": true,
+  "source_sha256": "a346553c419507013267bcd19cf19d1fad0682b3ffbecced2d081afd21517925"
+}

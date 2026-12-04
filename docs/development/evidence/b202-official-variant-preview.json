@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "source_name": "qwen3-coder-next:q4_K_M",
+  "manifest_sha256": "ca06e9e4087c714d44355bf954099187890e63084b4a632b8e9956c4b9492074",
+  "note": "This does not download weights or change your active model. Pin this exact version to add it to your catalog.",
+  "entry": {
+    "id": "pca06e9e4087c714d44355bf954099187890e63084b4a632b8e9956c4b949207",
+    "name": "qwen3-coder-next:q4_K_M--ca06e9e4087c",
+    "family": "qwen3-coder-next",
+    "parameters": "79.7B",
+    "quantization": "Q4_K_M",
+    "format": "gguf",
+    "source": {
+      "kind": "ollama_library",
+      "repository": "qwen3-coder-next",
+      "tag": "q4_K_M",
+      "page": "https://ollama.com/library/qwen3-coder-next:q4_K_M"
+    },
+    "storage_tag": "q4_K_M--ca06e9e4087c",
+    "manifest_sha256": "ca06e9e4087c714d44355bf954099187890e63084b4a632b8e9956c4b9492074",
+    "download_bytes": 51741611823,
+    "memory_bytes": 57452630841,
+    "license": "See official model license before use",
+    "capabilities": [
+      "chat"
+    ],
+    "qualification": {
+      "answer_check": "not yet qualified; check after download",
+      "tool_calls": "not yet qualified"
+    },
+    "summary": "Official library variant, pinned by you. Hardware compatibility is checked separately when loading."
+  },
+  "no_weights_downloaded": true
+}

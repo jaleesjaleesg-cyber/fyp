@@ -1,0 +1,253 @@
+{
+  "document_version": "0.1",
+  "review_date": "2026-11-08",
+  "review_timezone": "Asia/Karachi",
+  "scope_authority": {
+    "local_notes": "../../what_i_have_in_mind/thouhgts",
+    "later_directions": [
+      "Ignore original proposal documents",
+      "Retain all current thought features",
+      "Investigate reuse from OpenJarvis",
+      "Dots means an always-on agent referencing ChatGPT dots",
+      "Use capable Colab-hosted models via an API to separate application testing from model task quality",
+      "Preserve plug-and-play official model downloads, validated folder imports, and multiple versions/quantizations in the UI"
+    ],
+    "notes_sha256": "48f9562500a8a92f2f3ce8fd83871f6a0437a9038f164069367958d8568f039c"
+  },
+  "repositories": [
+    {
+      "id": "openjarvis",
+      "repository": "open-jarvis/OpenJarvis",
+      "revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+      "default_branch": "main",
+      "root_license": "Apache-2.0",
+      "inspection": "Selected source, configuration, documentation, and test-file presence; not executed",
+      "url": "https://github.com/open-jarvis/OpenJarvis",
+      "snapshot_url": "https://github.com/open-jarvis/OpenJarvis/tree/d77e0f92776a01f51655eb95ca87751def34efee",
+      "source_links": [
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/README.md",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/LICENSE",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/pyproject.toml",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/docs/architecture/overview.md",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/docs/architecture/memory.md",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/docs/architecture/security.md",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/docs/user-guide/scheduler.md",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/src/openjarvis/engine/ollama.py",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/src/openjarvis/engine/_discovery.py",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/src/openjarvis/tools/storage/sqlite.py",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/src/openjarvis/memory/service.py",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/src/openjarvis/scheduler/scheduler.py",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/src/openjarvis/traces/store.py",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/src/openjarvis/core/config.py",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/src/openjarvis/security/guardrails.py",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/frontend/src-tauri/tauri.conf.json",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/frontend/src-tauri/Cargo.toml",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/tests/engine/test_ollama.py",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/tests/engine/test_discovery.py",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/tests/memory/test_memory_service.py",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/tests/memory/test_sqlite.py",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/tests/scheduler/test_scheduler.py",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/tests/scheduler/test_store.py",
+        "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/tests/security/test_guardrails.py"
+      ]
+    },
+    {
+      "id": "ollama",
+      "repository": "ollama/ollama",
+      "revision": "d63b702609c4300a2ca07be2bdb0adb9834725e5",
+      "default_branch": "main",
+      "root_license": "MIT",
+      "inspection": "Selected repository documentation and root license; runtime not executed",
+      "url": "https://github.com/ollama/ollama",
+      "snapshot_url": "https://github.com/ollama/ollama/tree/d63b702609c4300a2ca07be2bdb0adb9834725e5",
+      "source_links": [
+        "https://github.com/ollama/ollama/blob/d63b702609c4300a2ca07be2bdb0adb9834725e5/README.md",
+        "https://github.com/ollama/ollama/blob/d63b702609c4300a2ca07be2bdb0adb9834725e5/LICENSE",
+        "https://github.com/ollama/ollama/blob/d63b702609c4300a2ca07be2bdb0adb9834725e5/docs/faq.mdx",
+        "https://github.com/ollama/ollama/blob/d63b702609c4300a2ca07be2bdb0adb9834725e5/docs/api.md",
+        "https://github.com/ollama/ollama/blob/d63b702609c4300a2ca07be2bdb0adb9834725e5/docs/integrations/openclaw.mdx",
+        "https://github.com/ollama/ollama/blob/d63b702609c4300a2ca07be2bdb0adb9834725e5/docs/integrations/deepseek-harness.mdx"
+      ]
+    },
+    {
+      "id": "openclaw",
+      "repository": "openclaw/openclaw",
+      "revision": "5551bce7479a27abe4429ed8867373c9029f669f",
+      "default_branch": "main",
+      "root_license": "MIT",
+      "inspection": "Selected repository documentation and root license; runtime not executed",
+      "url": "https://github.com/openclaw/openclaw",
+      "snapshot_url": "https://github.com/openclaw/openclaw/tree/5551bce7479a27abe4429ed8867373c9029f669f",
+      "source_links": [
+        "https://github.com/openclaw/openclaw/blob/5551bce7479a27abe4429ed8867373c9029f669f/README.md",
+        "https://github.com/openclaw/openclaw/blob/5551bce7479a27abe4429ed8867373c9029f669f/LICENSE",
+        "https://github.com/openclaw/openclaw/blob/5551bce7479a27abe4429ed8867373c9029f669f/docs/concepts/architecture.md",
+        "https://github.com/openclaw/openclaw/blob/5551bce7479a27abe4429ed8867373c9029f669f/docs/concepts/agent-workspace.md",
+        "https://github.com/openclaw/openclaw/blob/5551bce7479a27abe4429ed8867373c9029f669f/docs/concepts/memory.md",
+        "https://github.com/openclaw/openclaw/blob/5551bce7479a27abe4429ed8867373c9029f669f/docs/concepts/session.md",
+        "https://github.com/openclaw/openclaw/blob/5551bce7479a27abe4429ed8867373c9029f669f/docs/gateway/cloud-workers.md",
+        "https://github.com/openclaw/openclaw/blob/5551bce7479a27abe4429ed8867373c9029f669f/docs/tools/plugin.md",
+        "https://github.com/openclaw/openclaw/blob/5551bce7479a27abe4429ed8867373c9029f669f/docs/tools/exec-approvals.md"
+      ]
+    },
+    {
+      "id": "deepseek_harness",
+      "repository": "deepseek-ai/deepseek-harness",
+      "revision": "fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159",
+      "default_branch": "master",
+      "root_license": "MIT",
+      "inspection": "Repository README, architecture, safety notice, root license, and package-path discovery; runtime not executed",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "snapshot_url": "https://github.com/deepseek-ai/deepseek-harness/tree/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159",
+      "source_links": [
+        "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/README.md",
+        "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/LICENSE",
+        "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/SAFETY.md",
+        "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/docs/architecture.md",
+        "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/packages/acp/acp/README.md",
+        "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/packages/acp/acp/src/index.ts",
+        "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/packages/acp/acp/src/session.ts",
+        "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/packages/acp/acp/src/updates.ts"
+      ],
+      "product_adaptation": {
+        "task": "B405",
+        "provenance": "../../vendor/deepseek-acp/provenance.json",
+        "worker": "../../services/supervisor/src/fyp_supervisor/acp_worker.mjs",
+        "adapter": "../../services/supervisor/src/fyp_supervisor/harness.py",
+        "companion_app_required": false
+      }
+    }
+  ],
+  "behavioural_references": [
+    {
+      "title": "Meet dots",
+      "url": "https://learn.chatgpt.com/docs/dots",
+      "inspection": "Official page fetched; reference for continuing between conversations and background agents; no implementation reuse claimed"
+    },
+    {
+      "title": "Tasks and memory",
+      "url": "https://learn.chatgpt.com/docs/dots/tasks-and-memory",
+      "inspection": "Official page fetched; reference for ongoing responsibilities and persistent context"
+    }
+  ],
+  "verification": {
+    "upstream_installed": false,
+    "upstream_tests_executed": false,
+    "model_downloaded": false,
+    "product_implemented": false,
+    "runtime_integrations_verified": false,
+    "scope": "Initial documentation-review snapshot only; see runtime_experiments for subsequent measured work."
+  },
+  "notes": [
+    "Root license labels are not a complete dependency, model, or per-file license inventory.",
+    "OpenJarvis frontend/src-tauri/Cargo.toml separately declares MIT.",
+    "Candidate paths were inspected or identified at the recorded snapshots; source presence is not product acceptance."
+  ],
+  "documentation_checks": {
+    "json_files_parse": true,
+    "local_links_and_heading_targets_checked": 47,
+    "requirements_present": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R16"
+    ],
+    "referenced_snapshot_paths_exist": 43,
+    "folder_session_schema": "Draft 2020-12 definition and populated/empty examples validated with jsonschema",
+    "negative_schema_cases": "Traversal, absolute Windows/POSIX paths, backslashes, unsupported version, invalid date, and invalid revision rejected",
+    "semantic_example_checks": "Details match top-level IDs; creation time is no later than update time",
+    "upstream_runtime_or_product_tests": "Not executed",
+    "development_plan": "Initial planning snapshot: 10 scheduled milestones with 49 tasks. Current status is in the root tracker.",
+    "development_backlog": "49 unique tasks; all dependencies resolve; no cycles; R01-R16 and A01-A24 covered; B001 is the only dependency-free starting task"
+  },
+  "runtime_experiments": {
+    "date": "2026-11-08",
+    "report": "../development/M0_RESULTS.md",
+    "openjarvis_revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+    "ollama_release": "v0.40.15",
+    "private_runtime_and_models_installed": true,
+    "local_text_generation_verified": true,
+    "local_tool_task": "qwen3:1.7b native OpenJarvis function-calling/file-read passed in offline namespace; qwen3:0.6b failed",
+    "native_retrieval_verified": true,
+    "native_retrieval_project_filter_enforces_access": false,
+    "colab_hardware_measured": true,
+    "colab_model_tool_smoke_verified": true,
+    "cloud_model_revision_captured_in_initial_run": false,
+    "drive_accessed": false,
+    "full_product_acceptance_verified": false,
+    "note": "These component probes supplement the earlier source review. They do not change its original verification snapshot or establish product feature acceptance.",
+    "local_model_manifest_sha256": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+    "completed_tasks": [
+      "B001",
+      "B002",
+      "B003"
+    ]
+  },
+  "cloud_testing_infrastructure": {
+    "date": "2026-11-08",
+    "guide": "../../experiments/cloud/README.md",
+    "lifecycle_contract": "MODEL_LIFECYCLE_AND_TESTING.md",
+    "profile_manifest_file": "../../experiments/cloud/profiles.json",
+    "sources": [
+      "https://huggingface.co/Qwen/Qwen3-Coder-Next",
+      "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct",
+      "https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512",
+      "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "https://ollama.com/library/qwen3-coder-next",
+      "https://ollama.com/library/qwen3.8/tags",
+      "https://docs.ollama.com/api/openai-compatibility"
+    ],
+    "native_context_or_all_profiles_qualified": false,
+    "model_manager_ui_implemented": false,
+    "bare_file_import_extraction_implemented": false
+  },
+  "adapter_boundary_experiment": {
+    "date": "2026-11-08",
+    "report": "../development/ADAPTER_BOUNDARY_RESULTS.md",
+    "evidence": "../development/evidence/adapter-poc.json",
+    "source_manifest": "../development/evidence/adapter-source-review.json",
+    "completed_task": "B004",
+    "selected_initial_delegation": "product-owned bounded process interface; optional upstream adapters deferred",
+    "real_local_model_tool_task": true,
+    "trace_import_and_cancellation_recovery": true,
+    "controlled_fallback_proxy_tool_retry_cases": true,
+    "deepseek_runtime_executed": false,
+    "openclaw_runtime_executed": false,
+    "full_product_boundary_verified": false
+  },
+  "m0_component_decision": {
+    "date": "2026-11-09",
+    "report": "../development/M0_COMPONENT_DECISION.md",
+    "packaging_guide": "../../experiments/packaging/README.md",
+    "source_manifest": "../development/evidence/packaging-source-pins.json",
+    "first_desktop_target": "Fedora 44 Linux x86_64",
+    "tauri": "2.12.1",
+    "python": "3.11.15",
+    "desktop_frozen_native_probe_passed": true,
+    "ubuntu_vps_headless_component_passed": true,
+    "vps_existing_services_unchanged": true,
+    "vps_credentials_copied": false,
+    "completed_tasks": [
+      "B001",
+      "B002",
+      "B003",
+      "B004",
+      "B005"
+    ],
+    "product_installer_accepted": false,
+    "persistent_worker_accepted": false,
+    "next_task": "B101"
+  }
+}

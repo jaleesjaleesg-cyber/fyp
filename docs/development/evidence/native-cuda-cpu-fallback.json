@@ -1,0 +1,23 @@
+{
+  "gpu_hidden_through_driver_visibility": true,
+  "passed": true,
+  "actual_execution": {
+    "compute": "cpu",
+    "gpu_layers": 0,
+    "context_tokens": 4096,
+    "device": "auto",
+    "reason": "No compatible CUDA device is available to this native build",
+    "estimated_host_weights_bytes": 1359279776,
+    "gpu_reserve_bytes": 1610612736,
+    "estimate_only": true,
+    "architecture": "qwen3",
+    "devices": [],
+    "offloaded_layers": 0,
+    "protocol": 1,
+    "ready": true,
+    "requested_gpu_layers": 0,
+    "total_layers": 29
+  },
+  "binary": "fyp-inference-cpu",
+  "explicit_gpu_refusal": "No compatible CUDA device is available to this native build; explicit GPU mode cannot fall back"
+}

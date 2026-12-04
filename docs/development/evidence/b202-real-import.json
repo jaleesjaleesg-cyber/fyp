@@ -1,0 +1,17 @@
+{
+  "recorded_at_utc": "2026-11-09T01:03:02Z",
+  "file": "bare GGUF (qwen3 0.6B Q4_K_M weights)",
+  "registered_as": "qwen3-0.6b-q4_k_m:7f4030143c1c",
+  "provenance": "owner_supplied",
+  "task_detail": "Qwen3-0.6B-Q4_K_M.gguf: added as qwen3-0.6b-q4_k_m:7f4030143c1c (owner-supplied; run the answer check before use)",
+  "answer_check": {
+    "version": 1,
+    "model": "qwen3-0.6b-q4_k_m:7f4030143c1c",
+    "passed": true,
+    "seconds": 3.073,
+    "detail": "Real local answer verified",
+    "checked_at": "2026-11-09T01:03:02.644600+00:00"
+  },
+  "runtime_state": "ready",
+  "user_file_preserved": true
+}

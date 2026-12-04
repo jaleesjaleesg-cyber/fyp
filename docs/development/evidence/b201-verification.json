@@ -1,0 +1,102 @@
+{
+  "recorded_at_utc": "2026-11-08T21:15:53.185506+00:00",
+  "run_id": "run_20261108T205954Z_antigravity_b201",
+  "task": "B201",
+  "in_place_check": {
+    "foundation_and_runtime_tests_passed": 34,
+    "regressions_passed": 32,
+    "contract_drift_and_build": true
+  },
+  "fresh_source_check": {
+    "passed": 33,
+    "skipped": 1,
+    "skipped_reason": "private real runtime absent by design",
+    "regressions_passed": 32
+  },
+  "real_runtime": {
+    "recorded_at_utc": "2026-11-08T21:09:19Z",
+    "runtime_version": "0.40.15",
+    "runtime_binary_sha256": "5b8be7213d4ba3ba587bceaeed897ef39a09fc44c51e490c098aa31ba7b9d3cf",
+    "probe": {
+      "version": 1,
+      "model": "qwen3:1.7b",
+      "passed": true,
+      "seconds": 3.429,
+      "detail": "Real local generation returned the expected answer",
+      "checked_at": "2026-11-08T21:09:19.166328Z"
+    },
+    "start_to_ready_seconds": 3.6,
+    "hardware": {
+      "architecture": "x86_64",
+      "logical_cpus": 8,
+      "memory_total_bytes": 16079163392,
+      "selected_compute": "cpu",
+      "compute_reason": "No supported accelerator with enough measurable VRAM; using CPU inference"
+    },
+    "accelerators": [
+      {
+        "version": 1,
+        "vendor": "amd",
+        "name": "AMD display device (card1)",
+        "vram_bytes": 536870912,
+        "source": "sysfs"
+      }
+    ],
+    "events": [
+      "runtime.started",
+      "runtime.ready",
+      "runtime.failed",
+      "runtime.started",
+      "runtime.stopped"
+    ],
+    "crash_detected_without_fallback": true,
+    "stop_reaped_process_group": true,
+    "unrelated_runtime": {
+      "still_running": true,
+      "home_unchanged": true,
+      "requests_seen_by_unrelated_runtime": [
+        "GET /api/version"
+      ],
+      "reusable": false
+    },
+    "shared_model_store_unchanged": true,
+    "host_ollama_dir_created": false
+  },
+  "packaged_smoke": {
+    "archive_sha256": "e2f0244449aa0ba9365244c82a634a0f5af02aec3823c83cae20b346fbd17e24",
+    "runtime_runs_passed": 2,
+    "probe_seconds": [
+      5.554,
+      3.324
+    ],
+    "no_runtime_run_state": "not_installed",
+    "network_errno": 101
+  },
+  "ui_detector_findings": [],
+  "connected_visual_accessibility_review": false,
+  "not_implemented": [
+    "runtime provisioning into a profile",
+    "per-file runtime library verification",
+    "tool-call readiness probe",
+    "idle unload / OOM recovery / automatic restart policy",
+    "accelerator inference testing"
+  ],
+  "source_sha256": {
+    "services/supervisor/src/fyp_supervisor/runtime.py": "b248c56f5835699e0999e3d71453bd7ff3934c3405b30377b2d612e6d627f145",
+    "services/supervisor/src/fyp_supervisor/hardware.py": "80cb0eb7d8462b45b025cc741e04c712cf30133f83f2a195f85333a51eaa37fb",
+    "services/supervisor/src/fyp_supervisor/api.py": "bf4ce02b6c1fbba706ff580a89bb73bc6085b4bd3d0874d640762c09d7d025e5",
+    "services/supervisor/src/fyp_supervisor/__main__.py": "f9ed943b50770313c3b43e4536b7a5322b0a8d558918ccd12c045f1a14cd7bb3",
+    "packages/contracts/src/fyp_contracts/models.py": "8a4a1c604b33245eb969c72360cbf65d43073155042881976cabae8a91340f85",
+    "packages/contracts/schema.json": "72e0de8c21c4ea2b4a8fda3f459ffb05e92380430d221c036322500f8cd8bc32",
+    "apps/desktop/src/Engine.tsx": "4516deb737c12dc5441624c51958960fd9fbf50ce9eda4cfda9c2148c08057db",
+    "apps/desktop/src/main.tsx": "c0e899ebd3c79a4fcff0224b5bb0e92dc3c34a4c11a557c13903620319ba6102",
+    "apps/desktop/src/smoke.ts": "3f82d417af3a2f9ab0240c0ab2cc92cdf39bb9788a8b052b4e04e2ee5994f4a9",
+    "apps/desktop/src/style.css": "3e3bc49a86c7d04060b506f9421df91ad8e0bea61e396816f531f47907df66c2",
+    "apps/desktop/src/generated/contracts.ts": "1c6c0def0c0786f19f7d6a20a670410c9cfaa270e114dd50f2143704655feaba",
+    "apps/desktop/src-tauri/src/main.rs": "e5116f2b3ca175fac7bf7b366f5815df4606f400457274c5978d1feaed160835",
+    "scripts/smoke_desktop.py": "e10a6746328926165389635fd0acaae757a6c12643ac203e4788d21414a2c571",
+    "scripts/dev.py": "d216448eafe7bbc4de1d707921d2089a0806802a0c66e08500b229cddd8e23ad",
+    "tests/foundation/test_runtime_manager.py": "3980c19513cdcad64353ffe5f3173d4839897b9bedb973539c71f915b016d88e",
+    "tests/foundation/test_real_runtime.py": "16ff7d4fdf2ea3533e10311936fe37403d1538b7def430da9befdcad97de70a0"
+  }
+}

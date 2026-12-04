@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="680" viewBox="0 0 1040 680">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3b4754"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#3b4754" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-white" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b5941"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8a5a18"/>
+    </marker>
+    <marker id="arrow-crimson" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8c3329"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1040" height="680" fill="#ffffff"/>
+<rect x="10" y="10" width="1020" height="660" rx="8" fill="#fcfdfe" stroke="#cbd5e0"/>
+<rect x="24" y="24" width="232" height="127.0" rx="3" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+<rect x="24" y="24" width="232" height="24" rx="3" fill="#edf3f9" stroke="#1d3557" stroke-width="1.4"/>
+<text x="140.0" y="40.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1d3557" text-anchor="middle">Store (store.py)</text>
+<line x1="24.0" y1="48.0" x2="256.0" y2="48.0" stroke="#1d3557" stroke-width="1.1"/>
+<text x="31.0" y="61.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- path: Path (WAL SQLite)</text>
+<text x="31.0" y="75.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- schema_version: int = 19</text>
+<line x1="24.0" y1="85.0" x2="256.0" y2="85.0" stroke="#1d3557" stroke-width="1.1"/>
+<text x="31.0" y="98.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ transaction() -&gt; ContextMgr</text>
+<text x="31.0" y="112.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ migrate_with_backup()</text>
+<text x="31.0" y="127.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ pending_events_for(consumer)</text>
+<text x="31.0" y="141.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ acknowledge(seq, consumer)</text>
+<rect x="280" y="24" width="232" height="127.0" rx="3" fill="#ffffff" stroke="#8c3329" stroke-width="1.4"/>
+<rect x="280" y="24" width="232" height="24" rx="3" fill="#faeae8" stroke="#8c3329" stroke-width="1.4"/>
+<text x="396.0" y="40.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#8c3329" text-anchor="middle">Gateway (policy.py)</text>
+<line x1="280.0" y1="48.0" x2="512.0" y2="48.0" stroke="#8c3329" stroke-width="1.1"/>
+<text x="287.0" y="61.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- store: Store</text>
+<text x="287.0" y="75.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- policy_version: int</text>
+<line x1="280.0" y1="85.0" x2="512.0" y2="85.0" stroke="#8c3329" stroke-width="1.1"/>
+<text x="287.0" y="98.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ evaluate(caller, cap, loc)</text>
+<text x="287.0" y="112.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ issue_grant(cmd, scope)</text>
+<text x="287.0" y="127.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ revoke_grant(grant_id)</text>
+<text x="287.0" y="141.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ enforce_strict_local()</text>
+<rect x="536" y="24" width="228" height="127.0" rx="3" fill="#ffffff" stroke="#2b5941" stroke-width="1.4"/>
+<rect x="536" y="24" width="228" height="24" rx="3" fill="#ebf3ee" stroke="#2b5941" stroke-width="1.4"/>
+<text x="650.0" y="40.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#2b5941" text-anchor="middle">Arbitrator (arbitration.py)</text>
+<line x1="536.0" y1="48.0" x2="764.0" y2="48.0" stroke="#2b5941" stroke-width="1.1"/>
+<text x="543.0" y="61.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- interactive_active: int</text>
+<text x="543.0" y="75.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- background_deferred: list</text>
+<line x1="536.0" y1="85.0" x2="764.0" y2="85.0" stroke="#2b5941" stroke-width="1.1"/>
+<text x="543.0" y="98.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ acquire_interactive()</text>
+<text x="543.0" y="112.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ wait_for_background(job)</text>
+<text x="543.0" y="127.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ preempt_with_sigusr1()</text>
+<text x="543.0" y="141.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ notify()</text>
+<rect x="788" y="24" width="228" height="127.0" rx="3" fill="#ffffff" stroke="#8a5a18" stroke-width="1.4"/>
+<rect x="788" y="24" width="228" height="24" rx="3" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.4"/>
+<text x="902.0" y="40.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#8a5a18" text-anchor="middle">CredentialStore</text>
+<line x1="788.0" y1="48.0" x2="1016.0" y2="48.0" stroke="#8a5a18" stroke-width="1.1"/>
+<text x="795.0" y="61.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- primary: SecretServiceVault</text>
+<text x="795.0" y="75.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- fallback: ProfileFileVault</text>
+<line x1="788.0" y1="85.0" x2="1016.0" y2="85.0" stroke="#8a5a18" stroke-width="1.1"/>
+<text x="795.0" y="98.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ put_secret(kind, val) -&gt; ref</text>
+<text x="795.0" y="112.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ get_secret(ref) -&gt; str</text>
+<text x="795.0" y="127.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ redact_secrets(text) -&gt; str</text>
+<text x="795.0" y="141.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ scan_for_secrets(text)</text>
+<rect x="24" y="186" width="232" height="141.5" rx="3" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+<rect x="24" y="186" width="232" height="24" rx="3" fill="#edf3f9" stroke="#1d3557" stroke-width="1.4"/>
+<text x="140.0" y="202.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1d3557" text-anchor="middle">NativeRuntime &amp; Models</text>
+<line x1="24.0" y1="210.0" x2="256.0" y2="210.0" stroke="#1d3557" stroke-width="1.1"/>
+<text x="31.0" y="223.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- backend_dir: Path (dir_fd)</text>
+<text x="31.0" y="237.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- worker_proc: Popen (pipes)</text>
+<text x="31.0" y="252.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- catalog: list[CatalogEntry]</text>
+<line x1="24.0" y1="261.5" x2="256.0" y2="261.5" stroke="#1d3557" stroke-width="1.1"/>
+<text x="31.0" y="274.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ verify_backend() -&gt; Status</text>
+<text x="31.0" y="289.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ start() / stop() / probe()</text>
+<text x="31.0" y="303.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ stream_generate(req, cancel)</text>
+<text x="31.0" y="318.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ download_or_import_gguf()</text>
+<rect x="280" y="186" width="232" height="141.5" rx="3" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+<rect x="280" y="186" width="232" height="24" rx="3" fill="#edf3f9" stroke="#1d3557" stroke-width="1.4"/>
+<text x="396.0" y="202.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1d3557" text-anchor="middle">Conversations &amp; Context</text>
+<line x1="280.0" y1="210.0" x2="512.0" y2="210.0" stroke="#1d3557" stroke-width="1.1"/>
+<text x="287.0" y="223.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- runtime: NativeRuntime</text>
+<text x="287.0" y="237.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- memory: Memory</text>
+<text x="287.0" y="252.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- tools: ToolGateway</text>
+<line x1="280.0" y1="261.5" x2="512.0" y2="261.5" stroke="#1d3557" stroke-width="1.1"/>
+<text x="287.0" y="274.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ send_message(conv, text)</text>
+<text x="287.0" y="289.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ assemble_local_budget()</text>
+<text x="287.0" y="303.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ prepare_outbound(provider)</text>
+<text x="287.0" y="318.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ route_tool_subset(prompt)</text>
+<rect x="536" y="186" width="228" height="127.0" rx="3" fill="#ffffff" stroke="#2b5941" stroke-width="1.4"/>
+<rect x="536" y="186" width="228" height="24" rx="3" fill="#ebf3ee" stroke="#2b5941" stroke-width="1.4"/>
+<text x="650.0" y="202.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#2b5941" text-anchor="middle">Memory &amp; Workspaces</text>
+<line x1="536.0" y1="210.0" x2="764.0" y2="210.0" stroke="#2b5941" stroke-width="1.1"/>
+<text x="543.0" y="223.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- fts5_index: EphemeralFTS5</text>
+<text x="543.0" y="237.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- watcher: WorkspaceScanner</text>
+<line x1="536.0" y1="247.0" x2="764.0" y2="247.0" stroke="#2b5941" stroke-width="1.1"/>
+<text x="543.0" y="260.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ enqueue_extraction(msg)</text>
+<text x="543.0" y="274.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ confirm / correct / forget()</text>
+<text x="543.0" y="289.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ register_workspace(root)</text>
+<text x="543.0" y="303.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ project_folder_session()</text>
+<rect x="788" y="186" width="228" height="141.5" rx="3" fill="#ffffff" stroke="#2b5941" stroke-width="1.4"/>
+<rect x="788" y="186" width="228" height="24" rx="3" fill="#ebf3ee" stroke="#2b5941" stroke-width="1.4"/>
+<text x="902.0" y="202.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#2b5941" text-anchor="middle">ToolGateway &amp; Harness</text>
+<line x1="788.0" y1="210.0" x2="1016.0" y2="210.0" stroke="#2b5941" stroke-width="1.1"/>
+<text x="795.0" y="223.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- registry: Registry</text>
+<text x="795.0" y="237.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- browser: Browser (BiDi)</text>
+<text x="795.0" y="252.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- acp: _AcpProcess (bwrap)</text>
+<line x1="788.0" y1="261.5" x2="1016.0" y2="261.5" stroke="#2b5941" stroke-width="1.1"/>
+<text x="795.0" y="274.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ authorize_and_execute()</text>
+<text x="795.0" y="289.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ approve / undo_changeset()</text>
+<text x="795.0" y="303.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ pin_customization_rev()</text>
+<text x="795.0" y="318.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ run_confined_acp_task()</text>
+<rect x="24" y="378" width="236" height="108.0" rx="3" fill="#ffffff" stroke="#8a5a18" stroke-width="1.4"/>
+<rect x="24" y="378" width="236" height="34" rx="3" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.4"/>
+<text x="142.0" y="390.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-style="italic" fill="#4a5568" text-anchor="middle">«abstract»</text>
+<text x="142.0" y="404.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#8a5a18" text-anchor="middle">ProviderAdapter</text>
+<line x1="24.0" y1="412.0" x2="260.0" y2="412.0" stroke="#8a5a18" stroke-width="1.1"/>
+<text x="31.0" y="425.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- endpoint_url: str</text>
+<text x="31.0" y="439.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- pinned_tls: _PinnedHTTPS</text>
+<line x1="24.0" y1="449.0" x2="260.0" y2="449.0" stroke="#8a5a18" stroke-width="1.1"/>
+<text x="31.0" y="462.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ test_connection() -&gt; Probe</text>
+<text x="31.0" y="476.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ invoke(payload, cancel)</text>
+<rect x="24" y="528" width="146" height="69.0" rx="3" fill="#ffffff" stroke="#8a5a18" stroke-width="1.4"/>
+<rect x="24" y="528" width="146" height="24" rx="3" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.4"/>
+<text x="97.0" y="544.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#8a5a18" text-anchor="middle">GeminiInteractions</text>
+<line x1="24.0" y1="552.0" x2="170.0" y2="552.0" stroke="#8a5a18" stroke-width="1.1"/>
+<text x="31.0" y="565.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- api_rev: 2026-05-20</text>
+<line x1="24.0" y1="574.5" x2="170.0" y2="574.5" stroke="#8a5a18" stroke-width="1.1"/>
+<text x="31.0" y="587.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ invoke(store=False)</text>
+<rect x="182" y="528" width="146" height="69.0" rx="3" fill="#ffffff" stroke="#8a5a18" stroke-width="1.4"/>
+<rect x="182" y="528" width="146" height="24" rx="3" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.4"/>
+<text x="255.0" y="544.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#8a5a18" text-anchor="middle">AnthropicMessages</text>
+<line x1="182.0" y1="552.0" x2="328.0" y2="552.0" stroke="#8a5a18" stroke-width="1.1"/>
+<text x="189.0" y="565.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- ver: 2023-06-01</text>
+<line x1="182.0" y1="574.5" x2="328.0" y2="574.5" stroke="#8a5a18" stroke-width="1.1"/>
+<text x="189.0" y="587.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ invoke(thinking)</text>
+<rect x="340" y="528" width="146" height="69.0" rx="3" fill="#ffffff" stroke="#8a5a18" stroke-width="1.4"/>
+<rect x="340" y="528" width="146" height="24" rx="3" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.4"/>
+<text x="413.0" y="544.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#8a5a18" text-anchor="middle">OpenAICompatible</text>
+<line x1="340.0" y1="552.0" x2="486.0" y2="552.0" stroke="#8a5a18" stroke-width="1.1"/>
+<text x="347.0" y="565.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- coalesce_tools: bool</text>
+<line x1="340.0" y1="574.5" x2="486.0" y2="574.5" stroke="#8a5a18" stroke-width="1.1"/>
+<text x="347.0" y="587.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ invoke(chat_comp)</text>
+<rect x="284" y="378" width="224" height="127.0" rx="3" fill="#ffffff" stroke="#8a5a18" stroke-width="1.4"/>
+<rect x="284" y="378" width="224" height="24" rx="3" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.4"/>
+<text x="396.0" y="394.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#8a5a18" text-anchor="middle">ExternalDispatcher</text>
+<line x1="284.0" y1="402.0" x2="508.0" y2="402.0" stroke="#8a5a18" stroke-width="1.1"/>
+<text x="291.0" y="415.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- grants: ExternalGrants</text>
+<text x="291.0" y="429.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- providers: Providers</text>
+<line x1="284.0" y1="439.0" x2="508.0" y2="439.0" stroke="#8a5a18" stroke-width="1.1"/>
+<text x="291.0" y="452.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ parse_command(text)</text>
+<text x="291.0" y="466.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ dispatch_turn(manifest_sha)</text>
+<text x="291.0" y="481.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ enforce_continuation_gate()</text>
+<text x="291.0" y="495.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ cancel_all_inflight()</text>
+<rect x="536" y="378" width="228" height="127.0" rx="3" fill="#ffffff" stroke="#2b5941" stroke-width="1.4"/>
+<rect x="536" y="378" width="228" height="24" rx="3" fill="#ebf3ee" stroke="#2b5941" stroke-width="1.4"/>
+<text x="650.0" y="394.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#2b5941" text-anchor="middle">Responsibilities (agents.py)</text>
+<line x1="536.0" y1="402.0" x2="764.0" y2="402.0" stroke="#2b5941" stroke-width="1.1"/>
+<text x="543.0" y="415.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- scheduler: BackgroundLoop</text>
+<text x="543.0" y="429.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- arbitrator: Arbitrator</text>
+<line x1="536.0" y1="439.0" x2="764.0" y2="439.0" stroke="#2b5941" stroke-width="1.1"/>
+<text x="543.0" y="452.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ create_draft() / start()</text>
+<text x="543.0" y="466.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ schedule_wakeup(dedup_key)</text>
+<text x="543.0" y="481.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ check_unchanged_digest()</text>
+<text x="543.0" y="495.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ steer / pause / stop_all()</text>
+<rect x="788" y="378" width="228" height="127.0" rx="3" fill="#ffffff" stroke="#8a5a18" stroke-width="1.4"/>
+<rect x="788" y="378" width="228" height="24" rx="3" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.4"/>
+<text x="902.0" y="394.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#8a5a18" text-anchor="middle">Workers &amp; WorkerState</text>
+<line x1="788.0" y1="402.0" x2="1016.0" y2="402.0" stroke="#8a5a18" stroke-width="1.1"/>
+<text x="795.0" y="415.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- protocol: &#x27;fyp.worker.v1&#x27;</text>
+<text x="795.0" y="429.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- transport: SSH / PinnedTLS</text>
+<line x1="788.0" y1="439.0" x2="1016.0" y2="439.0" stroke="#8a5a18" stroke-width="1.1"/>
+<text x="795.0" y="452.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ enroll_and_verify_dmi()</text>
+<text x="795.0" y="466.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ stage_snapshot_and_fence()</text>
+<text x="795.0" y="481.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ move_responsibility()</text>
+<text x="795.0" y="495.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ sync_cursor_and_conflicts()</text>
+<rect x="536" y="540" width="480" height="83.5" rx="3" fill="#ffffff" stroke="#3b4754" stroke-width="1.4"/>
+<rect x="536" y="540" width="480" height="24" rx="3" fill="#f2f4f7" stroke="#3b4754" stroke-width="1.4"/>
+<text x="776.0" y="556.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#3b4754" text-anchor="middle">Portability &amp; Deletion (portability.py / deletion.py)</text>
+<line x1="536.0" y1="564.0" x2="1016.0" y2="564.0" stroke="#3b4754" stroke-width="1.1"/>
+<text x="543.0" y="577.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">- cipher: OpenSSL EVP_aes_256_gcm + scrypt(n=16384,r=8,p=1)</text>
+<line x1="536.0" y1="586.5" x2="1016.0" y2="586.5" stroke="#3b4754" stroke-width="1.1"/>
+<text x="543.0" y="599.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ export_archive(dir, passphrase?)  + inspect_and_import(sha256, quarantine=True)</text>
+<text x="543.0" y="614.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.8" fill="#1a202c">+ erase_conversation_or_session()   + queue_remote_deletion_tombstone()</text>
+<path d="M 97.0 528.0 L 97.0 505.0 L 142.0 505.0 L 142.0 482.0" fill="none" stroke="#8a5a18" stroke-width="1.4" marker-end="url(#arrow-white)"/>
+<path d="M 255.0 528.0 L 255.0 505.0 L 142.0 505.0 L 142.0 482.0" fill="none" stroke="#8a5a18" stroke-width="1.4" marker-end="url(#arrow-white)"/>
+<path d="M 413.0 528.0 L 413.0 505.0 L 142.0 505.0 L 142.0 482.0" fill="none" stroke="#8a5a18" stroke-width="1.4" marker-end="url(#arrow-white)"/>
+<line x1="256.0" y1="250.0" x2="280.0" y2="250.0" stroke="#1d3557" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="512.0" y1="250.0" x2="536.0" y2="250.0" stroke="#1d3557" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="764.0" y1="250.0" x2="788.0" y2="250.0" stroke="#2b5941" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="396.0" y1="154.0" x2="396.0" y2="186.0" stroke="#8c3329" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="650.0" y1="154.0" x2="650.0" y2="186.0" stroke="#2b5941" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="284.0" y1="430.0" x2="260.0" y2="430.0" stroke="#8a5a18" stroke-width="1.4" marker-end="url(#arrow-amber)"/>
+<line x1="396.0" y1="336.0" x2="396.0" y2="378.0" stroke="#8a5a18" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-amber)"/>
+<line x1="650.0" y1="336.0" x2="650.0" y2="378.0" stroke="#2b5941" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="764.0" y1="436.0" x2="788.0" y2="436.0" stroke="#8a5a18" stroke-width="1.4" marker-end="url(#arrow-amber)"/>
+<line x1="140.0" y1="154.0" x2="140.0" y2="186.0" stroke="#1d3557" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="902.0" y1="154.0" x2="902.0" y2="186.0" stroke="#8a5a18" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-amber)"/></svg>

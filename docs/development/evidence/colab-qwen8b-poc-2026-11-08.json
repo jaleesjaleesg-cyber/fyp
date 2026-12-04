@@ -1,0 +1,41 @@
+{
+  "started_at_utc": "2026-11-08T16:19:01.565508Z",
+  "model": "Qwen/Qwen3-8B",
+  "openjarvis_revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+  "execution": "Fresh task-scoped Colab GPU VM; remote processing explicitly authorized by owner",
+  "drive_accessed": false,
+  "data": "Synthetic experiment prompt and generated fixture only",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.22.1",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "gpu_vram_bytes": 101974081536,
+  "load_seconds": 59.083,
+  "model_revision": null,
+  "parameter_count": 8190735360,
+  "plain_generation": {
+    "text": "CLOUD_MODEL_OK",
+    "generated_tokens": 5,
+    "seconds": 0.883
+  },
+  "tool_selection": {
+    "text": "<tool_call>\n{\"name\": \"file_read\", \"arguments\": {\"path\": \"/content/fyp-m0/fixture/sample.txt\"}}\n</tool_call>",
+    "generated_tokens": 28,
+    "seconds": 0.503
+  },
+  "tool_execution": {
+    "name": "file_read",
+    "success": true,
+    "content": "marker=FYP_READ_37f76eb71e1e4d7c\n"
+  },
+  "final_answer": {
+    "text": "FYP_READ_37f76eb71e1e4d7c",
+    "generated_tokens": 20,
+    "seconds": 0.354
+  },
+  "outside_directory_denied": true,
+  "peak_gpu_allocated_bytes": 16491905024,
+  "passed": true,
+  "finished_at_utc": "2026-11-08T16:20:17.080331Z",
+  "submitted_script_sha256": "b0f5e83571ade9548e2a0b99255217cdb88c42a3e252d7238a94b0517a78b7c7",
+  "model_revision_limit": "Initial run loaded the public default revision but Transformers returned no commit hash. Do not retroactively substitute the later source-query SHA."
+}

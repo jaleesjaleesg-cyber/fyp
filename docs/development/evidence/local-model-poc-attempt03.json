@@ -1,0 +1,148 @@
+{
+  "started_at_utc": "2026-11-08T16:34:44.524063Z",
+  "model": "qwen3:0.6b",
+  "openjarvis_revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+  "scope": "Synthetic fixture only; loopback-only experimental worker",
+  "model_calls": [
+    {
+      "seconds": 4.723,
+      "response": {
+        "content": "LOCAL_MODEL_OK",
+        "usage": {
+          "prompt_tokens": 26,
+          "prompt_tokens_evaluated": 26,
+          "completion_tokens": 4,
+          "total_tokens": 30
+        },
+        "model": "qwen3:0.6b",
+        "finish_reason": "stop",
+        "ttft": 0.574653,
+        "engine_timing": {
+          "total_duration": 4721393197,
+          "load_duration": 2334818324,
+          "prompt_eval_duration": 574653000,
+          "eval_duration": 1804499000
+        }
+      }
+    },
+    {
+      "seconds": 4.099,
+      "response": {
+        "content": "{\"marker\": \"EOF\"}",
+        "usage": {
+          "prompt_tokens": 226,
+          "prompt_tokens_evaluated": 226,
+          "completion_tokens": 7,
+          "total_tokens": 233
+        },
+        "model": "qwen3:0.6b",
+        "finish_reason": "stop",
+        "ttft": 2.282122,
+        "engine_timing": {
+          "total_duration": 4096722567,
+          "load_duration": 7757140,
+          "prompt_eval_duration": 2282122000,
+          "eval_duration": 1794998000
+        }
+      }
+    },
+    {
+      "seconds": 9.792,
+      "response": {
+        "content": "FINAL_ANSWER: marker=1234567890",
+        "usage": {
+          "prompt_tokens": 139,
+          "prompt_tokens_evaluated": 139,
+          "completion_tokens": 17,
+          "total_tokens": 156
+        },
+        "model": "qwen3:0.6b",
+        "finish_reason": "stop",
+        "ttft": 1.778739,
+        "engine_timing": {
+          "total_duration": 9790151693,
+          "load_duration": 5251908,
+          "prompt_eval_duration": 1778739000,
+          "eval_duration": 7968592000
+        }
+      }
+    }
+  ],
+  "external_connect_errno": 101,
+  "runtime": {
+    "version": "0.40.15"
+  },
+  "plain_generation": "LOCAL_MODEL_OK",
+  "outside_directory_denied": true,
+  "native_function_calling": {
+    "content": "{\"marker\": \"EOF\"}",
+    "tools": []
+  },
+  "selected_agent_mode": "structured",
+  "agent_seconds": 13.896,
+  "agent": {
+    "content": "marker=1234567890",
+    "turns": 1,
+    "tools": [],
+    "metadata": {}
+  },
+  "loaded_models": {
+    "models": [
+      {
+        "name": "qwen3:0.6b",
+        "model": "qwen3:0.6b",
+        "size": 783663757,
+        "digest": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "751.63M",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-08T21:40:03.405810167+05:00",
+        "size_vram": 0,
+        "context_length": 2048,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "installed_models": {
+    "models": [
+      {
+        "name": "qwen3:0.6b",
+        "model": "qwen3:0.6b",
+        "modified_at": "2026-11-08T21:28:49.260097931+05:00",
+        "size": 522653767,
+        "digest": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "751.63M",
+          "quantization_level": "Q4_K_M",
+          "context_length": 40960,
+          "embedding_length": 1024,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ]
+      }
+    ]
+  },
+  "passed": false,
+  "error": {
+    "type": "AssertionError",
+    "message": "Model or tool smoke-test assertion failed; inspect evidence"
+  },
+  "finished_at_utc": "2026-11-08T16:35:03.525385Z"
+}

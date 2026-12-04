@@ -1,0 +1,83 @@
+{
+  "recorded_at_utc": "2026-11-08T21:55:01.668400+00:00",
+  "run_id": "run_20261108T213701Z_antigravity_b203",
+  "task": "B203",
+  "in_place_check": {
+    "tests_passed": 43,
+    "regressions_passed": 32,
+    "contract_drift_and_build": true
+  },
+  "fresh_source_check": {
+    "passed": 41,
+    "skipped": 2,
+    "skipped_reason": "real engine absent by design",
+    "regressions_passed": 32
+  },
+  "real_conversation": {
+    "recorded_at_utc": "2026-11-08T21:41:54Z",
+    "model": "qwen3:1.7b",
+    "first_reply_seconds_including_send": 2.41,
+    "first_reply_characters": 68,
+    "second_turn_recalled_earlier_fact": true,
+    "second_reply": "Teal",
+    "cancel_to_cancelled_seconds": 0.2,
+    "cancelled_partial_characters": 14,
+    "persisted_after_reopen": true,
+    "messages": 6
+  },
+  "packaged_smoke": {
+    "archive_sha256": "5fa032f08fa4c0620f3eae9008492ac107cff2f4811b34d6785a5c420887f84a",
+    "runs_with_chat_passed": 2,
+    "chat_reply_seconds": [
+      0.872,
+      1.015
+    ],
+    "no_runtime_state": "not_installed",
+    "network_errno": 101
+  },
+  "interim_ui_review": {
+    "tool": "throwaway headless Chrome with recorded real responses",
+    "issues_fixed": 6,
+    "not_covered": [
+      "screen reader",
+      "full keyboard walk-through",
+      "contrast measurement",
+      "real Tauri window"
+    ]
+  },
+  "ui_detector_findings": [],
+  "flags_added": [
+    "FLG-010",
+    "FLG-011",
+    "FLG-012",
+    "FLG-013",
+    "FLG-014",
+    "FLG-015",
+    "FLG-016"
+  ],
+  "flags_resolved": [
+    "FLG-007"
+  ],
+  "source_sha256": {
+    "services/supervisor/src/fyp_supervisor/conversations.py": "543c0fcdec697c25f194300188e82e89ffa6a4abfc7297b3f73d38aa14df378f",
+    "services/supervisor/src/fyp_supervisor/store.py": "a73d67269c9bd6d8fe2f2d31b57bb482e08c54a77d90d44a47f0e88d4396378f",
+    "services/supervisor/src/fyp_supervisor/policy.py": "52d9e9a3c658d5b56e33a7e34d1b23d088048c3c298876389a04d8c200452ca6",
+    "services/supervisor/src/fyp_supervisor/runtime.py": "bf6c6c0f5ba5cbe62b3e26e888d6c44639c6542a8c2d4d35736b5760a8af5134",
+    "services/supervisor/src/fyp_supervisor/api.py": "4daba0e7ae7522a6817373950aec54ae2f0078bc566ce445167e85873ce50983",
+    "packages/contracts/src/fyp_contracts/models.py": "6a831a3c7e225948fe450bf86e0cea0b966c605379dc2e87935100fcbbfb89f9",
+    "packages/contracts/schema.json": "55c56d67412afa6ca5351b812181e37806510f18c0cfd3adf10359d4b9cd70fa",
+    "apps/desktop/src/Chat.tsx": "47a8f9fc878584933d4bc1ac36030f8b1f99f9102b3365cc62ddd35462b5a54e",
+    "apps/desktop/src/main.tsx": "ffc0d6e0e85926f7b778ae91eaac71e9bc56101c0cbbeca5f1cc3c7d0dd28a61",
+    "apps/desktop/src/smoke.ts": "423b78de7f18854c71eab91fe84f98fb8a4430ca823f5eb953523a3a8d00c5a3",
+    "apps/desktop/src/style.css": "834a672aaa445e500946a4ef7c9e48ed415f0d283d69506d859cfcc78e2818c9",
+    "apps/desktop/src/generated/contracts.ts": "4e6dcbec030732ada88634d9a356a654a352f6b86e4ffa1508e1601b3ccd89e2",
+    "apps/desktop/src-tauri/src/main.rs": "5142a30cfcf7a9189671adfd232b3637044f89c3e13dc982f2f6023bb5a1962d",
+    "scripts/build_desktop.py": "1e6f7d43c3b8dba96ca4984c31af47925553ad7e06ac3bd4b846dfbe15941a02",
+    "scripts/smoke_desktop.py": "edb0431316bfa7b1ff37ca7a2b93b7f63b40e7de43fd0b9dd675137ab69f65fe",
+    "tests/foundation/test_conversations.py": "a4ae76ec3cb38ba4b0d52ec609c056a116f40ebd4d6224cbeb88a1f30c51959a",
+    "tests/foundation/engine_stub.py": "971adfee0883e795c5cce8ca993d101368281b49ea20f3ea70a085753d229551",
+    "tests/foundation/conftest.py": "615fb6f9bf1b50acc7dc606b3fd4364ec2dc092f57cde08fa178c19966f67748",
+    "tests/foundation/test_runtime_manager.py": "35f4a26f859f645c6669ea1abef70782ad3bbf65ce28fd29ac9d3e9ea3004b88",
+    "tests/foundation/test_real_runtime.py": "44c452784d61255c10181afc6961047f27d02ac3bd0a4938d23d8513723c31bf"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "checked_at_utc": "2026-11-08T17:55:20.102474+00:00",
+  "local_api_connect_errno": 111,
+  "connection_descriptor_exists": false,
+  "colab_server_assignments": 0,
+  "colab_usage_rate_per_hour": 0,
+  "observed_compute_units_remaining": 3981.87,
+  "drive_accessed": false,
+  "verification": "Actual colab sessions and usage queries after both model sessions released; no allocation since queries."
+}

@@ -1,0 +1,34 @@
+{
+  "task": "F203-1",
+  "connected_supervisor": true,
+  "auto_redirected_to_guided_setup_on_clean_profile": true,
+  "plain_device_summary": "8 processor threads \u00b7 7.9 GiB memory available \u00b7 graphics card without enough dedicated memory for acceleration \u00b7 models run on your processor \u00b7 6.9 GiB free disk space.",
+  "technical_details_expandable_via_keyboard": true,
+  "alternatives_count": 5,
+  "assistant_name_set_and_reflected_in_wordmark": "a\nAria",
+  "first_local_answer": "Hello! I am Aria, your private assistant running entirely on this device.",
+  "sizes": [
+    {
+      "width": 1100,
+      "documentWidth": 1100,
+      "allInputsLabelled": true
+    },
+    {
+      "width": 760,
+      "documentWidth": 760,
+      "allInputsLabelled": true
+    }
+  ],
+  "engine_view_check": {
+    "width": 1100,
+    "documentWidth": 1100,
+    "allInputsLabelled": true,
+    "hasIdleUnloadControl": true,
+    "hasPlainDeviceSummary": true
+  },
+  "screenshots": [
+    "docs/development/evidence/f203-1-onboarding-1100.png",
+    "docs/development/evidence/f203-1-onboarding-760.png",
+    "docs/development/evidence/f203-1-engine-1100.png"
+  ]
+}

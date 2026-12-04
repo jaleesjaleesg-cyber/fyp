@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:local-personal-assistant:folder-session:1",
+  "title": "Folder Session Projection Version 1",
+  "description": "A compact product-owned .session file linked to canonical detailed history. Implemented in B302; canonical detailed history remains in the local store.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "project_id", "folder_id", "relative_path", "created_at", "updated_at", "revision", "summary", "recent_sessions", "open_items", "details"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "project_id": {"$ref": "#/$defs/projectId"},
+    "folder_id": {"$ref": "#/$defs/folderId"},
+    "relative_path": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4096,
+      "pattern": "^(?!/)(?![A-Za-z]:)(?!.*\\\\).+$",
+      "not": {"pattern": "(^|/)\\.\\.(/|$)"},
+      "description": "Project-relative path with forward slashes, or a single dot for the root. Runtime authorization must also resolve filesystem aliases."
+    },
+    "created_at": {"$ref": "#/$defs/utcTimestamp"},
+    "updated_at": {"$ref": "#/$defs/utcTimestamp"},
+    "revision": {"type": "integer", "minimum": 1},
+    "summary": {"type": "string", "maxLength": 1000},
+    "recent_sessions": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["session_id", "last_activity_at", "summary", "outcome"],
+        "properties": {
+          "session_id": {"$ref": "#/$defs/sessionId"},
+          "last_activity_at": {"$ref": "#/$defs/utcTimestamp"},
+          "summary": {"type": "string", "minLength": 1, "maxLength": 400},
+          "outcome": {"enum": ["in_progress", "succeeded", "failed", "interrupted", "cancelled", "mixed"]}
+        }
+      }
+    },
+    "open_items": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["text", "source_session_id"],
+        "properties": {
+          "text": {"type": "string", "minLength": 1, "maxLength": 400},
+          "source_session_id": {"$ref": "#/$defs/sessionId"}
+        }
+      }
+    },
+    "details": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["resolver", "project_id", "folder_id"],
+      "properties": {
+        "resolver": {"const": "local-history-v1"},
+        "project_id": {"$ref": "#/$defs/projectId"},
+        "folder_id": {"$ref": "#/$defs/folderId"}
+      },
+      "description": "The product resolves these identities. Matching top-level IDs is also required and checked semantically."
+    }
+  },
+  "$defs": {
+    "projectId": {"type": "string", "pattern": "^project_[0-9a-f]{8}-[0-9a-f]{4}-[47][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"},
+    "folderId": {"type": "string", "pattern": "^folder_[0-9a-f]{8}-[0-9a-f]{4}-[47][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"},
+    "sessionId": {"type": "string", "pattern": "^session_[0-9a-f]{8}-[0-9a-f]{4}-[47][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"},
+    "utcTimestamp": {"type": "string", "format": "date-time", "pattern": "Z$"}
+  }
+}

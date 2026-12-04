@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Personal Assistant
+GenericName=Local-First Personal AI Assistant
+Comment=Private local-first personal AI assistant with directory memory, confined tools, and auditable traces
+Exec=@EXEC_PATH@ %U
+TryExec=@EXEC_PATH@
+Icon=@ICON_PATH@
+Terminal=false
+Categories=Utility;Office;Development;
+StartupNotify=true
+StartupWMClass=Personal Assistant

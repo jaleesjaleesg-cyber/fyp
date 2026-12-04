@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-11-08",
+  "runtime": {
+    "version": "0.40.15",
+    "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/ollama-linux-amd64.tar.zst",
+    "sha256": "628c018404a4206493efd38e46251c154ede5141b8b8dc85c659b3b027c47379"
+  },
+  "profiles": {
+    "coder-next-q4": {
+      "model": "qwen3-coder-next:q4_K_M",
+      "manifest_sha256": "ca06e9e4087c714d44355bf954099187890e63084b4a632b8e9956c4b9492074",
+      "download_bytes": 51741611823,
+      "quantization": "Q4_K_M",
+      "minimum_vram_gib": 68,
+      "context_tokens": 16384,
+      "tools_advertised": true,
+      "qualification": "integration_smoke_passed",
+      "source_url": "https://ollama.com/library/qwen3-coder-next:q4_K_M",
+      "notes": "Conservative starting allocation, not a measured maximum or quality guarantee.",
+      "last_verified": {
+        "date": "2026-11-08",
+        "runtime_version": "0.40.15",
+        "context_tokens": 16384,
+        "evidence": "../../docs/development/evidence/cloud-api-coder-next-q4-attempt01.json"
+      }
+    },
+    "coder-next-q8": {
+      "model": "qwen3-coder-next:q8_0",
+      "manifest_sha256": "3f68e12b44eea7c1f464501436bbbe67a8234bf2694efc1d7407ab3df73251b6",
+      "download_bytes": 84812676525,
+      "quantization": "Q8_0",
+      "minimum_vram_gib": 92,
+      "context_tokens": 8192,
+      "tools_advertised": true,
+      "qualification": "candidate",
+      "source_url": "https://ollama.com/library/qwen3-coder-next:q8_0",
+      "notes": "Conservative starting allocation, not a measured maximum or quality guarantee."
+    },
+    "coder-30b-fp16": {
+      "model": "qwen3-coder:30b-a3b-fp16",
+      "manifest_sha256": "0d2a10a65d2f1fe2947da8757e0ffe34e6e2f0b91c9e97fa031a715b2cd245ef",
+      "download_bytes": 61095817273,
+      "quantization": "FP16",
+      "minimum_vram_gib": 76,
+      "context_tokens": 16384,
+      "tools_advertised": true,
+      "qualification": "candidate",
+      "source_url": "https://ollama.com/library/qwen3-coder:30b-a3b-fp16",
+      "notes": "Conservative starting allocation, not a measured maximum or quality guarantee."
+    },
+    "coder-30b-q8": {
+      "model": "qwen3-coder:30b-a3b-q8_0",
+      "manifest_sha256": "7b438a19895a90821e60a42ed894cd40e746082200dff6aa5a4285b529e2a4a5",
+      "download_bytes": 32483946586,
+      "quantization": "Q8_0",
+      "minimum_vram_gib": 44,
+      "context_tokens": 16384,
+      "tools_advertised": true,
+      "qualification": "candidate",
+      "source_url": "https://ollama.com/library/qwen3-coder:30b-a3b-q8_0",
+      "notes": "Conservative starting allocation, not a measured maximum or quality guarantee."
+    },
+    "devstral-24b-q8": {
+      "model": "devstral-small-2:24b-instruct-2512-q8_0",
+      "manifest_sha256": "691a8e03a6ddebb30a33a53c498c8a4a7078dd3e62863e21c07850f7eb9d759a",
+      "download_bytes": 25909746065,
+      "quantization": "Q8_0",
+      "minimum_vram_gib": 40,
+      "context_tokens": 16384,
+      "tools_advertised": true,
+      "qualification": "integration_smoke_passed",
+      "source_url": "https://ollama.com/library/devstral-small-2:24b-instruct-2512-q8_0",
+      "notes": "Conservative starting allocation, not a measured maximum or quality guarantee.",
+      "last_verified": {
+        "date": "2026-11-08",
+        "runtime_version": "0.40.15",
+        "context_tokens": 16384,
+        "evidence": "../../docs/development/evidence/cloud-api-devstral-24b-q8-attempt01.json"
+      }
+    },
+    "devstral-24b-fp16": {
+      "model": "devstral-small-2:24b-instruct-2512-fp16",
+      "manifest_sha256": "15c77ff5438a4529f97d2ea566a1bc65f948f7a0ea403081b348a9b4b1796766",
+      "download_bytes": 48032078192,
+      "quantization": "FP16",
+      "minimum_vram_gib": 64,
+      "context_tokens": 16384,
+      "tools_advertised": true,
+      "qualification": "candidate",
+      "source_url": "https://ollama.com/library/devstral-small-2:24b-instruct-2512-fp16",
+      "notes": "Conservative starting allocation, not a measured maximum or quality guarantee."
+    },
+    "reasoner-32b-fp16": {
+      "model": "deepseek-r1:32b-qwen-distill-fp16",
+      "manifest_sha256": "20ed0f80363bf4bd1d44e7940d1ef7590beb0ec8a37c2c40ff1b05b24c349379",
+      "download_bytes": 65535971406,
+      "quantization": "FP16",
+      "minimum_vram_gib": 80,
+      "context_tokens": 8192,
+      "tools_advertised": false,
+      "qualification": "candidate",
+      "source_url": "https://ollama.com/library/deepseek-r1:32b-qwen-distill-fp16",
+      "notes": "Conservative starting allocation, not a measured maximum or quality guarantee."
+    },
+    "reasoner-70b-q8": {
+      "model": "deepseek-r1:70b-llama-distill-q8_0",
+      "manifest_sha256": "98d07a28d2395197b7d53220498f39ac9f9364bea6cc0139772e8d8ee6f70786",
+      "download_bytes": 74975053871,
+      "quantization": "Q8_0",
+      "minimum_vram_gib": 88,
+      "context_tokens": 8192,
+      "tools_advertised": false,
+      "qualification": "candidate",
+      "source_url": "https://ollama.com/library/deepseek-r1:70b-llama-distill-q8_0",
+      "notes": "Conservative starting allocation, not a measured maximum or quality guarantee."
+    },
+    "smoke-1.7b": {
+      "model": "qwen3:1.7b",
+      "manifest_sha256": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+      "download_bytes": 1359293444,
+      "quantization": "Q4_K_M",
+      "minimum_vram_gib": 6,
+      "context_tokens": 4096,
+      "tools_advertised": true,
+      "qualification": "candidate",
+      "source_url": "https://ollama.com/library/qwen3:1.7b",
+      "notes": "Conservative starting allocation, not a measured maximum or quality guarantee."
+    },
+    "qwen38-27b-q8": {
+      "model": "qwen3.8:27b-q8_0",
+      "manifest_sha256": "8f5fb6b71ea00052cbe8545738c55ce61112c4e571cb60ca4dad00b131766039",
+      "download_bytes": 29978242050,
+      "quantization": "Q8_0",
+      "minimum_vram_gib": 44,
+      "context_tokens": 16384,
+      "tools_advertised": true,
+      "qualification": "candidate",
+      "source_url": "https://ollama.com/library/qwen3.8:27b-q8_0",
+      "notes": "Newer general/tool comparison; text-only gateway. Thinking handling and quality require evaluation."
+    },
+    "qwen38-27b-bf16": {
+      "model": "qwen3.8:27b-bf16",
+      "manifest_sha256": "1aa85dae8b2db4a2721ec3501ecbafc54f89f89e33ecb27f719becea4bd2fd01",
+      "download_bytes": 55588891650,
+      "quantization": "BF16",
+      "minimum_vram_gib": 72,
+      "context_tokens": 16384,
+      "tools_advertised": true,
+      "qualification": "candidate",
+      "source_url": "https://ollama.com/library/qwen3.8:27b-bf16",
+      "notes": "Newer general/tool comparison; text-only gateway. Thinking handling and quality require evaluation."
+    }
+  }
+}

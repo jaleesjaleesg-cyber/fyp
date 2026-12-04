@@ -1,0 +1,19 @@
+{
+  "model": "qwen3:1.7b",
+  "tool_format": "qwen3_json",
+  "tool_probe": {
+    "version": 1,
+    "model": "qwen3:1.7b",
+    "format": "qwen3_json",
+    "passed": true,
+    "seconds": 3.17,
+    "detail": "Structured tool request verified",
+    "checked_at": "2026-11-10T23:37:06.430491+00:00"
+  },
+  "chat_tool_calls": [
+    "succeeded"
+  ],
+  "answer_mentions_tool_weekday": true,
+  "tools_offered_after_idle_reload": true,
+  "tool_called_after_idle_reload": false
+}

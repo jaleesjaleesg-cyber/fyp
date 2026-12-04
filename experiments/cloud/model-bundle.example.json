@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "example-coder",
+  "version": "owner-import-001",
+  "quantization": "Q4_K_M",
+  "format": "gguf",
+  "provenance": "owner_supplied",
+  "files": [
+    {
+      "path": "model.gguf",
+      "size": 100,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "checked_at_unix": 1794166931.5895019,
+  "os_release": "Ubuntu 24.04.5 LTS",
+  "architecture": "x86_64",
+  "python": "3.12.3",
+  "cpus": 2,
+  "memory_total": 8326615040,
+  "memory_available": 5461872640,
+  "load_average": [
+    0.1337890625,
+    0.1591796875,
+    0.16162109375
+  ],
+  "disk_free": 86205145088,
+  "docker_version": "29.9.2",
+  "test_root_exists": false,
+  "existing_running_container_count": 10,
+  "service_identity_started_fingerprint": "cae4832db010ab40a56ed240a4b584499f311e5b6377eba105925de5784f90be",
+  "ssh_host_key_validation": "existing pinned known_hosts; StrictHostKeyChecking=yes",
+  "credential_reference": "/home/goraya/Desktop/tender/VPS_never_to_commit/.env",
+  "credentials_copied": false,
+  "shared_services_modified": false
+}

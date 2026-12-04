@@ -1,0 +1,252 @@
+{
+  "version": 1,
+  "passed": false,
+  "location": "remote_colab",
+  "engine": "fyp-native",
+  "foreign_application_required": false,
+  "phases": {
+    "small_cpu": {
+      "status": {
+        "version": 1,
+        "state": "ready",
+        "reported_version": null,
+        "probe": {
+          "version": 1,
+          "model": "qwen3:1.7b",
+          "passed": true,
+          "seconds": 2.107,
+          "detail": "Real local answer verified",
+          "checked_at": "2026-11-09T00:41:51.523252+00:00"
+        },
+        "detail": "Real local answer verified",
+        "engine": "fyp-native",
+        "pinned_version": "1",
+        "owned": true,
+        "pid": 14421,
+        "endpoint": null,
+        "installed_models": [
+          "qwen3-coder-next:q4_K_M",
+          "qwen3:1.7b"
+        ],
+        "updated_at": "2026-11-09T00:41:51.543456+00:00"
+      },
+      "execution": {
+        "compute": "cpu",
+        "gpu_layers": 0,
+        "context_tokens": 4096,
+        "device": "auto",
+        "reason": "Processor selected by you",
+        "estimated_host_weights_bytes": 1359279776,
+        "gpu_reserve_bytes": 1610612736,
+        "estimate_only": true,
+        "architecture": "qwen3",
+        "devices": [],
+        "offloaded_layers": 0,
+        "protocol": 1,
+        "ready": true,
+        "requested_gpu_layers": 0,
+        "total_layers": 29
+      },
+      "memory": {
+        "system_gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 0, 97251",
+        "worker_pid": 14421,
+        "worker_smaps": {
+          "Rss": "2484440 kB",
+          "Pss": "2480941 kB",
+          "Pss_Dirty": "1161132 kB",
+          "Pss_Anon": "1161132 kB",
+          "Pss_File": "1319809 kB",
+          "Pss_Shmem": "0 kB",
+          "Shared_Clean": "4188 kB",
+          "Shared_Dirty": "0 kB",
+          "Private_Clean": "1319120 kB",
+          "Private_Dirty": "1161132 kB",
+          "Referenced": "2484440 kB",
+          "Anonymous": "1161132 kB",
+          "KSM": "0 kB",
+          "LazyFree": "0 kB",
+          "AnonHugePages": "0 kB",
+          "ShmemPmdMapped": "0 kB",
+          "FilePmdMapped": "0 kB",
+          "Shared_Hugetlb": "0 kB",
+          "Private_Hugetlb": "0 kB",
+          "Swap": "0 kB",
+          "SwapPss": "0 kB",
+          "Locked": "0 kB"
+        },
+        "worker_gpu_mib": []
+      },
+      "answer": {
+        "text": "NATIVE_OK",
+        "first_piece_seconds": 0.08261015100015356,
+        "seconds": 0.11838147399998888,
+        "pieces": 3,
+        "terminal": {
+          "cancelled": false,
+          "done": true,
+          "eval_count": 3,
+          "prompt_tokens": 19
+        },
+        "cancel_seconds": null,
+        "tokens_per_second": 25.34180305949123
+      }
+    },
+    "small_gpu": {
+      "status": {
+        "version": 1,
+        "state": "ready",
+        "reported_version": null,
+        "probe": {
+          "version": 1,
+          "model": "qwen3:1.7b",
+          "passed": true,
+          "seconds": 1.898,
+          "detail": "Real local answer verified",
+          "checked_at": "2026-11-09T00:41:54.410988+00:00"
+        },
+        "detail": "Real local answer verified",
+        "engine": "fyp-native",
+        "pinned_version": "1",
+        "owned": true,
+        "pid": 14503,
+        "endpoint": null,
+        "installed_models": [
+          "qwen3-coder-next:q4_K_M",
+          "qwen3:1.7b"
+        ],
+        "updated_at": "2026-11-09T00:41:54.459654+00:00"
+      },
+      "execution": {
+        "compute": "gpu",
+        "gpu_layers": -1,
+        "context_tokens": 4096,
+        "device": "CUDA0",
+        "reason": "CUDA allocation estimated; actual offload is reported after the model loads",
+        "estimated_host_weights_bytes": 0,
+        "gpu_reserve_bytes": 1610612736,
+        "estimate_only": true,
+        "architecture": "qwen3",
+        "devices": [
+          {
+            "free_bytes": 99404873728,
+            "id": "CUDA0",
+            "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+            "total_bytes": 101974081536
+          }
+        ],
+        "offloaded_layers": 29,
+        "protocol": 1,
+        "ready": true,
+        "requested_gpu_layers": -1,
+        "total_layers": 29
+      },
+      "memory": {
+        "system_gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 2557, 94694",
+        "worker_pid": 14503,
+        "worker_smaps": {
+          "Rss": "692880 kB",
+          "Pss": "689401 kB",
+          "Pss_Dirty": "374544 kB",
+          "Pss_Anon": "334428 kB",
+          "Pss_File": "322185 kB",
+          "Pss_Shmem": "32788 kB",
+          "Shared_Clean": "4160 kB",
+          "Shared_Dirty": "0 kB",
+          "Private_Clean": "314176 kB",
+          "Private_Dirty": "374544 kB",
+          "Referenced": "692880 kB",
+          "Anonymous": "334428 kB",
+          "KSM": "0 kB",
+          "LazyFree": "0 kB",
+          "AnonHugePages": "0 kB",
+          "ShmemPmdMapped": "0 kB",
+          "FilePmdMapped": "0 kB",
+          "Shared_Hugetlb": "0 kB",
+          "Private_Hugetlb": "0 kB",
+          "Swap": "0 kB",
+          "SwapPss": "0 kB",
+          "Locked": "0 kB"
+        },
+        "worker_gpu_mib": [
+          "2548"
+        ]
+      },
+      "answer": {
+        "text": "NATIVE_OK",
+        "first_piece_seconds": 0.006299187000195161,
+        "seconds": 0.012571404000027542,
+        "pieces": 3,
+        "terminal": {
+          "cancelled": false,
+          "done": true,
+          "eval_count": 3,
+          "prompt_tokens": 19
+        },
+        "cancel_seconds": null,
+        "tokens_per_second": 238.6368300623723
+      }
+    }
+  },
+  "started_at": 1794184908.419965,
+  "backend_manifest": {
+    "version": 1,
+    "engine": "fyp-native",
+    "backend_revision": "7d7f0287530bc8981690f361d8c1627dbae1c99a",
+    "build": {
+      "cuda": true,
+      "cuda_architectures": "120"
+    },
+    "files": {
+      "fyp-inference-cpu": "2dc0900a3643472d37a35d13dc2c27705af8de54970a44d45127b6c197b1a84f",
+      "LICENSE.llama.cpp": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+      "fyp-inference": "64ca47ce0ff0332556325cf04c23690a2e4586a0f6568e17abd68102f3b18358",
+      "LICENSE.Qwen": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "NOTICE.json.hpp": "08f19bbcc66ff3082f5caf58867b1232987dba98d82e2b29d870722fce42776b",
+      "LICENSE.nlohmann": "46a65cffd1ea955132d95a8dd921640714a8d6b537d2e4e482d31145ae95b603"
+    }
+  },
+  "hardware": {
+    "version": 1,
+    "architecture": "x86_64",
+    "os": "Linux",
+    "cpu_model": "AMD EPYC 9B45",
+    "logical_cpus": 48,
+    "memory_total_bytes": 189928583168,
+    "memory_available_bytes": 186424705024,
+    "profile_disk_free_bytes": 199143079936,
+    "accelerators": [
+      {
+        "version": 1,
+        "vendor": "nvidia",
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "vram_bytes": 102641958912,
+        "source": "nvidia-smi",
+        "vram_available_bytes": 101975064576
+      }
+    ],
+    "selected_compute": "gpu",
+    "compute_reason": "CUDA allocation estimated; actual offload is reported after the model loads",
+    "inspected_at": "2026-11-09T00:41:48.620910Z"
+  },
+  "backend": {
+    "cuda_compiled": true,
+    "gpu_offload": true,
+    "devices": [
+      {
+        "free_bytes": 101388779520,
+        "id": "CUDA0",
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "total_bytes": 101974081536
+      }
+    ],
+    "protocol": 1
+  },
+  "error": "Model did not pass actual readiness: {\"version\": 1, \"state\": \"degraded\", \"reported_version\": null, \"probe\": null, \"detail\": \"Model could not be loaded: llama_model_load_from_file_impl: failed to load model\\n\", \"engine\": \"fyp-native\", \"pinned_version\": \"1\", \"owned\": false, \"pid\": null, \"endpoint\": null, \"installed_models\": [\"qwen3-coder-next:q4_K_M\", \"qwen3:1.7b\"], \"updated_at\": \"2026-11-09T00:42:25.204022+00:00\"}",
+  "traceback": "Traceback (most recent call last):\n  File \"/content/fyp-native/source/experiments/cloud/native_probe.py\", line 77, in main\n    phase=load('auto',-1,big,16384);report['phases']['next_gpu']=phase;save()\n          ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/content/fyp-native/source/experiments/cloud/native_probe.py\", line 64, in load\n    if state['state']!='ready':raise RuntimeError('Model did not pass actual readiness: '+json.dumps(state))\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Model did not pass actual readiness: {\"version\": 1, \"state\": \"degraded\", \"reported_version\": null, \"probe\": null, \"detail\": \"Model could not be loaded: llama_model_load_from_file_impl: failed to load model\\n\", \"engine\": \"fyp-native\", \"pinned_version\": \"1\", \"owned\": false, \"pid\": null, \"endpoint\": null, \"installed_models\": [\"qwen3-coder-next:q4_K_M\", \"qwen3:1.7b\"], \"updated_at\": \"2026-11-09T00:42:25.204022+00:00\"}\n",
+  "cleanup": {
+    "runtime_closed": true,
+    "worker_pid": null,
+    "worker_alive": false
+  },
+  "finished_at": 1794184945.207642
+}

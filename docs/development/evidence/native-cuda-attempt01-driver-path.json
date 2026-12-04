@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "passed": false,
+  "location": "remote_colab",
+  "engine": "fyp-native",
+  "foreign_application_required": false,
+  "phases": {},
+  "started_at": 1794184527.7760031,
+  "backend_manifest": {
+    "version": 1,
+    "engine": "fyp-native",
+    "backend_revision": "7d7f0287530bc8981690f361d8c1627dbae1c99a",
+    "build": {
+      "cuda": true,
+      "cuda_architectures": "120"
+    },
+    "files": {
+      "LICENSE.llama.cpp": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+      "fyp-inference": "0d408d251b2635fec9467a24e9467496ab33ce82374d16c65fb18e8263d9c101",
+      "LICENSE.Qwen": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "NOTICE.json.hpp": "08f19bbcc66ff3082f5caf58867b1232987dba98d82e2b29d870722fce42776b",
+      "LICENSE.nlohmann": "46a65cffd1ea955132d95a8dd921640714a8d6b537d2e4e482d31145ae95b603"
+    }
+  },
+  "hardware": {
+    "version": 1,
+    "architecture": "x86_64",
+    "os": "Linux",
+    "cpu_model": "AMD EPYC 9B45",
+    "logical_cpus": 48,
+    "memory_total_bytes": 189928583168,
+    "memory_available_bytes": 186428030976,
+    "profile_disk_free_bytes": 199197249536,
+    "accelerators": [
+      {
+        "version": 1,
+        "vendor": "nvidia",
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "vram_bytes": 102641958912,
+        "source": "nvidia-smi",
+        "vram_available_bytes": 101975064576
+      }
+    ],
+    "selected_compute": "cpu",
+    "compute_reason": "No compatible CUDA device is available to this native build",
+    "inspected_at": "2026-11-09T00:35:27.944718Z"
+  },
+  "backend": {
+    "cuda_compiled": false,
+    "gpu_offload": false,
+    "devices": [],
+    "detail": "Accelerator detection unavailable; CPU can be used after backend verification"
+  },
+  "error": "",
+  "traceback": "Traceback (most recent call last):\n  File \"/content/fyp-native/source/experiments/cloud/native_probe.py\", line 69, in main\n    assert report['backend']['cuda_compiled'] and report['backend']['devices']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "cleanup": {
+    "runtime_closed": true,
+    "worker_pid": null,
+    "worker_alive": false
+  },
+  "finished_at": 1794184528.0177655
+}

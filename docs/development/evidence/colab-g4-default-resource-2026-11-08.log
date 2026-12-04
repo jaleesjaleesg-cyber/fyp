@@ -1,0 +1,40 @@
+
+[colab] A new version of Colab CLI is available: 0.7.5 (current: 0.7.4)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Creating session 'fyp-m0-g4-default-20261108'...
+[colab] Session READY (fyp-m0-g4-default-20261108). Executing experiments/m0/colab_resource_probe.py...
+FYP_RESOURCE_JSON_START
+{
+  "captured_at_utc": "2026-11-08T16:16:26.480613Z",
+  "purpose": "FYP model-experiment resource verification",
+  "python": "3.13.16",
+  "architecture": "x86_64",
+  "cpu_count": 48,
+  "drive_accessed": false,
+  "MemTotal_bytes": 189928583168,
+  "MemAvailable_bytes": 187020378112,
+  "content_disk": {
+    "total_bytes": 253055008768,
+    "free_bytes": 252951625728
+  },
+  "nvidia_smi": {
+    "exit_code": 0,
+    "output": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 97251 MiB, 580.82.07",
+    "error": ""
+  },
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "accelerate": "1.15.0",
+    "huggingface-hub": "1.33.0"
+  },
+  "cuda_available": true,
+  "cuda_device": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "cuda_vram_bytes": 101974081536,
+  "cuda_smoke_result": 11.0
+}
+FYP_RESOURCE_JSON_END
+[colab] Stopping session 'fyp-m0-g4-default-20261108'...
+[colab] Session terminated.

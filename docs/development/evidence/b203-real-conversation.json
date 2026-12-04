@@ -1,0 +1,12 @@
+{
+  "recorded_at_utc": "2026-11-09T01:02:44Z",
+  "model": "qwen3:1.7b",
+  "first_reply_seconds_including_send": 2.61,
+  "first_reply_characters": 33,
+  "second_turn_recalled_earlier_fact": true,
+  "second_reply": "Teal.",
+  "cancel_to_cancelled_seconds": 0.2,
+  "cancelled_partial_characters": 12,
+  "persisted_after_reopen": true,
+  "messages": 6
+}

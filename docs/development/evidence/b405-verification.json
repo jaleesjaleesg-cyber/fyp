@@ -1,0 +1,62 @@
+{
+  "task": "B405",
+  "model": "qwen3:1.7b",
+  "upstream_revision": "fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159",
+  "harness_status": {
+    "version": 1,
+    "adapter": "adapted_acp",
+    "label": "DeepSeek ACP (source-adapted)",
+    "upstream_revision": "fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159",
+    "available": true,
+    "reason": null,
+    "node_version": "22.23.1",
+    "sandbox": "bubblewrap_unshare_all",
+    "companion_app_required": false,
+    "mcp_servers_allowed": false,
+    "additional_directories_allowed": false,
+    "running_runs": 0
+  },
+  "protocol_guards": {
+    "initialize_ok": true,
+    "mcp_servers_rejected": true,
+    "additional_directories_rejected": true,
+    "relative_cwd_rejected": true,
+    "session_lifecycle_ok": true
+  },
+  "skill_reply": {
+    "revision": 2,
+    "active_skills": [
+      "structured_brief"
+    ],
+    "configuration_sha256": "cc3cf68fad8d673d48cac0961e27bbe37395b88501533143776e34103bec1812",
+    "excerpt": "## Summary\n6 multiplied by 7 is 42.\n\n## Evidence\nThe calculation of 6 multiplied by 7 is a basic arithmetic operation and does not require any external tools or data. The result is directly derived from the mathematical principle of multiplication.\n\n## Next step\nNone",
+    "prompt_tokens": 1210,
+    "output_tokens": 57
+  },
+  "rollback_reply": {
+    "revision": 3,
+    "rolled_back_to_revision": 1,
+    "active_skills": [],
+    "configuration_sha256": "a90e8e7f2f2e0581580c5868ae7b799147fe11bb31faca92073155551d5c87fc",
+    "excerpt": "The result of 6 multiplied by 7 is 42."
+  },
+  "delegated_acp_run": {
+    "status": "completed",
+    "stop_reason": "end_turn",
+    "skill_id": "structured_brief",
+    "customization_revision": 3,
+    "configuration_sha256": "ecf9acdca67ba3d8c4ca3aa62c5a303f13730b673cb280238d4f77858f09f061",
+    "tool_calls": [
+      "files.read:succeeded"
+    ],
+    "grants": [
+      "model.generate",
+      "tool.observe"
+    ],
+    "prompt_tokens": 794,
+    "output_tokens": 101,
+    "seconds": 40.731,
+    "reported_workspace_token": true
+  },
+  "flg051_readonly_session_overlays_verified": true
+}

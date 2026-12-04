@@ -1,0 +1,148 @@
+{
+  "started_at_utc": "2026-11-08T16:32:23.912873Z",
+  "model": "qwen3:0.6b",
+  "openjarvis_revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+  "scope": "Synthetic fixture only; loopback-only experimental worker",
+  "model_calls": [
+    {
+      "seconds": 13.215,
+      "response": {
+        "content": "LOCAL_MODEL_OK",
+        "usage": {
+          "prompt_tokens": 26,
+          "prompt_tokens_evaluated": 26,
+          "completion_tokens": 4,
+          "total_tokens": 30
+        },
+        "model": "qwen3:0.6b",
+        "finish_reason": "stop",
+        "ttft": 1.712183,
+        "engine_timing": {
+          "total_duration": 13209119876,
+          "load_duration": 5621377052,
+          "prompt_eval_duration": 1712183000,
+          "eval_duration": 5871929000
+        }
+      }
+    },
+    {
+      "seconds": 5.614,
+      "response": {
+        "content": "{\"marker\": \"EOF\"}",
+        "usage": {
+          "prompt_tokens": 226,
+          "prompt_tokens_evaluated": 226,
+          "completion_tokens": 7,
+          "total_tokens": 233
+        },
+        "model": "qwen3:0.6b",
+        "finish_reason": "stop",
+        "ttft": 2.615381,
+        "engine_timing": {
+          "total_duration": 5609538975,
+          "load_duration": 8706434,
+          "prompt_eval_duration": 2615381000,
+          "eval_duration": 2971937000
+        }
+      }
+    },
+    {
+      "seconds": 52.735,
+      "response": {
+        "content": " TOOL: file_read\\nINPUT: {\"path\": \"/home/goraya/Desktop/fyp/.local/m0/fixture/sample.txt\"}.\\nFINAL_ANSWER: marker_value: \"content_here\"",
+        "usage": {
+          "prompt_tokens": 147,
+          "prompt_tokens_evaluated": 138,
+          "completion_tokens": 41,
+          "total_tokens": 188
+        },
+        "model": "qwen3:0.6b",
+        "finish_reason": "stop",
+        "ttft": 2.177798,
+        "engine_timing": {
+          "total_duration": 52733351513,
+          "load_duration": 4643864,
+          "prompt_eval_duration": 2177798000,
+          "eval_duration": 50505865000
+        }
+      }
+    }
+  ],
+  "external_connect_errno": 101,
+  "runtime": {
+    "version": "0.40.15"
+  },
+  "plain_generation": "LOCAL_MODEL_OK",
+  "outside_directory_denied": true,
+  "native_function_calling": {
+    "content": "{\"marker\": \"EOF\"}",
+    "tools": []
+  },
+  "selected_agent_mode": "structured",
+  "agent_seconds": 58.351,
+  "agent": {
+    "content": "marker_value: \"content_here\"",
+    "turns": 1,
+    "tools": [],
+    "metadata": {}
+  },
+  "loaded_models": {
+    "models": [
+      {
+        "name": "qwen3:0.6b",
+        "model": "qwen3:0.6b",
+        "size": 783663757,
+        "digest": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "751.63M",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-08T21:38:35.719057289+05:00",
+        "size_vram": 0,
+        "context_length": 2048,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "installed_models": {
+    "models": [
+      {
+        "name": "qwen3:0.6b",
+        "model": "qwen3:0.6b",
+        "modified_at": "2026-11-08T21:28:49.260097931+05:00",
+        "size": 522653767,
+        "digest": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "751.63M",
+          "quantization_level": "Q4_K_M",
+          "context_length": 40960,
+          "embedding_length": 1024,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ]
+      }
+    ]
+  },
+  "passed": false,
+  "error": {
+    "type": "AssertionError",
+    "message": "Model or tool smoke-test assertion failed; inspect evidence"
+  },
+  "finished_at_utc": "2026-11-08T16:33:35.841481Z"
+}

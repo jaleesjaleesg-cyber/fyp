@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "catalog_version": 1,
+  "catalog_reviewed_at": "2026-11-09",
+  "catalog_sha256": "b5c8db507a15b3dcd846117fde2fcdbfc8f7a751c507c01437aaeefcb7e3098c",
+  "native_backend_engine": "fyp-native",
+  "native_backend_revision": "7d7f0287530bc8981690f361d8c1627dbae1c99a",
+  "weights_bundled_in_installer": false,
+  "offline_provisioning": {
+    "supported": true,
+    "import_drop_directory": "<profile>/models/import",
+    "read_only_shared_store_flag": "--models-dir <absolute_path>",
+    "integrity_policy": "All model manifests and GGUF blobs are SHA-256 verified before activation and before every native load. Corrupt or partial files are quarantined/refused; upstream tag drift is surfaced without silently replacing pinned manifests."
+  },
+  "models": [
+    {
+      "id": "qwen3-0.6b",
+      "name": "qwen3:0.6b",
+      "family": "Qwen3",
+      "parameters": "0.6B",
+      "quantization": "Q4_K_M",
+      "format": "gguf (registry data bundle; no registry application required)",
+      "license": "Apache-2.0",
+      "manifest_sha256": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+      "download_bytes": 522653767,
+      "memory_bytes": 1245296926,
+      "source": {
+        "kind": "ollama_library",
+        "repository": "qwen3",
+        "tag": "0.6b",
+        "page": "https://ollama.com/library/qwen3:0.6b"
+      },
+      "routing_tier": "format_only_unqualified",
+      "task_qualified": false,
+      "qualification": {
+        "answer_check": "not yet qualified on native backend",
+        "tool_calls": "readiness check passed (native Qwen3 JSON format, B401); task-level tool quality not qualified (failed M0 tool task)"
+      }
+    },
+    {
+      "id": "qwen3-1.7b",
+      "name": "qwen3:1.7b",
+      "family": "Qwen3",
+      "parameters": "1.7B",
+      "quantization": "Q4_K_M",
+      "format": "gguf (registry data bundle; no registry application required)",
+      "license": "Apache-2.0",
+      "manifest_sha256": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+      "download_bytes": 1359293444,
+      "memory_bytes": 2207432555,
+      "source": {
+        "kind": "ollama_library",
+        "repository": "qwen3",
+        "tag": "1.7b",
+        "page": "https://ollama.com/library/qwen3:1.7b"
+      },
+      "routing_tier": "qualified",
+      "task_qualified": true,
+      "qualification": {
+        "answer_check": "passed (native CPU conversation, recall and cancellation)",
+        "tool_calls": "readiness check and a real read-only chat tool use passed (native Qwen3 JSON format, B401); broader task quality not qualified"
+      }
+    },
+    {
+      "id": "qwen3-4b",
+      "name": "qwen3:4b",
+      "family": "Qwen3",
+      "parameters": "4B",
+      "quantization": "Q4_K_M",
+      "format": "gguf (registry data bundle; no registry application required)",
+      "license": "Apache-2.0",
+      "manifest_sha256": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+      "download_bytes": 2497293931,
+      "memory_bytes": 3516133115,
+      "source": {
+        "kind": "ollama_library",
+        "repository": "qwen3",
+        "tag": "4b",
+        "page": "https://ollama.com/library/qwen3:4b"
+      },
+      "routing_tier": "unverified",
+      "task_qualified": false,
+      "qualification": {
+        "answer_check": "not yet qualified on native backend",
+        "tool_calls": "format supported (Qwen3 JSON); checked when the model loads; not yet qualified"
+      }
+    },
+    {
+      "id": "qwen3-8b",
+      "name": "qwen3:8b",
+      "family": "Qwen3",
+      "parameters": "8B",
+      "quantization": "Q4_K_M",
+      "format": "gguf (registry data bundle; no registry application required)",
+      "license": "Apache-2.0",
+      "manifest_sha256": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "download_bytes": 5225388164,
+      "memory_bytes": 6653441482,
+      "source": {
+        "kind": "ollama_library",
+        "repository": "qwen3",
+        "tag": "8b",
+        "page": "https://ollama.com/library/qwen3:8b"
+      },
+      "routing_tier": "unverified",
+      "task_qualified": false,
+      "qualification": {
+        "answer_check": "not yet qualified on native backend",
+        "tool_calls": "format supported (Qwen3 JSON); checked when the model loads; not yet qualified"
+      }
+    },
+    {
+      "id": "qwen3-coder-next-q4",
+      "name": "qwen3-coder-next:q4_K_M",
+      "family": "Qwen3-Coder-Next",
+      "parameters": "80B total / 3B active",
+      "quantization": "Q4_K_M",
+      "format": "gguf (registry data bundle; no registry application required)",
+      "license": "Apache-2.0",
+      "manifest_sha256": "ca06e9e4087c714d44355bf954099187890e63084b4a632b8e9956c4b9492074",
+      "download_bytes": 51741611823,
+      "memory_bytes": 57452643917,
+      "source": {
+        "kind": "ollama_library",
+        "repository": "qwen3-coder-next",
+        "tag": "q4_K_M",
+        "page": "https://ollama.com/library/qwen3-coder-next:q4_K_M"
+      },
+      "routing_tier": "qualified",
+      "task_qualified": true,
+      "qualification": {
+        "answer_check": "passed (native Blackwell CUDA, 16384-token allocation, conversation/recall/cancel)",
+        "tool_calls": "passed bounded synthetic XML-tool experiment; product readiness check runs when the model loads (B401)"
+      }
+    },
+    {
+      "id": "qwen3-coder-next-q8",
+      "name": "qwen3-coder-next:q8_0",
+      "family": "Qwen3-Coder-Next",
+      "parameters": "80B total / 3B active",
+      "quantization": "Q8_0",
+      "format": "gguf (registry data bundle; no registry application required)",
+      "license": "Apache-2.0",
+      "manifest_sha256": "3f68e12b44eea7c1f464501436bbbe67a8234bf2694efc1d7407ab3df73251b6",
+      "download_bytes": 84812676525,
+      "memory_bytes": 93830815089,
+      "source": {
+        "kind": "ollama_library",
+        "repository": "qwen3-coder-next",
+        "tag": "q8_0",
+        "page": "https://ollama.com/library/qwen3-coder-next:q8_0"
+      },
+      "routing_tier": "unverified",
+      "task_qualified": false,
+      "qualification": {
+        "answer_check": "not yet qualified on native backend",
+        "tool_calls": "not yet qualified"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "fresh_processes": true,
+  "source_python_required": false,
+  "runs": [
+    {
+      "protocol_version": 1,
+      "component": "packaging-probe",
+      "frozen": true,
+      "python_version": "3.11.15",
+      "sqlite_version": "3.53.1",
+      "native_retrieval": true,
+      "native_delete": true,
+      "persistent_runs": 1,
+      "model_loaded": false,
+      "product_server": false
+    },
+    {
+      "protocol_version": 1,
+      "component": "packaging-probe",
+      "frozen": true,
+      "python_version": "3.11.15",
+      "sqlite_version": "3.53.1",
+      "native_retrieval": true,
+      "native_delete": true,
+      "persistent_runs": 2,
+      "model_loaded": false,
+      "product_server": false
+    }
+  ],
+  "binary_sha256": "d07c0d6b5a27b61546d040eecb62501aba728d1c754eaddc9ba62ca8d0928e78"
+}

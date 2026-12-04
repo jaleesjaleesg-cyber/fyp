@@ -1,0 +1,115 @@
+{
+  "task": "F404-1",
+  "owner_decision": "FLG-054 (b)",
+  "host": "Fedora 44 x86_64, Firefox 156 (system), bubblewrap 0.12",
+  "engine": {
+    "browser": "/usr/bin/firefox (system, root-owned, MPL-2.0)",
+    "protocol": "W3C WebDriver BiDi",
+    "client": "websockets 15.0.1 (locked)"
+  },
+  "real_public_workflow": {
+    "steps": [
+      {
+        "tool": "browser.open",
+        "status": "succeeded",
+        "title": "Search \u2014 Python 3.15.2 documentation",
+        "url": "https://docs.python.org/3/search.html?q=pathlib",
+        "contacted": [
+          "analytics.python.org",
+          "docs.python.org"
+        ],
+        "refused": [
+          "firefox.settings.services.mozilla.com"
+        ]
+      },
+      {
+        "tool": "browser.read",
+        "status": "succeeded",
+        "title": "Search \u2014 Python 3.15.2 documentation",
+        "url": "https://docs.python.org/3/search.html?q=pathlib",
+        "contacted": [],
+        "refused": []
+      },
+      {
+        "tool": "browser.follow",
+        "status": "succeeded",
+        "title": "pathlib \u2014 Object-oriented filesystem paths \u2014 Python 3.15.2 documentation",
+        "url": "https://docs.python.org/3/library/pathlib.html#module-pathlib",
+        "contacted": [
+          "docs.python.org"
+        ],
+        "refused": [
+          "firefox.settings.services.mozilla.com"
+        ]
+      }
+    ],
+    "screenshot": {
+      "media_type": "image/png",
+      "bytes": 138794,
+      "sha256": "ec827a57c9d573ecb44890425b0a30dcffb2500f25de54b10f128bca1cae3c0e"
+    },
+    "profile": "Dedicated browser profile",
+    "recorded_at": "2026-11-11T03:57:02Z"
+  },
+  "full_check": {
+    "foundation_passed": 404,
+    "foundation_skipped": 2,
+    "frontend_passed": 16,
+    "regression_passed": 32,
+    "exit_code": 0
+  },
+  "rust_bridge_tests": {
+    "passed": 2
+  },
+  "focused": {
+    "tests/foundation/test_f4041_browser.py": 10
+  },
+  "fresh_source": {
+    "passed": 390,
+    "skipped": 16,
+    "evidence": "evidence/f404-1-fresh-source-check.json"
+  },
+  "packaged_preview": {
+    "sha256": "f18423bd48e1043b98fac678d8e02fb04a962bf5e275fd224f45407b3195377c",
+    "bytes": 29689875,
+    "without_model": {
+      "passed": true,
+      "browser_detail": {
+        "error": "unknown error: Error: NS_ERROR_PROXY_BAD_GATEWAY",
+        "network": null,
+        "running": true,
+        "status": "failed"
+      }
+    },
+    "with_model": {
+      "passed": true
+    },
+    "leftover_browser_processes": 0
+  },
+  "tool_declaration_tokens_qwen3_1_7b": {
+    "all": 1753,
+    "browser": 809,
+    "files": 537,
+    "shell": 274,
+    "memory": 205,
+    "web": 181,
+    "time": 132
+  },
+  "findings": {
+    "resolved": [
+      "FLG-056",
+      "FLG-057",
+      "FLG-058",
+      "FLG-059"
+    ],
+    "mapped": [
+      "FLG-055 -> B406"
+    ]
+  },
+  "remaining": [
+    "Sign-in workflow on an owner-provided test account (definition of done)"
+  ],
+  "not_verified": [
+    "visible sign-in window launch on the owner's display (built and unit-checked, not launched)"
+  ]
+}

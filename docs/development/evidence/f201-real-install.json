@@ -1,0 +1,18 @@
+{
+  "recorded_at_utc": "2026-11-09T01:02:55Z",
+  "source": "official archive via import folder, strict_local",
+  "archive_sha256": "628c018404a4206493efd38e46251c154ede5141b8b8dc85c659b3b027c47379",
+  "install_seconds": 9.0,
+  "manifest_files": 77,
+  "manifest_links": 28,
+  "installed_bytes": 2528731874,
+  "ready_probe": {
+    "version": 1,
+    "model": "qwen3:1.7b",
+    "passed": true,
+    "seconds": 2.672,
+    "detail": "Real local generation returned the expected answer",
+    "checked_at": "2026-11-09T01:02:55.868757Z"
+  },
+  "network_used": false
+}

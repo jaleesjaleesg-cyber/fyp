@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "location": "remote_colab",
+  "real_supervisor_api": true,
+  "foreign_inference_application": false,
+  "official_preview": {
+    "source_name": "qwen3:1.7b",
+    "manifest_sha256": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7"
+  },
+  "cancel_seconds": 0.02716425700009495,
+  "resume_prefix_bytes": 4620288,
+  "official_download_bytes": 1359293444,
+  "readiness": {
+    "version": 1,
+    "model": "qwen3:1.7b",
+    "passed": true,
+    "seconds": 2.123,
+    "detail": "Real local answer verified",
+    "checked_at": "2026-11-09T00:58:47.718844+00:00"
+  },
+  "actual_official_download_and_resume": true,
+  "variants_coexist": true,
+  "real_native_switches": true,
+  "shared_blobs_preserved": true,
+  "explicit_unload": true,
+  "active_delete_unloads": true,
+  "strict_local_import": true,
+  "original_preserved": true,
+  "supervisor_stopped": true
+}

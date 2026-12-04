@@ -1,0 +1,155 @@
+{
+  "recorded_at_utc": "2026-11-13T03:40:30Z",
+  "run_id": "run_20261113T010645Z_antigravity_m6_review",
+  "initial_exec_run_id": "run_20261112T200800Z_antigravity_m6_exec",
+  "parent_run_id": "run_20261112T200530Z_antigravity_m6_orch",
+  "schema_version": 16,
+  "milestone": "M6",
+  "milestone_status": "Done",
+  "tasks": {
+    "F404-1": {
+      "status": "Blocked",
+      "blocks": ["B904"],
+      "blocker": "Deferred for later owner inspection per explicit owner instruction (OPS021 / OPS024): requires disposable https:// test account via Tools -> Browser -> Open to sign in + one approved submission + FLG-066 profile/account_label wiring."
+    },
+    "F404-2": {
+      "status": "Blocked",
+      "blocks": ["B901"],
+      "blocker": "Deferred for later owner decision per explicit owner instruction (OPS024): awaiting owner choice of one target account service (e.g. email or calendar) plus a disposable test account to measure the reliability gate honestly (docs/product/followups/F404-2.md)."
+    },
+    "B601": {
+      "status": "Done",
+      "tests": "tests/foundation/test_b601_responsibilities.py (6/6 passed)",
+      "resolved_flags": ["FLG-073", "FLG-078"]
+    },
+    "B602": {
+      "status": "Done",
+      "tests": "tests/foundation/test_b602_wakeups.py (4/4 passed)",
+      "resolved_flags": ["FLG-074", "FLG-078"]
+    },
+    "B603": {
+      "status": "Done",
+      "tests": "tests/foundation/test_b603_background_service.py (4/4 passed) + cargo test (4/4 passed)",
+      "resolved_flags": ["FLG-008", "FLG-075", "FLG-078"]
+    },
+    "B604": {
+      "status": "Done",
+      "tests": "tests/foundation/test_b604_steering_children_ui.py (5/5 passed) + tests/frontend/responsibilities.test.ts (4/4 passed)",
+      "resolved_flags": ["FLG-076", "FLG-078"]
+    },
+    "B605": {
+      "status": "Done",
+      "tests": "tests/foundation/test_b605_agent_acceptance.py (14/14 passed with single Free Tier key; 13 passed, 1 skipped offline)",
+      "resolved_flags": ["FLG-077", "FLG-078"],
+      "live_vendor_evidence": "docs/development/evidence/b605-live-gemini-agent.json",
+      "verifier_dry_run_exit_code": 2
+    }
+  },
+  "acceptance_matrix_m6": {
+    "A12_external_responsibility_grant_revocation_expiry_and_mode_local_abort": "passed_local_tls_and_live_vendor_gemini",
+    "A13_draft_creation_chat_discussion_and_import_never_auto_start": "passed",
+    "A14_unchanged_wakeup_silence_session_ignore_burst_coalescing_and_backoff": "passed",
+    "A15_mid_run_steering_subsecond_pause_stop_crash_reconciliation_and_child_bounds": "passed",
+    "A16_interactive_first_sigusr1_preemption_and_responsive_controls": "passed_real_qwen3_1_7b",
+    "A21_prompt_injection_untrusted_channels_and_background_service_audit": "passed"
+  },
+  "live_gemini_agent_verification": {
+    "evidence": "docs/development/evidence/b605-live-gemini-agent.json",
+    "endpoint_url": "https://generativelanguage.googleapis.com/v1beta/interactions",
+    "model": "gemini-3.5-flash-lite",
+    "billing_tier": "free_quota",
+    "store_remote": false,
+    "credential_fingerprint": "04314a10db72a039",
+    "single_key_only_no_rotation": true,
+    "verifier_live_calls": 2,
+    "pytest_opt_in_live_calls": 6,
+    "total_m6_calls_used_on_key_1": 10,
+    "cumulative_daily_calls_used_on_key_1": 16,
+    "key_1_daily_free_limit": 500,
+    "other_dotenv_keys_touched": 0,
+    "mentions_codename_sentinel_605": true,
+    "excluded_local_only_fact": true,
+    "child_call_denied_http_403": true,
+    "post_revoke_needs_input_and_zero_wakeups": true,
+    "sibling_local_agent_grant_isolated": true,
+    "raw_key_bytes_absent": true
+  },
+  "verification_suites": {
+    "focused_m6_pytest": {
+      "command": ".local/dev/venv/bin/python -m pytest tests/foundation/test_b601_responsibilities.py tests/foundation/test_b602_wakeups.py tests/foundation/test_b603_background_service.py tests/foundation/test_b604_steering_children_ui.py tests/foundation/test_b605_agent_acceptance.py -v",
+      "offline_passed": 32,
+      "offline_skipped": 1,
+      "live_opt_in_passed": 33,
+      "failed": 0
+    },
+    "reuse_boundary_scan": {
+      "command": ".local/dev/venv/bin/python scripts/check_reuse_boundaries.py",
+      "production_python_files": 35,
+      "findings": 0,
+      "passed": true
+    },
+    "contract_sync": {
+      "command": ".local/dev/venv/bin/python scripts/export_contracts.py --check",
+      "passed": true
+    },
+    "foundation_pytest": {
+      "command": ".local/dev/venv/bin/python scripts/dev.py check",
+      "passed": 482,
+      "skipped": 4,
+      "failed": 0,
+      "duration_seconds": 568.55
+    },
+    "frontend_build_and_unit_tests": {
+      "typescript_vite_build": "passed",
+      "node_unit_tests_passed": 21,
+      "node_unit_tests_failed": 0
+    },
+    "m0_legacy_regressions": {
+      "passed": 32,
+      "failed": 0
+    },
+    "rust_tauri_bridge": {
+      "command": "cargo test --locked --manifest-path apps/desktop/src-tauri/Cargo.toml",
+      "passed": 4,
+      "failed": 0
+    },
+    "fresh_source_copy": {
+      "evidence": "docs/development/evidence/fresh-source-check.json",
+      "bootstrap_exit_code": 0,
+      "check_exit_code": 0,
+      "pytest_passed": 465,
+      "pytest_skipped": 21,
+      "frontend_passed": 21,
+      "m0_unit_passed": 32,
+      "m0_state_copied": false,
+      "private_state_copied": false,
+      "passed": true
+    }
+  },
+  "packaged_desktop_preview": {
+    "archive": ".local/product/personal-assistant-preview-linux-x86_64.tar.gz",
+    "sha256": "0b5a18c6d6fda3eccd71f8760cd355e409ac0c0f572b8257f8dfde473189cdb0",
+    "bytes": 30117535,
+    "verified_files": 45,
+    "smoke_no_model": {
+      "evidence": "docs/development/evidence/m6-desktop-smoke-no-model.json",
+      "passed": true,
+      "ui_responsibilities": true,
+      "descriptor_removed": true,
+      "deleted_marker_absent_on_disk": true,
+      "external_secret_absent_on_disk": true,
+      "export_private": true
+    },
+    "smoke_with_qwen3_1_7b": {
+      "evidence": "docs/development/evidence/m6-desktop-smoke.json",
+      "passed": true,
+      "ui_responsibilities": true,
+      "agent_local_run": true,
+      "ui_attachment_refused": true,
+      "descriptor_removed": true,
+      "deleted_marker_absent_on_disk": true,
+      "external_secret_absent_on_disk": true,
+      "export_private": true
+    }
+  }
+}

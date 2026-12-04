@@ -1,0 +1,36 @@
+{
+  "started_at_utc": "2026-11-08T21:12:45.920635+00:00",
+  "archive_sha256": "e2f0244449aa0ba9365244c82a634a0f5af02aec3823c83cae20b346fbd17e24",
+  "verified_files": 34,
+  "exit_code": 0,
+  "isolation": {
+    "external_errno": 101,
+    "source_hidden": true,
+    "development_python_hidden": true
+  },
+  "desktop": {
+    "authenticated_health": true,
+    "cancellation": true,
+    "credential_rotated": true,
+    "durable_job_completed": true,
+    "event_connection": true,
+    "frame_presented": false,
+    "hardware_reported": true,
+    "identity_persisted": true,
+    "job_recovered": true,
+    "model_loaded": true,
+    "native_bridge": true,
+    "outbox_acknowledged": true,
+    "passed": true,
+    "runtime_probe_model": "qwen3:1.7b",
+    "runtime_probe_seconds": 3.324,
+    "runtime_ready": true,
+    "runtime_state": "ready",
+    "runtime_stopped": true,
+    "runtime_supplied": true
+  },
+  "descriptor_removed": true,
+  "runtime_supplied_read_only": true,
+  "passed": true,
+  "finished_at_utc": "2026-11-08T21:12:54.481123+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "desktop-ui-fixture",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "cd /home/goraya/Desktop/fyp/apps/desktop && exec /home/goraya/Desktop/fyp/.local/dev/node-v24.16.0-linux-x64/bin/node node_modules/vite/bin/vite.js --host 127.0.0.1 --port 5179 --strictPort"],
+      "port": 5179
+    }
+  ]
+}

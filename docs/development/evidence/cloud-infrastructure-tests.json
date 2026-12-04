@@ -1,0 +1,13 @@
+{
+  "checked_at_utc": "2026-11-08T17:55:58.062787+00:00",
+  "exit_code": 0,
+  "test_count": 25,
+  "command": "python3.11 -m unittest discover -s tests -q",
+  "scope": "Gateway/catalog/download and independent model/application scoring; not full product acceptance",
+  "source_sha256": {
+    "scripts/model_store.py": "a00ff080fa080cc78a7d51ab5ef627bf8e353103e22b5cc2d0812f0239d633b4",
+    "scripts/cloud_runtime.py": "d2ed36bd0487207b4951641f7563f968c8a3c9c7c5fca1343fa4cbadda0b40e7",
+    "scripts/cloud_models.py": "fe386fa82df03f845f066c485fae3e042b95eeecad3698ece420a35d072143ca",
+    "scripts/evaluate_models.py": "59f7f8d8abf232f8d6ccc6d73018134898bc973f3f186f9eab301b01eceb02b8"
+  }
+}

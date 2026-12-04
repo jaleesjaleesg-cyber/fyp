@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="610" viewBox="0 0 940 610">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3b4754"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#3b4754" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-white" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b5941"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8a5a18"/>
+    </marker>
+    <marker id="arrow-crimson" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8c3329"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="940" height="610" fill="#ffffff"/>
+<rect x="10" y="10" width="920" height="590" rx="8" fill="#ffffff" stroke="#cbd5e0"/>
+<text x="470.0" y="34.2" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="470.0" dy="0">Activity Diagram: Capability-Aware Routing &amp; Interactive-First Arbitration</tspan></text>
+<circle cx="470" cy="60" r="10" fill="#1d3557"/>
+<line x1="470.0" y1="70.0" x2="470.0" y2="90.0" stroke="#3b4754" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="305.0" y="91.0" width="330.0" height="42.0" rx="14" fill="#edf3f9" stroke="#1d3557" stroke-width="1.5"/>
+<text x="470.0" y="108.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="470.0" dy="0">Inspect Request, Attachments &amp; Privacy Mode</tspan><tspan x="470.0" dy="13.5">(Strip Ambient Provider Env Keys)</tspan></text>
+<line x1="470.0" y1="133.0" x2="470.0" y2="155.0" stroke="#3b4754" stroke-width="1.4" marker-end="url(#arrow)"/>
+<polygon points="470,156 595,190 470,224 345,190" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.5"/>
+<text x="470.0" y="187.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="470.0" dy="0">Background Task</tspan><tspan x="470.0" dy="12.5">Using Native Worker?</tspan></text>
+<line x1="595.0" y1="190.0" x2="668.0" y2="190.0" stroke="#2b5941" stroke-width="1.4" marker-end="url(#arrow-sage)"/>
+<rect x="612.0" y="170.2" width="36.0" height="15.5" rx="3" fill="#ffffff"/><text x="630.0" y="181.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#2b5941" text-anchor="middle">Yes</text>
+<rect x="674.0" y="166.0" width="232.0" height="48.0" rx="14" fill="#ebf3ee" stroke="#2b5941" stroke-width="1.5"/>
+<text x="790.0" y="186.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="790.0" dy="0">Arbitrator Preempts Background</tspan><tspan x="790.0" dy="13.5">(SIGUSR1 Mid-Decode · Notify)</tspan></text>
+<path d="M 790.0 214.0 L 790.0 260.0 L 470.0 260.0" fill="none" stroke="#2b5941" stroke-width="1.4"/>
+<line x1="470.0" y1="224.0" x2="470.0" y2="276.0" stroke="#3b4754" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="432.0" y="234.2" width="36.0" height="15.5" rx="3" fill="#ffffff"/><text x="450.0" y="245.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#4a5568" text-anchor="middle">No</text>
+<polygon points="470,276 600,314 470,352 340,314" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.5"/>
+<text x="470.0" y="311.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="470.0" dy="0">Active Local Model</tspan><tspan x="470.0" dy="12.5">Qualified &amp; Capable?</tspan></text>
+<line x1="340.0" y1="314.0" x2="246.0" y2="314.0" stroke="#8c3329" stroke-width="1.4" marker-end="url(#arrow-crimson)"/>
+<rect x="276.0" y="294.2" width="36.0" height="15.5" rx="3" fill="#ffffff"/><text x="294.0" y="305.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#8c3329" text-anchor="middle">No</text>
+<polygon points="146,276 246,314 146,352 46,314" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.5"/>
+<text x="146.0" y="311.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="146.0" dy="0">Explicit Manual</tspan><tspan x="146.0" dy="12.5">External Grant?</tspan></text>
+<line x1="146.0" y1="352.0" x2="146.0" y2="404.0" stroke="#8c3329" stroke-width="1.4" marker-end="url(#arrow-crimson)"/>
+<rect x="110.0" y="370.2" width="36.0" height="15.5" rx="3" fill="#ffffff"/><text x="128.0" y="381.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#8c3329" text-anchor="middle">No</text>
+<rect x="24.0" y="407.0" width="244.0" height="62.0" rx="14" fill="#faeae8" stroke="#8c3329" stroke-width="1.5"/>
+<text x="146.0" y="428.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="146.0" dy="0">Fail Closed (missing_capability)</tspan><tspan x="146.0" dy="13.5">Explain Limit &amp; Suggest Alternative</tspan><tspan x="146.0" dy="13.5">(Zero Silent Fallback / Fabrication)</tspan></text>
+<line x1="146.0" y1="276.0" x2="146.0" y2="224.0" stroke="#8a5a18" stroke-width="1.4" marker-end="url(#arrow-amber)"/>
+<rect x="110.0" y="242.2" width="36.0" height="15.5" rx="3" fill="#ffffff"/><text x="128.0" y="253.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#8a5a18" text-anchor="middle">Yes</text>
+<rect x="26.0" y="166.0" width="240.0" height="56.0" rx="14" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.5"/>
+<text x="146.0" y="190.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="146.0" dy="0">Route via ExternalDispatcher</tspan><tspan x="146.0" dy="13.5">(Preview SHA-256 Manifest First)</tspan></text>
+<line x1="470.0" y1="352.0" x2="470.0" y2="396.0" stroke="#2b5941" stroke-width="1.4" marker-end="url(#arrow-sage)"/>
+<rect x="472.0" y="366.2" width="36.0" height="15.5" rx="3" fill="#ffffff"/><text x="490.0" y="377.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#2b5941" text-anchor="middle">Yes</text>
+<rect x="300.0" y="397.0" width="340.0" height="54.0" rx="14" fill="#edf3f9" stroke="#1d3557" stroke-width="1.5"/>
+<text x="470.0" y="420.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="470.0" dy="0">Select Auto Tool Subset (Saves ~1,191 Tokens)</tspan><tspan x="470.0" dy="13.5">Apply Reasoning Mode (off / auto / on) &amp; Reserve Budget</tspan></text>
+<line x1="470.0" y1="451.0" x2="470.0" y2="484.0" stroke="#3b4754" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="300.0" y="486.0" width="340.0" height="52.0" rx="14" fill="#ebf3ee" stroke="#2b5941" stroke-width="1.5"/>
+<text x="470.0" y="508.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.2" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="470.0" dy="0">Stream Native fyp-inference Tokens (CPU Headroom)</tspan><tspan x="470.0" dy="13.5">Persist Reply Trace, Config SHA &amp; Release Arbitrator</tspan></text>
+<path d="M 146.0 469.0 L 146.0 574.0 L 456.0 574.0" fill="none" stroke="#3b4754" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="470.0" y1="538.0" x2="470.0" y2="560.0" stroke="#3b4754" stroke-width="1.4" marker-end="url(#arrow)"/>
+<circle cx="470" cy="574" r="11" fill="#ffffff" stroke="#1d3557" stroke-width="2"/>
+<circle cx="470" cy="574" r="6" fill="#1d3557"/></svg>

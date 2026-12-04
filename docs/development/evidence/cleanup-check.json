@@ -1,0 +1,8 @@
+{
+  "checked_at_utc": "2026-11-08T16:49:02.041294Z",
+  "private_runtime_pids": [],
+  "private_port_connect_errno": 111,
+  "host_ollama_directory_exists": false,
+  "colab_last_check": "No active sessions found on server; no allocations made after that query",
+  "drive_accessed": false
+}

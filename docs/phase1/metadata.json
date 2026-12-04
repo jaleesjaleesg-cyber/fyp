@@ -1,0 +1,18 @@
+{
+  "project_title": "Local-First Personal AI Assistant with Managed Native Inference, Folder-Scoped Memory, and Explicit Cloud Execution",
+  "project_id": "[Project ID: e.g. Fall-2023-XX]",
+  "session_full": "BSCS [Session: e.g. Fall 2023 to 2027]",
+  "session_short": "[Session: e.g. Fall 2023 – 2027]",
+  "degree": "BS in Computer Science",
+  "department": "Department of Computer Science & IT",
+  "university": "The University of Lahore",
+  "city": "Lahore, Pakistan",
+  "advisor_name": "[Project Advisor Name]",
+  "advisor_designation": "Lecturer, Department of Computer Science & IT, The University of Lahore",
+  "submission_date": "December 2026",
+  "members": [
+    {"name": "[Group Member 1 Name — e.g. Hanan ...]", "sap_id": "[SAP ID 1]"},
+    {"name": "[Group Member 2 Name (remove if solo)]", "sap_id": "[SAP ID 2]"},
+    {"name": "[Group Member 3 Name (remove if solo)]", "sap_id": "[SAP ID 3]"}
+  ]
+}

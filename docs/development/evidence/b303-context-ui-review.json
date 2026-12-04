@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-11-09T23:23:56.970526+00:00",
+  "surface": "Chat context inspector",
+  "method": "Isolated Vite/Playwright render of actual component, backed by saved synthetic native-test manifest; not a screenshot of the native shell",
+  "viewports": [
+    [
+      1280,
+      800
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "horizontal_overflow": false,
+  "keyboard_disclosure_enter": true,
+  "text_rendered_as_react_text": true,
+  "detector_findings": [],
+  "console_limit": "Missing favicon in disposable HTML fixture; no application exception after fixing fixture ReactDOM import.",
+  "screenshots": [
+    "b303-context-desktop.png",
+    "b303-context-phone.png"
+  ],
+  "source_sha256": {
+    "apps/desktop/src/Chat.tsx": "73d03402afcded3b21437c50762316bd0100b62a17fb6ae21977d92aa65f158d",
+    "apps/desktop/src/style.css": "c2a71dfb980288fd649fb4eb5599d65dc61355f5e92c7b506523fa28d4c1cb06"
+  }
+}

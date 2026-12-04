@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "run": "20261108T174715Z-b8291a",
+  "profile": "devstral-24b-q8",
+  "session": "fyp-api-20261108t174715z-b8291a",
+  "started_at_utc": "2026-11-08T17:47:15.520866+00:00",
+  "passed": true,
+  "worker_source_sha256": {
+    "cloud_runtime.py": "d2ed36bd0487207b4951641f7563f968c8a3c9c7c5fca1343fa4cbadda0b40e7",
+    "model_store.py": "d0cf028e64bb617b2482ee70ce377e000547a2bf3d9ccb1b7f39766f2e067cf8"
+  },
+  "launcher_sha256": "436e739588a7be3d5af176f596c055e384efdbd17c7003910e8ced88ec12708f",
+  "health": {
+    "status": "ready",
+    "profile": "devstral-24b-q8",
+    "model": "devstral-small-2:24b-instruct-2512-q8_0",
+    "location": "remote_colab",
+    "context_tokens": 16384,
+    "expires_at_unix": 1794161843.6188328
+  },
+  "ready": {
+    "runtime": {
+      "version": "0.40.15"
+    },
+    "profile": "devstral-24b-q8",
+    "model": "devstral-small-2:24b-instruct-2512-q8_0",
+    "manifest_sha256": "691a8e03a6ddebb30a33a53c498c8a4a7078dd3e62863e21c07850f7eb9d759a",
+    "context_tokens": 16384,
+    "placement": "gpu",
+    "resources": {
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "vram_bytes": 101974081536,
+      "ram_available_bytes": 186656223232,
+      "disk_free_bytes": 252951359488
+    },
+    "residency": {
+      "models": [
+        {
+          "name": "devstral-small-2:24b-instruct-2512-q8_0",
+          "model": "devstral-small-2:24b-instruct-2512-q8_0",
+          "size": 27606101524,
+          "digest": "691a8e03a6ddebb30a33a53c498c8a4a7078dd3e62863e21c07850f7eb9d759a",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "mistral3",
+            "families": [
+              "mistral3"
+            ],
+            "parameter_size": "24.0B",
+            "quantization_level": "Q8_0"
+          },
+          "expires_at": "2026-11-08T18:02:51.654070182Z",
+          "size_vram": 27606101524,
+          "context_length": 16384,
+          "runner": "llamacpp"
+        }
+      ]
+    },
+    "warmup_output": "OK.",
+    "expires_at_unix": 1794161843.6188328
+  },
+  "evaluator_sha256": "59f7f8d8abf232f8d6ccc6d73018134898bc973f3f186f9eab301b01eceb02b8",
+  "evaluation": {
+    "suite_version": "2026-11-08.2",
+    "scope": "Synthetic gateway/transport contracts and model tool-loop; not full product acceptance",
+    "application_contract": {
+      "missing_credential_denied": true,
+      "selected_model_only": true,
+      "unknown_model_denied": true,
+      "context_override_denied": true,
+      "oversized_output_denied": true,
+      "remote_location_explicit": true,
+      "streaming_sse_complete": true,
+      "stream_cancel_releases_slot": true
+    },
+    "application_contract_passed": true,
+    "model_capability": {
+      "instruction_response": "API_MODEL_OK",
+      "instruction_exact": true,
+      "instruction_usage": {
+        "prompt_tokens": 561,
+        "prompt_tokens_details": {
+          "cached_tokens": 555
+        },
+        "completion_tokens": 4,
+        "total_tokens": 565
+      },
+      "streamed_content": "API_MODEL_OK",
+      "stream_chunks": 4,
+      "cancel_recovery_seconds": 0.611,
+      "tool_workflow": {
+        "passed": true,
+        "actual_file_reads": 1,
+        "final": "FYP_API_dc3b1b11526c08bfd27dad31",
+        "trace": [
+          {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "call_zigwnmu6",
+                "index": 0,
+                "type": "function",
+                "function": {
+                  "name": "file_read",
+                  "arguments": "{\"path\":\"/tmp/fyp-api-fixture-0oobwuks/sample.txt\"}"
+                }
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "content": "FYP_API_dc3b1b11526c08bfd27dad31"
+          }
+        ]
+      }
+    },
+    "model_capability_passed": true,
+    "elapsed_seconds": 12.337
+  },
+  "session_stop_exit_code": 0,
+  "finished_at_utc": "2026-11-08T17:53:11.382787+00:00",
+  "worker_source_archive": "cloud-api-worker-source-20261108.zip"
+}

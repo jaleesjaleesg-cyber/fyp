@@ -1,0 +1,64 @@
+
+[colab] A new version of Colab CLI is available: 0.7.5 (current: 0.7.4)
+[colab] Run 'colab update' to update.
+[colab] To silence this check, set "enable_update_check": false in ~/.config/colab-cli/settings.json
+
+[colab] Creating session 'fyp-m0-qwen8b-20261108'...
+[colab] Session READY (fyp-m0-qwen8b-20261108). Executing experiments/m0/colab_model_poc.py...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json:   0%|          | 0.00/728 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/9.73k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+model.safetensors.index.json:   0%|          | 0.00/32.9k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+FYP_MODEL_JSON_START
+{
+  "started_at_utc": "2026-11-08T16:19:01.565508Z",
+  "model": "Qwen/Qwen3-8B",
+  "openjarvis_revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+  "execution": "Fresh task-scoped Colab GPU VM; remote processing explicitly authorized by owner",
+  "drive_accessed": false,
+  "data": "Synthetic experiment prompt and generated fixture only",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.22.1",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "gpu_vram_bytes": 101974081536,
+  "load_seconds": 59.083,
+  "model_revision": null,
+  "parameter_count": 8190735360,
+  "plain_generation": {
+    "text": "CLOUD_MODEL_OK",
+    "generated_tokens": 5,
+    "seconds": 0.883
+  },
+  "tool_selection": {
+    "text": "<tool_call>\n{\"name\": \"file_read\", \"arguments\": {\"path\": \"/content/fyp-m0/fixture/sample.txt\"}}\n</tool_call>",
+    "generated_tokens": 28,
+    "seconds": 0.503
+  },
+  "tool_execution": {
+    "name": "file_read",
+    "success": true,
+    "content": "marker=FYP_READ_37f76eb71e1e4d7c\n"
+  },
+  "final_answer": {
+    "text": "FYP_READ_37f76eb71e1e4d7c",
+    "generated_tokens": 20,
+    "seconds": 0.354
+  },
+  "outside_directory_denied": true,
+  "peak_gpu_allocated_bytes": 16491905024,
+  "passed": true,
+  "finished_at_utc": "2026-11-08T16:20:17.080331Z"
+}
+FYP_MODEL_JSON_END
+[colab] Stopping session 'fyp-m0-qwen8b-20261108'...
+[colab] Session terminated.

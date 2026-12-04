@@ -1,0 +1,20 @@
+{
+  "engine": "fyp-native",
+  "external_application_required": false,
+  "passed": true,
+  "answer_probe": {
+    "version": 1,
+    "model": "qwen3:1.7b",
+    "passed": true,
+    "seconds": 3.576,
+    "detail": "Real local answer verified",
+    "checked_at": "2026-11-09T01:01:37.119545+00:00"
+  },
+  "conversation_completed": true,
+  "recall_passed": true,
+  "cancellation_seconds": 0.102,
+  "partial_preserved": true,
+  "messages_survive_restart": true,
+  "private_pipe_transport": true,
+  "no_runtime_http_endpoint": true
+}

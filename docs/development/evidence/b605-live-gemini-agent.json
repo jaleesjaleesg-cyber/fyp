@@ -1,0 +1,56 @@
+{
+  "started_at_utc": "2026-11-13T02:34:16.901154+00:00",
+  "finished_at_utc": "2026-11-13T02:34:19.826113+00:00",
+  "passed": true,
+  "live_vendor_endpoint": true,
+  "provider_kind": "gemini",
+  "endpoint_url": "https://generativelanguage.googleapis.com/v1beta/interactions",
+  "residency_region": "Google global AI Studio endpoint (generativelanguage.googleapis.com)",
+  "billing_tier": "free_quota",
+  "store_remote": false,
+  "credential_backend": "profile_vault_0600",
+  "credential_fingerprint": "04314a10db72a039",
+  "model": "gemini-3.5-flash-lite",
+  "total_succeeded_live_api_calls": 2,
+  "probe": {
+    "passed": true,
+    "latency_ms": 1129,
+    "grants_after_probe": 0
+  },
+  "external_responsibility_run": {
+    "grant_scope": "responsibility",
+    "allow_child_calls": false,
+    "allow_local_only": false,
+    "included_project_private_fact": true,
+    "excluded_local_only_fact": true,
+    "run_status": "succeeded",
+    "location_used": "external_provider",
+    "configuration_sha256": "a57e8e0ac256774ff7051a78f8664f039883f6d8a9153fc998b93a809ce4ea58",
+    "mentions_codename": true,
+    "output_excerpt": "The M6 live external agent codename is SENTINEL-605, and ongoing monitoring for future checks continues.",
+    "http_status": 200,
+    "latency_ms": 1462,
+    "input_tokens": 453,
+    "output_tokens": 25,
+    "thought_tokens": 0,
+    "total_tokens": 478,
+    "estimated_cost_usd": 0.0
+  },
+  "revocation_and_isolation_guards": {
+    "child_call_denied_http_status": 403,
+    "post_revoke_responsibility_state": "needs_input",
+    "post_revoke_last_error": "External responsibility grant revoked",
+    "post_revoke_scheduled_wakeups": 0,
+    "post_revoke_restart_refused_http_status": 403,
+    "sibling_local_agent_borrowed_external_grant": false
+  },
+  "secret_hygiene": {
+    "checked_files": [
+      "canonical.sqlite-shm",
+      "canonical.sqlite-wal",
+      "canonical.sqlite",
+      "personal-assistant-export-20261113T023419Z-190404.json"
+    ],
+    "raw_key_bytes_absent": true
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "completed_at_utc": "2026-11-10T00:38:23.635960+00:00",
+  "task": "B304",
+  "run_id": "run_20261109T235701Z_codex_b304_2d0e",
+  "passed": true,
+  "schema_version": 6,
+  "source_check": {
+    "foundation_passed": 253,
+    "frontend_passed": 3,
+    "regressions_passed": 32,
+    "log": ".local/recovery/b304-check-final-retry.log"
+  },
+  "focused_memory_check": {
+    "passed": 19,
+    "log": ".local/recovery/b304-grant-check.log",
+    "includes": [
+      "real Qwen3-1.7B extraction/confirmation/cross-session recall/forgetting",
+      "actual extraction subprocess termination/recovery",
+      "genuine v5 migration/private backup",
+      "native IO cancellation and foreground preemption",
+      "revocation before decode/commit and no automatic regrant"
+    ]
+  },
+  "fresh_source": {
+    "foundation_passed": 241,
+    "foundation_skipped": 12,
+    "frontend_passed": 3,
+    "regressions_passed": 32,
+    "private_state_copied": false,
+    "m0_state_copied": false,
+    "note": "Expected native/model-asset skips. Final runtime modules and tests checked; later builder output wording/documentation only."
+  },
+  "evidence": [
+    "b304-desktop-smoke.json",
+    "b304-desktop-smoke-no-model.json",
+    "b304-fresh-source-check.json"
+  ],
+  "preview": {
+    "path": ".local/product/personal-assistant-preview-linux-x86_64.tar.gz",
+    "sha256": "43302dbab45d61d5aeff6c7bcff4d216ea12d410f8387c3e2a6d31d35dc4eb89",
+    "bytes": 29416286,
+    "verified_files": 42,
+    "unsigned": true
+  },
+  "source_sha256": {
+    "services/supervisor/src/fyp_supervisor/memory.py": "8e5d5592eac3a584b5bea39bc8b3226d7f429c2dafd0a8071750105a100cff6d",
+    "services/supervisor/src/fyp_supervisor/store.py": "f3fdcf2383cab12897797e2f18ab9a6b12dc75d95924304e34fe47ac1ba39f3d",
+    "services/supervisor/src/fyp_supervisor/policy.py": "04fcf8273d45eb8c400aa08568226044a545bd80d1be66e2b5abfb1e8f0ed827",
+    "services/supervisor/src/fyp_supervisor/native_runtime.py": "80648980ed5788c30424094a0a146788063c24d8ed07bfa063bd2bd0714a1ef9",
+    "services/supervisor/src/fyp_supervisor/conversations.py": "d2155b17b58b0e399efc5d9a3ccf8a509042e9f090ae8938bf6613805a9e9847",
+    "services/supervisor/src/fyp_supervisor/context.py": "4ecd8fe3c6d2f8749e597b5aca24a5e333f995b073c8c947a35a5a86e4eb4f85",
+    "services/supervisor/src/fyp_supervisor/api.py": "8102f70060943e068542f8d8323124cb13acca2b2cedba4856ce6091451b74d1",
+    "packages/contracts/src/fyp_contracts/models.py": "e67b138ba86796ae9b174211482b57e7c92c5d7f611d83f3ac42ff5adbc01bb9",
+    "packages/contracts/schema.json": "38cc879136ffc1e57137e16bfe8effe9353d153054cfc20db2466ff59f0ff299",
+    "apps/desktop/src/generated/contracts.ts": "3a88bb144b0f57d6f03932412784054f19366698847df4a2debd7df1642e75f1",
+    "apps/desktop/src-tauri/src/main.rs": "0656f9baf6cc3f9add6b1bb95a4d583b303527a6ac734aa753cf48054e43f2f4",
+    "apps/desktop/src/smoke.ts": "cb637e1d213a535d9a2f7b4ee7b144b8271b19ae238f51c74d96e5feccbc9ac6",
+    "scripts/smoke_desktop.py": "0558ebc483d420a7785e71e02e419162d0f97583a86c5b8af102eff43154e8d2",
+    "scripts/build_desktop.py": "e3447b2fa85950f01beec8ba6bacf04b8bb863687f0812431f0c94cfdb907c14",
+    "tests/foundation/test_conversations.py": "265eba740f7788fe78cd25c47f73c729585776898c178948f1dc7059aa33c5f7",
+    "tests/foundation/test_model_variants.py": "dc6f3e5f6367971277ef24a6121338786abcd5febe1e3a72b5838aa080ea99f7",
+    "tests/foundation/test_history.py": "ca775816934414e10016b29bc769f603a544f311ab0963924b03fc72e7481457",
+    "tests/foundation/test_workspaces.py": "6e1bc9aa85c606bbfceea821a2ea559efad64b410facf16a706041262e0c0716",
+    "tests/foundation/test_context.py": "3398df3ee2294486f80ce80250905bb90f29f9374e26efae767c87181f9f14e3",
+    "tests/foundation/test_memory.py": "c1dd1dd629789b98f28d92783c63823925735c34d1b5874df0b4a1c8e93c09af"
+  },
+  "findings": {
+    "resolved": [
+      "FLG-032",
+      "FLG-033",
+      "FLG-035"
+    ],
+    "mapped": {
+      "FLG-034": "B305 ordinary desktop controls"
+    },
+    "B306_addendum": "Preserve suppression/correction/deletion on portable restore; imported commands/grants must not become fresh authority."
+  },
+  "earlier_attempts": {
+    "first_full_check": "251 passed before final grant review; final check adds two revocation cases",
+    "final_check_first_attempt": "252 passed / 1 monitor test timing failure; test now waits for the whole updates/discovery cycle, not an intermediate checked_at; no model-monitor runtime behavior changed. Failed log retained at .local/recovery/b304-check-final.log",
+    "first_packaged_pass": "Retained privately before final grant guard; superseded by final rebuilt archive evidence"
+  },
+  "limitations": [
+    "Backend/native bridge complete; ordinary Memory/project management UI is B305, M3 not complete.",
+    "Known-provenance future-context suppression is not full raw-history/backups/semantic all-copy erasure; B306 remains open.",
+    "Fact quote validation proves source text, not truth or semantic relevance; proposals require owner confirmation.",
+    "Embeddings disabled; idle-unloaded model is not awakened for extraction; automatic work runs only while supervisor is open.",
+    "No fresh visual/accessibility audit in B304; UI controls not yet delivered.",
+    "No new upstream/dependency/cloud/Drive/external AI/GPU qualification."
+  ],
+  "documentation_check": {
+    "local_file_links_resolved": 161,
+    "unique_development_task_ids": 49,
+    "B304": "Done",
+    "B305": "Ready",
+    "B306": "Planned",
+    "owned_runtime_test_processes_remaining": false
+  }
+}

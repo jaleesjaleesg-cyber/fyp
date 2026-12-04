@@ -1,0 +1,60 @@
+{
+  "task": "B204",
+  "verified_at_utc": "2026-11-09T11:06:00Z",
+  "run_id": "run_20261109T031603Z_antigravity_m2_review",
+  "checks": {
+    "mid_stream_cancellation": {
+      "passed": true,
+      "mechanism": "Conversations.cancel -> holder['cancel'] -> NativeRuntime.cancel_active (SIGUSR1) + timeout/stop fallback",
+      "real_native_worker_tested": true,
+      "partial_tokens_preserved": true,
+      "worker_reused_without_restart": true
+    },
+    "oom_and_context_failure_handling": {
+      "passed": true,
+      "distinct_failure_kind": "out_of_memory",
+      "modes_verified": [
+        "load_oom",
+        "ctx_oom",
+        "gen_oom_frame",
+        "gen_sigkill_oom",
+        "real_native_worker_context_budget_exceeded",
+        "log_offset_scoped_per_worker_spawn"
+      ],
+      "recovery_guidance_surfaced": true,
+      "no_blind_auto_restart_on_oom": true
+    },
+    "bounded_local_auto_restart": {
+      "passed": true,
+      "max_restarts": 2,
+      "exponential_backoff": true,
+      "stops_on_crash_loop": true,
+      "retries_when_recovery_probe_or_load_crashes": true,
+      "resets_after_successful_turn_or_explicit_action": true
+    },
+    "app_managed_idle_unload": {
+      "passed": true,
+      "setting": "idle_unload_minutes",
+      "default_minutes": 30,
+      "unloads_when_idle_and_not_busy": true,
+      "auto_reloads_on_next_message_with_or_without_prior_status_poll": true
+    },
+    "no_external_fallback_and_offline_assets": {
+      "passed": true,
+      "simulated_provider_env_vars_ignored_and_stripped": [
+        "OPENAI_API_KEY",
+        "OPENAI_BASE_URL",
+        "ANTHROPIC_API_KEY",
+        "GEMINI_API_KEY",
+        "DEEPSEEK_API_KEY",
+        "OLLAMA_HOST",
+        "HTTP_PROXY",
+        "HTTPS_PROXY"
+      ],
+      "zero_outbound_sockets_on_failure": true,
+      "frontend_assets_offline_only": true
+    }
+  },
+  "pytest_file": "tests/foundation/test_b204_resilience.py",
+  "pytest_passed": 14
+}

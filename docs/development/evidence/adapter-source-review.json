@@ -1,0 +1,144 @@
+[
+  {
+    "repository": "deepseek-ai/deepseek-harness",
+    "revision": "fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159",
+    "path": "package.json",
+    "sha256": "805ddd9dce6f9c80b7050e2c9938f423088e422b31dec9bc53128e35c6e664d2",
+    "bytes": 19933,
+    "url": "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/package.json"
+  },
+  {
+    "repository": "deepseek-ai/deepseek-harness",
+    "revision": "fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159",
+    "path": "packages/acp/acp/src/index.ts",
+    "sha256": "42cbfcdf68633b508b95397be395e8d6fb40c61d37ea2a298a5c176f3ce25789",
+    "bytes": 22220,
+    "url": "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/packages/acp/acp/src/index.ts"
+  },
+  {
+    "repository": "deepseek-ai/deepseek-harness",
+    "revision": "fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159",
+    "path": "packages/acp/acp/src/session.ts",
+    "sha256": "471cab9dfdb6b3332b5bd6f3b9574a6d785911a06f1c922fe1117bc4ea416058",
+    "bytes": 21234,
+    "url": "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/packages/acp/acp/src/session.ts"
+  },
+  {
+    "repository": "deepseek-ai/deepseek-harness",
+    "revision": "fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159",
+    "path": "packages/acp/acp/src/updates.ts",
+    "sha256": "b4c48504777ad309b3b461d92275a39add79914f9202f9d94ff1c29e9e561d0d",
+    "bytes": 3708,
+    "url": "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/packages/acp/acp/src/updates.ts"
+  },
+  {
+    "repository": "deepseek-ai/deepseek-harness",
+    "revision": "fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159",
+    "path": "packages/acp/acp/README.md",
+    "sha256": "f72402f208acd96fa65359cd8ea083e3944c7f30b0f835eb9fd2ce1705bf432b",
+    "bytes": 13587,
+    "url": "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/packages/acp/acp/README.md"
+  },
+  {
+    "repository": "deepseek-ai/deepseek-harness",
+    "revision": "fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159",
+    "path": "SAFETY.md",
+    "sha256": "62075bb51e0f7790441e7722ff12063107b4866019332e71ef01b63b6f880fee",
+    "bytes": 1673,
+    "url": "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/SAFETY.md"
+  },
+  {
+    "repository": "openclaw/openclaw",
+    "revision": "5551bce7479a27abe4429ed8867373c9029f669f",
+    "path": "package.json",
+    "sha256": "a34c54ac2c38bed63f5410d8c466518466b85ad44c99ef2bd88e03c159e584c2",
+    "bytes": 155676,
+    "url": "https://github.com/openclaw/openclaw/blob/5551bce7479a27abe4429ed8867373c9029f669f/package.json"
+  },
+  {
+    "repository": "openclaw/openclaw",
+    "revision": "5551bce7479a27abe4429ed8867373c9029f669f",
+    "path": "docs/concepts/architecture.md",
+    "sha256": "974378bf14d9aef9d9a336282def036a19853200222237360317ec57aa1afd38",
+    "bytes": 7836,
+    "url": "https://github.com/openclaw/openclaw/blob/5551bce7479a27abe4429ed8867373c9029f669f/docs/concepts/architecture.md"
+  },
+  {
+    "repository": "openclaw/openclaw",
+    "revision": "5551bce7479a27abe4429ed8867373c9029f669f",
+    "path": "docs/plugins/sdk-agent-harness/sessions-and-results.md",
+    "sha256": "1547eee31a3212347c0d393caf1ed92f1d65444d8c54e0f0bbff162b54a2366a",
+    "bytes": 25624,
+    "url": "https://github.com/openclaw/openclaw/blob/5551bce7479a27abe4429ed8867373c9029f669f/docs/plugins/sdk-agent-harness/sessions-and-results.md"
+  },
+  {
+    "repository": "openclaw/openclaw",
+    "revision": "5551bce7479a27abe4429ed8867373c9029f669f",
+    "path": "docs/plugins/sdk-agent-harness/user-input-and-execution.md",
+    "sha256": "2a9a9516b3b8d1e683503170e50035d453d2e053f3d0b13a46391af14674fd27",
+    "bytes": 20924,
+    "url": "https://github.com/openclaw/openclaw/blob/5551bce7479a27abe4429ed8867373c9029f669f/docs/plugins/sdk-agent-harness/user-input-and-execution.md"
+  },
+  {
+    "repository": "openclaw/openclaw",
+    "revision": "5551bce7479a27abe4429ed8867373c9029f669f",
+    "path": "src/gateway/server-methods/chat.ts",
+    "sha256": "84ebfa7baa1badce812568f9444c79fc1aa0a0f29ac138435ad4049073e7676d",
+    "bytes": 3234,
+    "url": "https://github.com/openclaw/openclaw/blob/5551bce7479a27abe4429ed8867373c9029f669f/src/gateway/server-methods/chat.ts"
+  },
+  {
+    "repository": "open-jarvis/OpenJarvis",
+    "revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+    "path": "src/openjarvis/engine/_discovery.py",
+    "sha256": "e06d397fb612cd1118e1732f35d70a88bcc179cf815241dd3d821bf696e8f8c3",
+    "bytes": 9396,
+    "url": "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/src/openjarvis/engine/_discovery.py",
+    "matches_git_object": true
+  },
+  {
+    "repository": "open-jarvis/OpenJarvis",
+    "revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+    "path": "src/openjarvis/engine/ollama.py",
+    "sha256": "b53d5930ddf64fabb9eb59a4ef1057221040d28e16dbd1283e40f7dd4188f1fb",
+    "bytes": 22894,
+    "url": "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/src/openjarvis/engine/ollama.py",
+    "matches_git_object": true
+  },
+  {
+    "repository": "open-jarvis/OpenJarvis",
+    "revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+    "path": "src/openjarvis/engine/_http_async.py",
+    "sha256": "76255f9e5cf74f3a4a64d9564c1daea8d39ba779661b8d887bdb0c731f74de35",
+    "bytes": 5134,
+    "url": "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/src/openjarvis/engine/_http_async.py",
+    "matches_git_object": true
+  },
+  {
+    "repository": "open-jarvis/OpenJarvis",
+    "revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+    "path": "src/openjarvis/tools/llm_tool.py",
+    "sha256": "24131f4d962147c58799e343074c4e0d57011cb5bca095477c4a764ed8af8071",
+    "bytes": 2919,
+    "url": "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/src/openjarvis/tools/llm_tool.py",
+    "matches_git_object": true
+  },
+  {
+    "repository": "open-jarvis/OpenJarvis",
+    "revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+    "path": "src/openjarvis/tools/agent_tools.py",
+    "sha256": "0d5ae84b2f65cadbaa558790582e07168805e88dbbf50fdb6425a2a527484dea",
+    "bytes": 9924,
+    "url": "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/src/openjarvis/tools/agent_tools.py",
+    "matches_git_object": true
+  },
+  {
+    "repository": "open-jarvis/OpenJarvis",
+    "revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+    "path": "src/openjarvis/agents/orchestrator.py",
+    "sha256": "54d730bc9401dc07b1a7c0305883fb861fd501381bfce3aa738c3b0be87718e3",
+    "bytes": 20284,
+    "url": "https://github.com/open-jarvis/OpenJarvis/blob/d77e0f92776a01f51655eb95ca87751def34efee/src/openjarvis/agents/orchestrator.py",
+    "matches_git_object": true
+  }
+]

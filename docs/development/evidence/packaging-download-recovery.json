@@ -1,0 +1,17 @@
+{
+  "discarded_private_incomplete_artifacts": [
+    {
+      "file": "exiv2-0.28.9-1.fc44.x86_64.rpm",
+      "bytes": 1462272,
+      "sha256": "ba1685ad39687a0c9c8657b78f9efdac3e9980b5bf1e341183dae1ba15dcc44f",
+      "reason": "Interrupted acquisition did not pass RPM signature/digest verification"
+    },
+    {
+      "file": "exiv2-libs-0.28.9-1.fc44.x86_64.rpm",
+      "bytes": 589824,
+      "sha256": "8678afb815a3a019e22a6d4df733510b5e91ee76744e8cabccc01065bde5ffac",
+      "reason": "Interrupted acquisition did not pass RPM signature/digest verification"
+    }
+  ],
+  "signature_checks_bypassed": false
+}

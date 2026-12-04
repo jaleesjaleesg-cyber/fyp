@@ -1,0 +1,44 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - link "Personal assistant" [ref=e5] [cursor=pointer]:
+      - /url: "#main"
+      - generic [aria-hidden] [ref=e6]: p
+      - text: Personal assistant
+    - paragraph [ref=e7]: WORKSPACE
+    - navigation "Workspace" [ref=e8]:
+      - button "Chat …" [ref=e9] [cursor=pointer]:
+        - text: Chat
+        - generic [ref=e10]: …
+      - button "Activity —" [ref=e11] [cursor=pointer]:
+        - text: Activity
+        - generic [ref=e12]: —
+      - button "Models —" [ref=e13] [cursor=pointer]:
+        - text: Models
+        - generic [ref=e14]: —
+      - button "Memory" [disabled] [ref=e15]
+      - button "Responsibilities" [disabled] [ref=e16]
+    - generic [ref=e17]:
+      - text: Local service disconnected
+      - paragraph [ref=e19]: Development preview
+  - main [ref=e20]:
+    - generic [ref=e21]:
+      - generic [ref=e22]: Chat
+      - generic [ref=e23]: On this device
+    - generic [ref=e24]:
+      - region [ref=e25]:
+        - generic [ref=e26]:
+          - heading "Conversations" [level=2] [ref=e27]
+          - button "New" [ref=e28] [cursor=pointer]
+        - paragraph [ref=e29]: Your conversations will appear here.
+      - region "Conversation" [ref=e30]:
+        - status [ref=e31]: This browser preview shows the interface. Open the desktop app to talk to your assistant.
+        - generic [ref=e33]:
+          - heading "What can I help with?" [level=3] [ref=e34]
+          - paragraph [ref=e35]: Everything you write here is answered by a model running on this device and saved here. Nothing is sent online.
+        - generic [ref=e36]:
+          - generic [ref=e37]: Message
+          - textbox "Message" [ref=e38]:
+            - /placeholder: Waiting for the local engine…
+          - generic [ref=e39]:
+            - generic [ref=e40]: On this device
+            - button "Send" [disabled] [ref=e41]

@@ -1,0 +1,81 @@
+{
+  "started_at_unix": 1794167513.5227518,
+  "existing_services_before": {
+    "count": 10,
+    "sha256": "cae4832db010ab40a56ed240a4b584499f311e5b6377eba105925de5784f90be"
+  },
+  "resource_limits": {
+    "memory_bytes": 536870912,
+    "cpu_quota_percent": 25,
+    "tasks": 32,
+    "runtime_max_seconds": 45
+  },
+  "private_network": true,
+  "run_user": "nobody",
+  "phases": [
+    {
+      "phase": "first",
+      "exit_code": 0,
+      "stderr": "",
+      "result": {
+        "protocol_version": 1,
+        "component": "packaging-probe",
+        "frozen": true,
+        "python_version": "3.11.15",
+        "sqlite_version": "3.53.1",
+        "native_retrieval": true,
+        "native_delete": true,
+        "persistent_runs": 1,
+        "model_loaded": false,
+        "product_server": false,
+        "isolation": {
+          "uid": 65534,
+          "network_namespace": "net:[4026532962]",
+          "ipv4_default_route_present": false,
+          "memory_max": "536870912",
+          "cpu_max": "25000 100000"
+        }
+      },
+      "isolation_verified": true
+    },
+    {
+      "phase": "restart",
+      "exit_code": 0,
+      "stderr": "",
+      "result": {
+        "protocol_version": 1,
+        "component": "packaging-probe",
+        "frozen": true,
+        "python_version": "3.11.15",
+        "sqlite_version": "3.53.1",
+        "native_retrieval": true,
+        "native_delete": true,
+        "persistent_runs": 2,
+        "model_loaded": false,
+        "product_server": false,
+        "isolation": {
+          "uid": 65534,
+          "network_namespace": "net:[4026532962]",
+          "ipv4_default_route_present": false,
+          "memory_max": "536870912",
+          "cpu_max": "25000 100000"
+        }
+      },
+      "isolation_verified": true
+    }
+  ],
+  "passed": true,
+  "owned_files_removed": true,
+  "existing_services_after": {
+    "count": 10,
+    "sha256": "cae4832db010ab40a56ed240a4b584499f311e5b6377eba105925de5784f90be"
+  },
+  "existing_services_unchanged": true,
+  "finished_at_unix": 1794167514.8010364,
+  "artifact_sha256": "3d364b05143e8c28be8d29f3242bf6a161967af69e8896361a0160827d4405b9",
+  "source_sha256": {
+    "run_vps_probe.py": "b159566dad500c490ce6fbf3e2b3c5a2e514e718ceb0b8c3d2853aa61bf45e69",
+    "vps_payload.py": "0b6ccf74c62cc1fb7049f43c09d6d44f4986250f00dfc7728521d730747e029b",
+    "service.py": "00af02fe208f9babb8cc23b3d222e0664d668c8c017ec9d3b49f353c164307e3"
+  }
+}

@@ -1,0 +1,1172 @@
+{
+  "packages": [
+    {
+      "file": "ModemManager-glib-1.24.2-3.fc44.x86_64.rpm",
+      "bytes": 345976,
+      "sha256": "7b0dbb4b78031a2434480c1b391711e578579b616c184095e2dc2d032f22261b",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "OpenCL-ICD-Loader-3.0.6-7.20250722gitad770a1.fc44.x86_64.rpm",
+      "bytes": 36976,
+      "sha256": "cb890f69453b0cacdca891884a165ddfc9bff229e78c9f6b91adf7ac2b86c37d",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "abattis-cantarell-vf-fonts-0.301-17.fc44.noarch.rpm",
+      "bytes": 123255,
+      "sha256": "720fbca1cdaf0e5e4cc388402f5de012c9e26eff129d13dd89560d2eea96585c",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "abseil-cpp-20260107.1-1.fc44.x86_64.rpm",
+      "bytes": 818797,
+      "sha256": "3d4abe07c1e90aea7d20d09be96ba5d056bc81c5a80863e52fdcd7ee747e2c34",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "adobe-source-code-pro-fonts-2.042.1.062.1.026-9.fc44.noarch.rpm",
+      "bytes": 825656,
+      "sha256": "7c84ff93622a947d9720052cd1058ca325d6c5e09589c8ff75279d99cf6a7579",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "adwaita-cursor-theme-50.0-1.fc44.noarch.rpm",
+      "bytes": 389809,
+      "sha256": "6d46cf5017b77db42f9bfecf3866c193c91b49c1a364c23855efa072ba2be537",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "adwaita-icon-theme-50.0-1.fc44.noarch.rpm",
+      "bytes": 414576,
+      "sha256": "e0a8a851b955b2b98f94fc159abcec0139d0c936d6de50ca2a21c8ffe798d2f7",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "adwaita-icon-theme-legacy-46.2-7.fc44.noarch.rpm",
+      "bytes": 2598925,
+      "sha256": "a07ea59c0d1a711a2e5a582ad5e98e1c582851b6ed83db5d2b031a06cf5c713d",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "adwaita-mono-fonts-50.0-1.fc44.noarch.rpm",
+      "bytes": 1474483,
+      "sha256": "1c47c3a3aaf667145a951e495b3e7cb221528a781ec29ea156cfd9d20622017e",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "adwaita-sans-fonts-50.0-1.fc44.noarch.rpm",
+      "bytes": 783228,
+      "sha256": "ee1e403f5f3af41ba821f020eeb23b53aadf81e43c96ccf77cbe6968c5960964",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "alsa-lib-1.2.16.1-1.fc44.x86_64.rpm",
+      "bytes": 579276,
+      "sha256": "05d9c51183de8b254df47f09ef1c63419eee3e2caea6452f1b39f10b2a22a9fe",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "alternatives-1.33-5.fc44.x86_64.rpm",
+      "bytes": 41829,
+      "sha256": "0179df0fadb4de141ec94d765a539cf4ebfaf986de19b7a81850a1ed324d290c",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "aribb24-1.0.3^20160216git5e9be27-5.fc44.x86_64.rpm",
+      "bytes": 41507,
+      "sha256": "73e33dfa76f9cb0b49ff47340c219e76d5cb35d7274c71131f82cad5d3f88847",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "at-spi2-atk-2.60.7-1.fc44.x86_64.rpm",
+      "bytes": 91740,
+      "sha256": "b47e84f526970b6dff9afec40c15b5d9c3da025259b5db1691d513634d75614e",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "at-spi2-atk-devel-2.60.7-1.fc44.x86_64.rpm",
+      "bytes": 11758,
+      "sha256": "381082d050d3673634c3285eda7e5b77ea9720d12edc2d046c5ff1435a6be77a",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "at-spi2-core-2.60.7-1.fc44.x86_64.rpm",
+      "bytes": 411711,
+      "sha256": "1efec17c9c468d6572101e411211b8d4e285d3a1cdb155f8a2248d6187b1a162",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "at-spi2-core-devel-2.60.7-1.fc44.x86_64.rpm",
+      "bytes": 369623,
+      "sha256": "8093c9528548078c1e61548d4a83239f9a747b2240178b5c987f290efcd91b3f",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "atk-2.60.7-1.fc44.x86_64.rpm",
+      "bytes": 84396,
+      "sha256": "d6f4034db9cdeb4c5c1526bf448407857d3bb0f1b9dbb4cd0f4b536611149c76",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "atk-devel-2.60.7-1.fc44.x86_64.rpm",
+      "bytes": 459554,
+      "sha256": "192912b33d09219b0ab59df95d93041e5c5dac6a46c348d4ffe5f96334ab1359",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "audit-libs-4.2.1-1.fc44.x86_64.rpm",
+      "bytes": 147056,
+      "sha256": "62a4d7ff91d2115e539b8bcac21c711b591837e1a23ca0be5718c1be788129b5",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "avahi-glib-0.9~rc2-8.fc44.x86_64.rpm",
+      "bytes": 15751,
+      "sha256": "060082046613ccf33a065c7569980dea69883c5803d36c171fb774e1e7517ce1",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "avahi-libs-0.9~rc2-8.fc44.x86_64.rpm",
+      "bytes": 73417,
+      "sha256": "e1d6490ad8c79ae5047a8cbd822938221242e923082082cde784090bee5f6dcb",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "bash-5.3.9-3.fc44.x86_64.rpm",
+      "bytes": 1985877,
+      "sha256": "2ccb046d638f5ad23f5613222a78ee71067dc43f0bdf03b60ce311536bc4bed5",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "bluez-libs-5.87+1.git8750129efca8-1.fc44.x86_64.rpm",
+      "bytes": 86652,
+      "sha256": "ce4ede3dc030681463240d77a41e2c66ebb930d05d2e82ff550eecc7c0cf2c4f",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "brotli-1.2.1-1.fc44.x86_64.rpm",
+      "bytes": 24337,
+      "sha256": "959d5818dcc5ce06056430f4c5b759368b23c4b8a24586dd22243736dff2bee0",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "brotli-devel-1.2.1-1.fc44.x86_64.rpm",
+      "bytes": 35045,
+      "sha256": "f42e52d83c035b238201ef8de19c63f73a905ec67fe5a6d8cddccd0194f4053b",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "bubblewrap-0.12.0-1.fc44.x86_64.rpm",
+      "bytes": 68528,
+      "sha256": "708b8d1de44ea16057b8ca8fcf517f3a6f176aa0e65a6bc6e38a694d0b9f8a1d",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "bzip2-devel-1.0.8-23.fc44.x86_64.rpm",
+      "bytes": 218808,
+      "sha256": "51dfcd8c5c61b102b9950b3511ca4e7353896ab473c3f2ff16aa17eec11dbefc",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "bzip2-libs-1.0.8-23.fc44.x86_64.rpm",
+      "bytes": 44832,
+      "sha256": "ead652ccea75f1345305c82e97759a360da5e4f46b2f1862a18ebf0f8547d2b9",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "ca-certificates-2026.2.92_v9.0.319-2.fc44.noarch.rpm",
+      "bytes": 1003880,
+      "sha256": "ce1202707eb5df4bb506202c94f4fdc948a51ab044e7f7ead3ddd5e54dd8bde5",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "cairo-1.18.6-1.fc44.x86_64.rpm",
+      "bytes": 775828,
+      "sha256": "769182b915461b81160b9c2f67565b1c85c4fb00bfafa8ca21c0cc710b8717e5",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "cairo-devel-1.18.6-1.fc44.x86_64.rpm",
+      "bytes": 196334,
+      "sha256": "a09599af3d9b175195ab1d72c27bc51faf69cc670d55236966c890f2af328e8c",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "cairo-gobject-1.18.6-1.fc44.x86_64.rpm",
+      "bytes": 17296,
+      "sha256": "070da44fde8d004f2c2a9150f5bec4fa5d46a8c75b887288dd3c83a804a8dd3c",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "cairo-gobject-devel-1.18.6-1.fc44.x86_64.rpm",
+      "bytes": 11159,
+      "sha256": "81ce3235adb1abbdd3436b978e3562498a7776fca5d11ac645be273c45316f0a",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "cdparanoia-libs-10.2-50.fc44.x86_64.rpm",
+      "bytes": 57312,
+      "sha256": "31932adbec0ff45b5863dcf6b55f410b25e0f22a85eb9e8de3d197cc9aa8e58a",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "cjson-1.7.19-1.fc44.x86_64.rpm",
+      "bytes": 33386,
+      "sha256": "31053341f0327df941e146c96e7002f9b28859833e2ef301038b7ab4d223f094",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "cmake-filesystem-4.3.0-1.fc44.x86_64.rpm",
+      "bytes": 15352,
+      "sha256": "1f80541ec3a638a822817170e8f1390f596a9f100067f3cb12bd8dce35093622",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "codec2-1.2.0-9.fc44.x86_64.rpm",
+      "bytes": 659756,
+      "sha256": "4a469d1410e6ca824fde815509a1d8ccb38054fdc224e3c7b084ffebfacd2ae4",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "colord-libs-1.4.8-4.fc44.x86_64.rpm",
+      "bytes": 239281,
+      "sha256": "7d501d9060ab6d6a6af5aa0cd662494b74bdcb66fd84c4b58e1378d1cb1e57c2",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "coreutils-9.10-5.fc44.x86_64.rpm",
+      "bytes": 1237923,
+      "sha256": "3c8b2c0b3f3e604c78d991a6569ed98a0dbd496bcf54bded2f62649a4e174073",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "coreutils-common-9.10-5.fc44.x86_64.rpm",
+      "bytes": 2235117,
+      "sha256": "042f818350a1b12fc7e7ede9255bafdc9248fabd9001452a062aebe75521a4c9",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "cracklib-2.10.3-1.fc44.x86_64.rpm",
+      "bytes": 98240,
+      "sha256": "d44fb8d9feac4b9c20106d56570cd50932a9718f274da73f75d02f124feaaba1",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "cracklib-dicts-2.10.3-1.fc44.x86_64.rpm",
+      "bytes": 3824579,
+      "sha256": "57429a7b23dee145066bf6402d34f49826a9b19c49535c7f9fe7fa65f97313a6",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "crypto-policies-20251128-3.git19878fe.fc44.noarch.rpm",
+      "bytes": 100658,
+      "sha256": "bc91e5ceafb7c9884654dc86da14187493a16cec8e6a279d625efb0e3aa4d005",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "crypto-policies-scripts-20251128-3.git19878fe.fc44.noarch.rpm",
+      "bytes": 136469,
+      "sha256": "bbdc36dae62bfddf5fcfab5ae115d06b32ef7364f83d5005d3a544ad9b4016ee",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "cryptsetup-libs-2.8.8-1.fc44.x86_64.rpm",
+      "bytes": 644372,
+      "sha256": "76b604d13be697c0e82c6c2b441d361ba1da6d3854e37c01e96461b653dbdb37",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "cups-filesystem-2.4.19-3.fc44.noarch.rpm",
+      "bytes": 12613,
+      "sha256": "c22453b8ceac85980ad8cff7f7561a380d56bb281fd6d58d14a6e508d8b5ebd5",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "cups-libs-2.4.19-3.fc44.x86_64.rpm",
+      "bytes": 276733,
+      "sha256": "60eba21016672a37f0002048b7363a0fe1c92df86412463203d76e9984f7c907",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "cyrus-sasl-lib-2.1.28-35.fc44.x86_64.rpm",
+      "bytes": 819940,
+      "sha256": "0175ce156be22a2d129754c74ad0089d02a94a5255cec33320b51c2cc884c47e",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "dbus-broker-37-8.fc44.x86_64.rpm",
+      "bytes": 183096,
+      "sha256": "9cdd6cc622610ca0c3b9c72242e1787811524f506b77fb00e0367baec660e179",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "dbus-common-1.16.2-1.fc44.noarch.rpm",
+      "bytes": 14517,
+      "sha256": "e4bf3a067db6424b9cd06259de46b8719bd34bc0dac90a8861245f6e3e9e3aac",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "dbus-devel-1.16.2-1.fc44.x86_64.rpm",
+      "bytes": 39730,
+      "sha256": "6d76379b1188411d025a56b452d889e1a3cf982dc9beefdf7723c1017f119c05",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "dbus-libs-1.16.2-1.fc44.x86_64.rpm",
+      "bytes": 158816,
+      "sha256": "7feb93ce981ee35dc4a2d7f960a1077bf7656bc439335ff49bf51dfa0ddbd236",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "dconf-0.49.0-5.fc44.x86_64.rpm",
+      "bytes": 116068,
+      "sha256": "018f6fac7f46d9a81d8bbafc25b69e5dec5664a901612f19bd48628eea77a3a6",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "default-fonts-core-sans-4.3-1.fc44.noarch.rpm",
+      "bytes": 29927,
+      "sha256": "ef62e81c9f1c6169e2fbd49b21858aed159198e26d80ff5e62ec72577c8a58e0",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "device-mapper-1.02.212-2.fc44.x86_64.rpm",
+      "bytes": 144499,
+      "sha256": "d559d7d859ef61fc8676e8dda182ad8df88aac68fc64dea195076dae93210cc4",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "device-mapper-libs-1.02.212-2.fc44.x86_64.rpm",
+      "bytes": 191119,
+      "sha256": "faaf83a68262d5bff1e09ae4f7b5596b1acd349b410b3cf3baf7d73e80017b2a",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "diffutils-3.12-5.fc44.x86_64.rpm",
+      "bytes": 404803,
+      "sha256": "45001ec4ea4d2c56a879ad55dc94c426525100bfa421f2ed41224ed08adb9cc3",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "duktape-2.7.0-11.fc44.x86_64.rpm",
+      "bytes": 176145,
+      "sha256": "90b487eae6fbf2636b575eedda6c752b58bd5e4b6b24c7dabcb8d74c6319a1f3",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "elfutils-debuginfod-client-0.197-1.fc44.x86_64.rpm",
+      "bytes": 47807,
+      "sha256": "7219cc9cd7298e53706354752d5a522b24504b68d5965d142b350274de533100",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "elfutils-default-yama-scope-0.197-1.fc44.noarch.rpm",
+      "bytes": 11765,
+      "sha256": "4a91725f8a7a72b978a1cf973c9cb07f3df8c21b3b7bb13746ee83e7432d9189",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "elfutils-libelf-0.197-1.fc44.x86_64.rpm",
+      "bytes": 271465,
+      "sha256": "5b0a10ade2007973118d99278103a8f411d3df8f734ba3d49639350bbaeec273",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "elfutils-libs-0.197-1.fc44.x86_64.rpm",
+      "bytes": 291927,
+      "sha256": "f4a4c6c2c621151eb4ceee0fba68a932668a60337ceb3a6a78fed4bffcfa084b",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "enchant2-2.8.21-1.fc44.x86_64.rpm",
+      "bytes": 97730,
+      "sha256": "6cb3670e35dedba10c077f7490805d831c1256e1d6903d0d1b96f5ec8318cbd3",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "exempi-2.6.4-9.fc44.x86_64.rpm",
+      "bytes": 625689,
+      "sha256": "215c52e5b51fb1118ca3e8575fb7e9d1055f1e5781646db10c4a9bb71868e78c",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "fontconfig-devel-2.17.0-4.fc44.x86_64.rpm",
+      "bytes": 173030,
+      "sha256": "c071f0ef2352d7c54b96002b9cd375e0a7303079a57dca1c7113184b685f0e12",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "freetype-devel-2.14.3-1.fc44.x86_64.rpm",
+      "bytes": 1088249,
+      "sha256": "50230e54c1508930ef5bec575c87d38b5df8a6dac8dcd78478eaa50bcd6dbd75",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "fribidi-devel-1.0.16-4.fc44.x86_64.rpm",
+      "bytes": 30081,
+      "sha256": "8a37cdf2b0c86b42ee1927301f7174240e432d0a90ace4dd1c08027f59a9b295",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "gdk-pixbuf2-devel-2.44.6^really2.44.4-3.fc44.x86_64.rpm",
+      "bytes": 378904,
+      "sha256": "bf705210d5ae9def68a764f64e2f4b4e3c6cc5ed3ff1ec336d63c02ace10cf62",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "gi-docgen-fonts-2026.1-3.fc44.noarch.rpm",
+      "bytes": 9461,
+      "sha256": "d1fa455cf8a22363466799c7ddbae91341c9cfc721b3aaeef52f3bbf95c5faf8",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "glfw-3.4-6.fc44.x86_64.rpm",
+      "bytes": 134780,
+      "sha256": "6c9a47f342c3e87f21dd7367dec762596df4efef6d88b0fe174b1308615abeee",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "glib2-2.88.4-1.fc44.x86_64.rpm",
+      "bytes": 3300633,
+      "sha256": "52d8b35294ca2bf4f19e18735645c760d7335122673e1cac007287303ec83a01",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "glib2-devel-2.88.4-1.fc44.x86_64.rpm",
+      "bytes": 1574888,
+      "sha256": "e27a273c0cb69376c227feaf5888b2c6d5c61ff420fcd68cae6c9611c4a4ebf0",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "glycin-devel-2.1.5-1.fc44.x86_64.rpm",
+      "bytes": 25528,
+      "sha256": "aa2646dfe2dc665f0da6800359bd8acf6f162d1c1af37c825dec07c6bd55f258",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "graphite2-devel-1.3.14-20.fc44.x86_64.rpm",
+      "bytes": 21088,
+      "sha256": "156052578491e4f20ee2b3580e73580710baafb5946de0539134c0a52fb56702",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "gtk3-devel-3.24.52-2.fc44.x86_64.rpm",
+      "bytes": 4519171,
+      "sha256": "f14ba4fdc1a2fe4665d4aa12e5b03544b4ce22150dc4a14790dcffec5735497c",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "harfbuzz-cairo-14.1.0-2.fc44.x86_64.rpm",
+      "bytes": 32517,
+      "sha256": "25c7378ae01bd0c68269d65714c8509859dd6059184110885921315e80047b39",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "harfbuzz-devel-14.1.0-2.fc44.x86_64.rpm",
+      "bytes": 615192,
+      "sha256": "9993528ae475b45b2aa1848a8679a13ceaff16e2427f7e3557374eac93597934",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "harfbuzz-gpu-14.1.0-2.fc44.x86_64.rpm",
+      "bytes": 33749,
+      "sha256": "bea98075d0a89a6f39819c25b1be15936d834c2738ae4f6fff2bd5af5274dafd",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "harfbuzz-raster-14.1.0-2.fc44.x86_64.rpm",
+      "bytes": 109791,
+      "sha256": "72480bb20c332fc803678b3e251cab00f96395ce10b5f3f81415fc3f5c7ba53f",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "harfbuzz-vector-14.1.0-2.fc44.x86_64.rpm",
+      "bytes": 58815,
+      "sha256": "b6a369d15072f467e2493bf8ae3f3daf18fcc1979bb1d291e27cffc34182400b",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "javascriptcoregtk4.1-2.54.2-1.fc44.x86_64.rpm",
+      "bytes": 9531467,
+      "sha256": "12a8976e531019f3b62151540b2b2481b3aac6ef22c1cc8c6452e6650a47ed49",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "javascriptcoregtk4.1-devel-2.54.2-1.fc44.x86_64.rpm",
+      "bytes": 171555,
+      "sha256": "7ff6aa8659131b784a60908a9451970fe1358dd326a373c9ac889b54d6a68780",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "keyutils-libs-devel-1.6.3-7.fc44.x86_64.rpm",
+      "bytes": 61157,
+      "sha256": "4d07411a40b103594c16c89f13b399ae62a99765fa0a7a5fcacf8aec065b6801",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "krb5-devel-1.22.2-4.fc44.x86_64.rpm",
+      "bytes": 146872,
+      "sha256": "177c2a3536e047c6c61592b626dca9a2290b61664c2c45ff13ade18584c23f36",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "lcms2-devel-2.16-7.fc44.x86_64.rpm",
+      "bytes": 32673,
+      "sha256": "4f1bf14247722e3c69dd45828e00888107867f4692bd52066ab456050eb15d59",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libGLEW-2.2.0-12.fc44.x86_64.rpm",
+      "bytes": 174907,
+      "sha256": "ad1917f96a94dd66f8f2fbcede310df4f3a4c3174731832c86a1d9677e464984",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libX11-1.8.13-3.fc44.x86_64.rpm",
+      "bytes": 696289,
+      "sha256": "a3aa5c9199b442e13e5cf4d0996294397057606bef0a349df3a20cc921663041",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libX11-common-1.8.13-3.fc44.noarch.rpm",
+      "bytes": 179489,
+      "sha256": "2db18bf693dfb285a17e520a4007063edb4c88b4f2ac2ed6e66ffab1e318c37d",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libX11-devel-1.8.13-3.fc44.x86_64.rpm",
+      "bytes": 1064424,
+      "sha256": "c50738939024df57367c19e6cdebf7b26acb404a3a61daad0544c92613769197",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libX11-xcb-1.8.13-3.fc44.x86_64.rpm",
+      "bytes": 11093,
+      "sha256": "952df583a1a31dadbbbdd875d9efe5d091a8b6896e182cff44270345b9671884",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libXau-devel-1.0.12-4.fc44.x86_64.rpm",
+      "bytes": 14289,
+      "sha256": "11249c81906e43560543971510568186026ea3f91494fd2de883855fe252e779",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libXcomposite-devel-0.4.6-7.fc44.x86_64.rpm",
+      "bytes": 16210,
+      "sha256": "b279cdd73e794c90e1f19f066afb463a5664fe2aadbdcb25a29df95faaa9a466",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libXcursor-devel-1.2.3-4.fc44.x86_64.rpm",
+      "bytes": 40488,
+      "sha256": "25595109f7297744de9d00f0ca7f91981f43d39a6201e4b60a834a1218e23f55",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libXdamage-devel-1.1.6-7.fc44.x86_64.rpm",
+      "bytes": 9698,
+      "sha256": "d630ded822386d63224b05e3719e1d2fda34532f7a01f1110a853664143e3655",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libXext-devel-1.3.6-5.fc44.x86_64.rpm",
+      "bytes": 87263,
+      "sha256": "c371a2ecfc25bdb71da43d2df6fa97f1a64383328c9e2b97acb1e170094e11b1",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libXfixes-devel-6.0.1-7.fc44.x86_64.rpm",
+      "bytes": 12830,
+      "sha256": "e34708e1f58dde92001334e4df7e40b44ed677874fd1444d7f67d2da9f263f2c",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libXft-devel-2.3.8-10.fc44.x86_64.rpm",
+      "bytes": 50489,
+      "sha256": "73ceb2f2176d68b8e342e5113967bf4fd3ffd2a870cda82ac8fb43324d0cae7f",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libXi-devel-1.8.3-1.fc44.x86_64.rpm",
+      "bytes": 118499,
+      "sha256": "951950a5074156273f23ef88677144df16b72823477fed5e84055a26046e6abc",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libXinerama-devel-1.1.5-10.fc44.x86_64.rpm",
+      "bytes": 13438,
+      "sha256": "6a862d0d7f9a25b14e8a06c2a3e15d21c057e3665e9b8f10e7f732f3a8ce86ef",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libXrandr-devel-1.5.4-7.fc44.x86_64.rpm",
+      "bytes": 19675,
+      "sha256": "0e67eaf88095fc8c8146cd23ac4c3fa68b66243790752c47893f8d7e060b6bef",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libXrender-devel-0.9.12-4.fc44.x86_64.rpm",
+      "bytes": 19484,
+      "sha256": "e89a76622a40715d2f8596a106930a881fb01e4cb2de2ad040f4ad3cd32f1270",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libXtst-devel-1.2.5-4.fc44.x86_64.rpm",
+      "bytes": 16218,
+      "sha256": "2cbdbc8f01f9295367de084dad17fad59892f3edc7d40816163f61cd33b93a2a",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libblkid-2.41.6-1.fc44.x86_64.rpm",
+      "bytes": 133103,
+      "sha256": "3fafe612cf35d366ec6181a7d418793377fe849970d01536fd28160e694b9769",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libblkid-devel-2.41.6-1.fc44.x86_64.rpm",
+      "bytes": 24451,
+      "sha256": "bf2e4cbe9185ea77702df84786fc5fe24adc4d8fe6df2364b3a3173b2d0d90a0",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libbrotli-1.2.1-1.fc44.x86_64.rpm",
+      "bytes": 356534,
+      "sha256": "1cc6c4cf1b2c71dab1dd6d6c88b894bb9951fa10797503e6c8c600b83961f6b8",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libcloudproviders-devel-0.4.1-1.fc44.x86_64.rpm",
+      "bytes": 125350,
+      "sha256": "3d70907eaddef75f62548744564a40a4e83894b07ea1c422f0f5aec780b0cc45",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libcom_err-devel-1.47.3-4.fc44.x86_64.rpm",
+      "bytes": 17227,
+      "sha256": "13ea006834c9b4fe49e5114d63ba76a365459242c8484e226fc81a6c388b5d9a",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libdatrie-devel-0.2.14-2.fc44.x86_64.rpm",
+      "bytes": 142156,
+      "sha256": "808c18118b551d399b53bdb86455442f1a1464243458a1155e9d2f336412e00f",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libdav1d-devel-1.5.4-1.fc44.x86_64.rpm",
+      "bytes": 19701,
+      "sha256": "ff376d533610231d05aa8ff6712fe6955b1e62e60edf0541bd209ecc11016507",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libepoxy-devel-1.5.10-12.fc44.x86_64.rpm",
+      "bytes": 136286,
+      "sha256": "6677686723c31f7d7c6f1e9d6b5230b6bf1761518b40486b72feb811b96161f8",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libfdisk-2.41.6-1.fc44.x86_64.rpm",
+      "bytes": 172881,
+      "sha256": "1e8c1fef2b462e522ddda3f7d820528ecc741b9bb04e0ea34c73d540f8445baf",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libffi-devel-3.5.2-2.fc44.x86_64.rpm",
+      "bytes": 30419,
+      "sha256": "89310f3daf6bdd8dbcc081891a653a4bf54d115e5614020fa761f56f84158911",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libglvnd-core-devel-1.7.0-9.fc44.x86_64.rpm",
+      "bytes": 17656,
+      "sha256": "b6d0b8ad1908db9f17aa1815ea4f3bee7737a10e1235cb9dc324d9a135930d06",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libglvnd-devel-1.7.0-9.fc44.x86_64.rpm",
+      "bytes": 165971,
+      "sha256": "825f800af6106893ee976a860b7ecadd9655ada9029747053f8bbdf98cefee4f",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libicu-devel-77.1-3.fc44.x86_64.rpm",
+      "bytes": 813090,
+      "sha256": "0b8ca644efa9a20311f5d222fa8652e9df284157592c2ad0939aadb3e128bb6d",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libkadm5-1.22.2-4.fc44.x86_64.rpm",
+      "bytes": 81953,
+      "sha256": "93f150ffbdf266fcaa3140312b86e6982bb89528965c47de7e1114d1b20e1a5d",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "liblastlog2-2.41.6-1.fc44.x86_64.rpm",
+      "bytes": 25004,
+      "sha256": "6bf29ff92180cfcd7dda1fb598a555c90325b69ed14bb1e8983cf633ebc0b2c6",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libmount-2.41.6-1.fc44.x86_64.rpm",
+      "bytes": 177176,
+      "sha256": "946f59978ab585da0c024fdbadc39adf22cda3d4479edd5fe1af6827908d4cda",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libmount-devel-2.41.6-1.fc44.x86_64.rpm",
+      "bytes": 25677,
+      "sha256": "fabfaf7911a3e0b11ffe785c17d33d2576a54e1c305ed32c3be614197a15ce38",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libnghttp2-devel-1.68.0-5.fc44.x86_64.rpm",
+      "bytes": 55162,
+      "sha256": "b7b3ceab861f9490942d34a4a13390585360a34bb8a0685d4b2f582d8b3c025a",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libpng-1.6.59-1.fc44.x86_64.rpm",
+      "bytes": 132764,
+      "sha256": "13ace5892d585716a352a08a26a3da4a592d1f77d35fe13f79f0166577912a8e",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libpng-devel-1.6.59-1.fc44.x86_64.rpm",
+      "bytes": 310547,
+      "sha256": "f2c78f665ee5f4a9d393325f415f0aa5adc4cdd1fdc890bb9e8bc029f7895cac",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libpsl-devel-0.21.5-7.fc44.x86_64.rpm",
+      "bytes": 33597,
+      "sha256": "bff31cad95c6fd3be05b05d7155458645ffa5c35b839abf16579307eceb91c5d",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "librsvg2-2.62.4-1.fc44.x86_64.rpm",
+      "bytes": 1953895,
+      "sha256": "9eec6a2dd8fca527575ea29e838b5289b8f15eb66d900ca32bbb8684de336b6e",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "librsvg2-devel-2.62.4-1.fc44.x86_64.rpm",
+      "bytes": 118817,
+      "sha256": "59b68bc07ce1ab016a6d9d448f13f25f5dc72553dae8f19e17e2f694e6cab7d4",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libseccomp-devel-2.6.1-2.fc44.x86_64.rpm",
+      "bytes": 66010,
+      "sha256": "e4f23028456ebd53e9b539fde220194243ab9082ce4535c22ddec2f48a7e3acb",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libselinux-devel-3.11-2.fc44.x86_64.rpm",
+      "bytes": 155056,
+      "sha256": "9e4a6ab5db594bf468b559227d09ac2ef92a1466a9d7cbaef98d3577a45745af",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libsepol-devel-3.11-1.fc44.x86_64.rpm",
+      "bytes": 49341,
+      "sha256": "d3f1a2b9bbd0362cd215b92f92a1d52f8adfb58d222fdead06c3d422e466044e",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libsmartcols-2.41.6-1.fc44.x86_64.rpm",
+      "bytes": 89529,
+      "sha256": "3c2126c728fa6572895e959b2978cde7061191d4ffcb98bfed3883fed0adcebd",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libsoup3-3.6.6-11.fc44.x86_64.rpm",
+      "bytes": 419373,
+      "sha256": "779ba037f868f0bc97c67e1049fc600c3518505fbdef639dd240ac6d467c258d",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libsoup3-devel-3.6.6-11.fc44.x86_64.rpm",
+      "bytes": 129002,
+      "sha256": "e77080d00b1d5914b8d0f79342f4e59bea7478fe27a40c6c52a8fe080f6035c6",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libthai-devel-0.1.30-2.fc44.x86_64.rpm",
+      "bytes": 132361,
+      "sha256": "b18a27ede445a2cf905923cd92b12e9742a3091b2238d8959b5d868428888b09",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libuuid-2.41.6-1.fc44.x86_64.rpm",
+      "bytes": 27900,
+      "sha256": "d2e814ac547b1c486eb2b9416c852cd2e9dc1a846a3ab389f5eaaf3d74e58bda",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libverto-devel-0.3.2-12.fc44.x86_64.rpm",
+      "bytes": 14742,
+      "sha256": "70c7d0fdca6a4087135ac30aab5e8d9c05ea3129f1c824897cf4c8273efa4cef",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libxcb-devel-1.17.0-7.fc44.x86_64.rpm",
+      "bytes": 1502111,
+      "sha256": "ac6047660c8ef9afe4deae57ccebb928d4f9852d507376e51406d65342209ae2",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libxkbcommon-devel-1.13.1-2.fc44.x86_64.rpm",
+      "bytes": 76587,
+      "sha256": "94e265b4470543cca5e3728fe8ca06beb28dc73bbf1b02266bad35d8db1bce02",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "libxml2-devel-2.12.10-6.fc44.x86_64.rpm",
+      "bytes": 536140,
+      "sha256": "dc79bbb44d797ae8908c695e2fa57d8e9e8d1825723146e5b82f439781edbb3b",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "lzo-devel-2.10-16.fc44.x86_64.rpm",
+      "bytes": 40013,
+      "sha256": "93ea8a69c1354facbf52c841a688600247f6be67b4778957e01505b9b8d3f0a4",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "lzo-minilzo-2.10-16.fc44.x86_64.rpm",
+      "bytes": 24914,
+      "sha256": "933e81210bf9adfead72c1a96312642a7262abe5a6ede2e47d40fcf4b76a8b7f",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "openssl-3.5.9-1.fc44.x86_64.rpm",
+      "bytes": 1302178,
+      "sha256": "c3d04890c8be54df29ffc08cafa6d8335f81737b3e2f98074001aa2877146294",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "openssl-devel-3.5.9-1.fc44.x86_64.rpm",
+      "bytes": 3196963,
+      "sha256": "a4b01d7b0751668e8dfbf1f656b36cc7518dab1573b621cad80aac1d42c40e93",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "openssl-libs-3.5.9-1.fc44.x86_64.rpm",
+      "bytes": 2890271,
+      "sha256": "9b0efe3cf1f2ebaa3dfa0367c0cff4790c6c5d1269f2bcad53d7ace2759e0ede",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "pango-devel-1.57.1-1.fc44.x86_64.rpm",
+      "bytes": 165959,
+      "sha256": "3dd86e7d7947170dba11476c79ae7bf1aa9b2d3ab4a8776295fff5b52e03d2fd",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "pcre2-10.49-1.fc44.x86_64.rpm",
+      "bytes": 286845,
+      "sha256": "5a15e34a5a3ca1e14b765979b215d8a0b62d0d148aeb51f44f7fd1eba1e7bd06",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "pcre2-devel-10.49-1.fc44.x86_64.rpm",
+      "bytes": 564739,
+      "sha256": "1c13cdbc90f5166b221e1ec68cceaf294892930dee51429b8340ec9d469f3200",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "pcre2-syntax-10.49-1.fc44.noarch.rpm",
+      "bytes": 171126,
+      "sha256": "4a7fcbb7b2fda3f1515dbd25d5cc8248e960e7246805ff78b6cf87ea188287cb",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "pcre2-utf16-10.49-1.fc44.x86_64.rpm",
+      "bytes": 263845,
+      "sha256": "82042e220ccec9cbd325c53ac5f9c53b0019cf1e43685484915372fe459c8cfa",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "pcre2-utf32-10.49-1.fc44.x86_64.rpm",
+      "bytes": 248986,
+      "sha256": "28335415a3a0412b179a4d39792433468f11e84842f78cae11207dc5f9eb221d",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "pixman-devel-0.46.2-3.fc44.x86_64.rpm",
+      "bytes": 18365,
+      "sha256": "b591d838e8514a23793b88135040b397630ed38d3c2e3bf68f084525bf03c910",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "publicsuffix-list-20260116-1.fc44.noarch.rpm",
+      "bytes": 93915,
+      "sha256": "30b2836c9be95c5269e1bbc49933bd925b548dc870ff3bfef3ea84c6a0dec83c",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "python3-libmount-2.41.6-1.fc44.x86_64.rpm",
+      "bytes": 46041,
+      "sha256": "a7fed43a97143c36bf20e39910e2a2fd0bbaca80ff942069aa42dda9e491ebfa",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "redhat-display-fonts-4.1.0-3.fc44.noarch.rpm",
+      "bytes": 569533,
+      "sha256": "ff1d989efd8101a5a4719f7d343c7818bfa6b424b474e9bc907ac2e2844b2588",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "redhat-text-fonts-4.1.0-3.fc44.noarch.rpm",
+      "bytes": 495535,
+      "sha256": "5a308839e8e4082ccb72ea89be8b1835c4ef02f112a7e6191bdae924666288c5",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "sqlite-3.51.2-2.fc44.x86_64.rpm",
+      "bytes": 984227,
+      "sha256": "3723f3060349963290326d9092a5b90a7cb19909dd7fc6c28a4ef9fda3c57ab2",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "sqlite-devel-3.51.2-2.fc44.x86_64.rpm",
+      "bytes": 155653,
+      "sha256": "971078454c407e53bd00c2f23f447214c4118f8678f4c9dd1871312b9ac7d123",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "sysprof-capture-devel-50.0-1.fc44.x86_64.rpm",
+      "bytes": 178245,
+      "sha256": "05fcdccdc643b701634aed9a92fa77e6ef33ef9c7884756f7607b6993522acb6",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "systemd-259.10-1.fc44.x86_64.rpm",
+      "bytes": 4490868,
+      "sha256": "fbab51d7189a27e6e98b9f1a6d8d61a42924318289c143ef3474f763f30c20a7",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "systemd-container-259.10-1.fc44.x86_64.rpm",
+      "bytes": 932983,
+      "sha256": "698d85b61f83def7f00134fa9d718b96d16c4b1974ab350cbb8ff57899b53e74",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "systemd-devel-259.10-1.fc44.x86_64.rpm",
+      "bytes": 718475,
+      "sha256": "5084b02d680e990d022734f8083aa40c5f882ef68d9f8e8710cbaa2eae511711",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "systemd-libs-259.10-1.fc44.x86_64.rpm",
+      "bytes": 890575,
+      "sha256": "45a0271e01ea5e882c0779d897efa56a7a6abc26c76b65b544d608e99a86934f",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "systemd-networkd-259.10-1.fc44.x86_64.rpm",
+      "bytes": 817511,
+      "sha256": "41bb8ef36835b205522c4b4cdd8ebfbec572857079ee8861995221a4546d6d85",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "systemd-oomd-defaults-259.10-1.fc44.noarch.rpm",
+      "bytes": 13191,
+      "sha256": "06983ff92b8ecae55f00c4125008e54f211b638901496e1e0368cfbb889b50bf",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "systemd-pam-259.10-1.fc44.x86_64.rpm",
+      "bytes": 451012,
+      "sha256": "704f41c4faae0455ce5c8475b2f02f72d07359fe1a4f5ef47631f87dd832921d",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "systemd-resolved-259.10-1.fc44.x86_64.rpm",
+      "bytes": 293381,
+      "sha256": "a5d7893d4feb79adae49d39b179581df47b79910df82560bc6f43f701f1ab977",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "systemd-rpm-macros-259.10-1.fc44.noarch.rpm",
+      "bytes": 16380,
+      "sha256": "8d51c920b5041a082e6e7c1cbebe836fa9faf099f58ba4ce078172c535d211e5",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "systemd-shared-259.10-1.fc44.x86_64.rpm",
+      "bytes": 2108647,
+      "sha256": "f1fd057fbd9eb6016a32ab051b712a4d3131d65b931f354b535d797aed18d090",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "systemd-sysusers-259.10-1.fc44.x86_64.rpm",
+      "bytes": 50715,
+      "sha256": "bd5f8de60935aa552a47428fac81adf6394952732e745d58cfbefdbde0175ba2",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "systemd-udev-259.10-1.fc44.x86_64.rpm",
+      "bytes": 2786868,
+      "sha256": "16c06e9a6b99228056a9b79d6babf7a07b41cbe5194ae1eb1e0968b0e119fcc4",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "util-linux-2.41.6-1.fc44.x86_64.rpm",
+      "bytes": 1263073,
+      "sha256": "06d249fa3135967cca867dbf9ffc29d00cf5a771c97a606e08bea5ee8bf1fc22",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "util-linux-core-2.41.6-1.fc44.x86_64.rpm",
+      "bytes": 572504,
+      "sha256": "258b1cf34f94ab42c32618e256cc1e64a7dd4716180317c8806483d31d3ff318",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "wayland-devel-1.26.0-1.fc44.x86_64.rpm",
+      "bytes": 162921,
+      "sha256": "3b51e0fe13dbe9543b33ac8ad6464ce1babec92fa189b8126bbc57e2524659d5",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "webkit2gtk4.1-2.54.2-1.fc44.x86_64.rpm",
+      "bytes": 30641200,
+      "sha256": "ff6c3216f35f295cf8f66c29559d8b011f5cda0f32465ce91b5142b24b3225b0",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "webkit2gtk4.1-devel-2.54.2-1.fc44.x86_64.rpm",
+      "bytes": 374954,
+      "sha256": "62e8a6e23149a1504bbae283497201ca639458c9e20e91f7693b0692d8fba73e",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "xorg-x11-proto-devel-2025.1-2.fc44.noarch.rpm",
+      "bytes": 309507,
+      "sha256": "54c1b06eb8fc190a4fb1f9b201ab69e62266937e6f3a6e92df1357209b87a286",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "xz-devel-5.8.2-2.fc44.x86_64.rpm",
+      "bytes": 68603,
+      "sha256": "28a9ff5dec94b3ef31a80ccdd80922d389c64e41f5da0adf0cd2a16e23532ba6",
+      "trusted_signature_verified": true
+    },
+    {
+      "file": "zlib-ng-compat-devel-2.3.3-3.fc44.x86_64.rpm",
+      "bytes": 39060,
+      "sha256": "66ce7228ae8befaad9282647a5c6a6f649cd20d7702dfa07869d653d7c4589c0",
+      "trusted_signature_verified": true
+    }
+  ],
+  "host_runtime_targets": [
+    "libfontconfig.so.1",
+    "libfreetype.so.6.20.6",
+    "libfribidi.so.0",
+    "libgdk_pixbuf-2.0.so.0",
+    "libglycin-2.so.0",
+    "libgraphite2.so.3",
+    "libgailutil-3.so.0",
+    "libgdk-3.so.0",
+    "libgtk-3.so.0",
+    "libharfbuzz-subset.so.0",
+    "libharfbuzz.so.0",
+    "libharfbuzz-gobject.so.0",
+    "libharfbuzz-icu.so.0",
+    "libkrad.so.0.0",
+    "libkrb5.so.3.3",
+    "libkrb5support.so.0.1",
+    "libgssapi_krb5.so.2.2",
+    "libgssrpc.so.4.2",
+    "libk5crypto.so.3.1",
+    "libkdb5.so.10.0",
+    "liblcms2.so.2",
+    "libXau.so.6.0.0",
+    "libXcomposite.so.1.0.0",
+    "libXcursor.so.1.0.2",
+    "libXdamage.so.1.1.0",
+    "libXext.so.6.4.0",
+    "libXfixes.so.3.1.0",
+    "libXft.so.2.3.8",
+    "libXi.so.6.1.0",
+    "libXinerama.so.1.0.0",
+    "libXrandr.so.2.2.0",
+    "libXrender.so.1.3.0",
+    "libXtst.so.6.1.0",
+    "libcloudproviders.so.0",
+    "libcom_err.so.2",
+    "libdatrie.so.1.4.1",
+    "libdav1d.so.7",
+    "libepoxy.so.0",
+    "libffi.so.8.2.0",
+    "libEGL.so.1.1.0",
+    "libGL.so.1.7.0",
+    "libGLESv1_CM.so.1.2.0",
+    "libGLESv2.so.2.1.0",
+    "libGLdispatch.so.0.0.0",
+    "libGLX.so.0.0.0",
+    "libOpenGL.so.0.0.0",
+    "libicutu.so.77.1",
+    "libicuuc.so.77.1",
+    "libicui18n.so.77.1",
+    "libicuio.so.77.1",
+    "libicudata.so.77.1",
+    "libicutest.so.77.1",
+    "libnghttp2.so.14.29.2",
+    "libpsl.so.5.3.5",
+    "libseccomp.so.2.6.1",
+    "libselinux.so.1",
+    "libsepol.so.2",
+    "libthai.so.0.3.2",
+    "libverto.so.1.0.0",
+    "libxcb-xfixes.so.0.0.0",
+    "libxcb-xinerama.so.0.0.0",
+    "libxcb-xinput.so.0.1.0",
+    "libxcb-xkb.so.1.0.0",
+    "libxcb-composite.so.0.0.0",
+    "libxcb-shape.so.0.0.0",
+    "libxcb-dri3.so.0.1.0",
+    "libxcb.so.1.1.0",
+    "libxcb-shm.so.0.0.0",
+    "libxcb-glx.so.0.0.0",
+    "libxcb-sync.so.1.0.0",
+    "libxcb-present.so.0.0.0",
+    "libxcb-xf86dri.so.0.0.0",
+    "libxcb-record.so.0.0.0",
+    "libxcb-randr.so.0.1.0",
+    "libxcb-render.so.0.0.0",
+    "libxcb-damage.so.0.0.0",
+    "libxcb-res.so.0.0.0",
+    "libxcb-dbe.so.0.0.0",
+    "libxcb-screensaver.so.0.0.0",
+    "libxcb-dpms.so.0.0.0",
+    "libxcb-dri2.so.0.0.0",
+    "libxcb-xselinux.so.0.0.0",
+    "libxcb-xtest.so.0.0.0",
+    "libxcb-xv.so.0.0.0",
+    "libxcb-xvmc.so.0.0.0",
+    "libxkbcommon.so.0",
+    "libxkbregistry.so.0",
+    "libxml2.so.2.12.10",
+    "liblzo2.so.2.0.0",
+    "libpangoxft-1.0.so.0",
+    "libpango-1.0.so.0",
+    "libpangocairo-1.0.so.0",
+    "libpangoft2-1.0.so.0",
+    "libpixman-1.so.0",
+    "libsqlite3.so.3.51.2",
+    "libwayland-server.so.0",
+    "libwayland-client.so.0",
+    "libwayland-cursor.so.0",
+    "libwayland-egl.so.1",
+    "liblzma.so.5.8.2",
+    "libz.so.1"
+  ],
+  "install_scripts_executed": false,
+  "global_packages_installed": false,
+  "scope": "Private SDK tailored to Fedora 44 x86_64 build host"
+}

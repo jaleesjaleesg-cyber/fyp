@@ -1,0 +1,57 @@
+{
+  "started_at_utc": "2026-11-08T16:36:35.904966Z",
+  "openjarvis_revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+  "fresh_processes": true,
+  "store": {
+    "alpha_id": "c810f9c7-4acd-476e-8c0f-6b88d4d58d16",
+    "beta_id": "076c2fb3-0e2e-4ef6-9ce8-1a44b0a561eb",
+    "count": 2
+  },
+  "query_after_restart": {
+    "results": [
+      {
+        "source": "alpha.txt",
+        "content": "fypnative801adceb23dc8482 alpha decision",
+        "metadata": {
+          "project_id": "alpha"
+        }
+      },
+      {
+        "source": "beta.txt",
+        "content": "fypnative801adceb23dc8482 beta decision",
+        "metadata": {
+          "project_id": "beta"
+        }
+      }
+    ],
+    "count": 2
+  },
+  "scope_observation": {
+    "observed_projects": [
+      "alpha",
+      "beta"
+    ]
+  },
+  "requires_product_scope_enforcement": true,
+  "delete": {
+    "deleted": true,
+    "remaining_sources": [
+      "beta.txt"
+    ],
+    "count": 1
+  },
+  "query_after_delete_restart": {
+    "results": [
+      {
+        "source": "beta.txt",
+        "content": "fypnative801adceb23dc8482 beta decision",
+        "metadata": {
+          "project_id": "beta"
+        }
+      }
+    ],
+    "count": 1
+  },
+  "passed": true,
+  "finished_at_utc": "2026-11-08T16:36:37.439018Z"
+}

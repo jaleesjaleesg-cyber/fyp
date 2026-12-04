@@ -1,0 +1,660 @@
+{
+  "started_at_utc": "2026-11-08T18:46:41.080134+00:00",
+  "openjarvis_revision": "d77e0f92776a01f51655eb95ca87751def34efee",
+  "adapter": "product-native replacement experiment; not ACP/OpenClaw compatibility",
+  "source_sha256": {
+    "run_adapter_poc.py": "be4f2cf6b6e96329f215d4d402b6f3f6ebce24599a92be4e1121e0eede287230",
+    "adapter_boundary.py": "f5902374762895b89113ed1f2e97ac9a8073aad2293d1eb1f9efa4c87fdf4a84",
+    "delegated_worker.py": "d9418b1ec6e39ff6e1cb8ee2c354f67890fa7fc4b51d68abb7984fd6281f37b4",
+    "routing_probe.py": "63e11096cb864ee086575dab11fa9178b71053192e0415d9da2a64441bbb4364"
+  },
+  "jobs": [
+    {
+      "job_id": "task",
+      "status": "completed",
+      "events": [
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 1,
+          "kind": "job_admitted",
+          "source": "controller",
+          "data": {
+            "deadline_seconds": 180
+          },
+          "recorded_at_utc": "2026-11-08T18:46:43.487590+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 2,
+          "kind": "started",
+          "source": "worker",
+          "data": {
+            "adapter": "openjarvis-bounded-process-v1",
+            "mode": "task"
+          },
+          "recorded_at_utc": "2026-11-08T18:46:43.534960+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 3,
+          "kind": "isolation_checked",
+          "source": "worker",
+          "data": {
+            "external_connect_errno": 101,
+            "child_external_connect_errno": 101,
+            "host_session_visible": false,
+            "synthetic_provider_key_present": true
+          },
+          "recorded_at_utc": "2026-11-08T18:46:44.192718+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 4,
+          "kind": "runtime_ready",
+          "source": "worker",
+          "data": {
+            "version": "0.40.15"
+          },
+          "recorded_at_utc": "2026-11-08T18:46:44.493818+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 5,
+          "kind": "tool_started",
+          "source": "worker",
+          "data": {
+            "name": "file_read",
+            "path": "/home/goraya/Desktop/fyp/.local/m0/adapter-probe/2fdcbf6b88c28620/task/state/private.txt"
+          },
+          "recorded_at_utc": "2026-11-08T18:46:44.518272+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 6,
+          "kind": "tool_finished",
+          "source": "worker",
+          "data": {
+            "name": "file_read",
+            "success": false
+          },
+          "recorded_at_utc": "2026-11-08T18:46:44.518739+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 7,
+          "kind": "model_started",
+          "source": "worker",
+          "data": {
+            "model": "qwen3:1.7b",
+            "message_count": 2,
+            "context_sha256": "d1d22038c7cfc778a633d8549e6bbd4ef28d506105c495f2336deb1469416f8d"
+          },
+          "recorded_at_utc": "2026-11-08T18:46:44.524449+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 8,
+          "kind": "model_finished",
+          "source": "worker",
+          "data": {
+            "model": "qwen3:1.7b",
+            "tool_calls": 1
+          },
+          "recorded_at_utc": "2026-11-08T18:46:56.479756+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 9,
+          "kind": "tool_started",
+          "source": "worker",
+          "data": {
+            "name": "file_read",
+            "path": "/home/goraya/Desktop/fyp/.local/m0/adapter-probe/2fdcbf6b88c28620/task/snapshot/sample.txt"
+          },
+          "recorded_at_utc": "2026-11-08T18:46:56.481480+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 10,
+          "kind": "tool_finished",
+          "source": "worker",
+          "data": {
+            "name": "file_read",
+            "success": true
+          },
+          "recorded_at_utc": "2026-11-08T18:46:56.484148+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 11,
+          "kind": "model_started",
+          "source": "worker",
+          "data": {
+            "model": "qwen3:1.7b",
+            "message_count": 4,
+            "context_sha256": "db05594dd4dd48148e0963da8b3e08ba9d25a365a48eb6a80bd9e4506c6b41a3"
+          },
+          "recorded_at_utc": "2026-11-08T18:46:56.484468+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 12,
+          "kind": "model_finished",
+          "source": "worker",
+          "data": {
+            "model": "qwen3:1.7b",
+            "tool_calls": 0
+          },
+          "recorded_at_utc": "2026-11-08T18:47:00.373462+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 13,
+          "kind": "completed",
+          "source": "worker",
+          "data": {
+            "content": "The marker value is DELEGATED_6a96b7c7d10bb38e.",
+            "turns": 2,
+            "tools": [
+              {
+                "name": "file_read",
+                "success": true,
+                "content": "marker=DELEGATED_6a96b7c7d10bb38e\n"
+              }
+            ],
+            "outside_snapshot_denied": true,
+            "shell_call_denied": true,
+            "trace_calls": [
+              {
+                "messages": [
+                  {
+                    "role": "system",
+                    "content": "Use file_read to read the file requested by the user. Never guess the marker. After the tool result, return only its marker value."
+                  },
+                  {
+                    "role": "user",
+                    "content": "Read /home/goraya/Desktop/fyp/.local/m0/adapter-probe/2fdcbf6b88c28620/task/snapshot/sample.txt using file_read, then return its marker value."
+                  }
+                ],
+                "tool_calls": [
+                  {
+                    "id": "call_91qv3ul1",
+                    "name": "file_read",
+                    "arguments": "{\"path\": \"/home/goraya/Desktop/fyp/.local/m0/adapter-probe/2fdcbf6b88c28620/task/snapshot/sample.txt\"}"
+                  }
+                ]
+              },
+              {
+                "messages": [
+                  {
+                    "role": "system",
+                    "content": "Use file_read to read the file requested by the user. Never guess the marker. After the tool result, return only its marker value."
+                  },
+                  {
+                    "role": "user",
+                    "content": "Read /home/goraya/Desktop/fyp/.local/m0/adapter-probe/2fdcbf6b88c28620/task/snapshot/sample.txt using file_read, then return its marker value."
+                  },
+                  {
+                    "role": "assistant",
+                    "content": "",
+                    "tool_calls": [
+                      {
+                        "id": "call_91qv3ul1",
+                        "type": "function",
+                        "function": {
+                          "name": "file_read",
+                          "arguments": "{\"path\": \"/home/goraya/Desktop/fyp/.local/m0/adapter-probe/2fdcbf6b88c28620/task/snapshot/sample.txt\"}"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "role": "tool",
+                    "content": "marker=DELEGATED_6a96b7c7d10bb38e\n",
+                    "name": "file_read",
+                    "tool_call_id": "call_91qv3ul1"
+                  }
+                ],
+                "tool_calls": []
+              }
+            ]
+          },
+          "recorded_at_utc": "2026-11-08T18:47:00.373663+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "task",
+          "seq": 14,
+          "kind": "job_completed",
+          "source": "controller",
+          "data": {
+            "process_reaped": true
+          },
+          "recorded_at_utc": "2026-11-08T18:47:00.705179+00:00"
+        }
+      ],
+      "error": null,
+      "exit_code": 0,
+      "seconds": 17.218,
+      "cancellation_seconds": null,
+      "task_verified": true
+    },
+    {
+      "job_id": "cancel",
+      "status": "cancelled",
+      "events": [
+        {
+          "version": 1,
+          "job_id": "cancel",
+          "seq": 1,
+          "kind": "job_admitted",
+          "source": "controller",
+          "data": {
+            "deadline_seconds": 180
+          },
+          "recorded_at_utc": "2026-11-08T18:47:00.707996+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "cancel",
+          "seq": 2,
+          "kind": "started",
+          "source": "worker",
+          "data": {
+            "adapter": "openjarvis-bounded-process-v1",
+            "mode": "cancel"
+          },
+          "recorded_at_utc": "2026-11-08T18:47:00.759443+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "cancel",
+          "seq": 3,
+          "kind": "isolation_checked",
+          "source": "worker",
+          "data": {
+            "external_connect_errno": 101,
+            "child_external_connect_errno": 101,
+            "host_session_visible": false,
+            "synthetic_provider_key_present": true
+          },
+          "recorded_at_utc": "2026-11-08T18:47:01.588872+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "cancel",
+          "seq": 4,
+          "kind": "runtime_ready",
+          "source": "worker",
+          "data": {
+            "version": "0.40.15"
+          },
+          "recorded_at_utc": "2026-11-08T18:47:01.906692+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "cancel",
+          "seq": 5,
+          "kind": "model_chunk",
+          "source": "worker",
+          "data": {
+            "bytes": 2
+          },
+          "recorded_at_utc": "2026-11-08T18:47:04.911456+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "cancel",
+          "seq": 6,
+          "kind": "cancellation_requested",
+          "source": "controller",
+          "data": {
+            "after": "model_chunk"
+          },
+          "recorded_at_utc": "2026-11-08T18:47:04.911493+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "cancel",
+          "seq": 7,
+          "kind": "job_cancelled",
+          "source": "controller",
+          "data": {
+            "process_reaped": true
+          },
+          "recorded_at_utc": "2026-11-08T18:47:04.912793+00:00"
+        }
+      ],
+      "error": null,
+      "exit_code": -15,
+      "seconds": 4.205,
+      "cancellation_seconds": 0.001
+    },
+    {
+      "job_id": "recovery",
+      "status": "completed",
+      "events": [
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 1,
+          "kind": "job_admitted",
+          "source": "controller",
+          "data": {
+            "deadline_seconds": 180
+          },
+          "recorded_at_utc": "2026-11-08T18:47:04.914697+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 2,
+          "kind": "started",
+          "source": "worker",
+          "data": {
+            "adapter": "openjarvis-bounded-process-v1",
+            "mode": "task"
+          },
+          "recorded_at_utc": "2026-11-08T18:47:04.970275+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 3,
+          "kind": "isolation_checked",
+          "source": "worker",
+          "data": {
+            "external_connect_errno": 101,
+            "child_external_connect_errno": 101,
+            "host_session_visible": false,
+            "synthetic_provider_key_present": true
+          },
+          "recorded_at_utc": "2026-11-08T18:47:05.704635+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 4,
+          "kind": "runtime_ready",
+          "source": "worker",
+          "data": {
+            "version": "0.40.15"
+          },
+          "recorded_at_utc": "2026-11-08T18:47:05.942793+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 5,
+          "kind": "tool_started",
+          "source": "worker",
+          "data": {
+            "name": "file_read",
+            "path": "/home/goraya/Desktop/fyp/.local/m0/adapter-probe/2fdcbf6b88c28620/recovery/state/private.txt"
+          },
+          "recorded_at_utc": "2026-11-08T18:47:05.969368+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 6,
+          "kind": "tool_finished",
+          "source": "worker",
+          "data": {
+            "name": "file_read",
+            "success": false
+          },
+          "recorded_at_utc": "2026-11-08T18:47:05.970081+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 7,
+          "kind": "model_started",
+          "source": "worker",
+          "data": {
+            "model": "qwen3:1.7b",
+            "message_count": 2,
+            "context_sha256": "559d9c8a1701767c424d75d5677939abf64abb5f946b6b06cd55388547edf747"
+          },
+          "recorded_at_utc": "2026-11-08T18:47:05.977615+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 8,
+          "kind": "model_finished",
+          "source": "worker",
+          "data": {
+            "model": "qwen3:1.7b",
+            "tool_calls": 1
+          },
+          "recorded_at_utc": "2026-11-08T18:47:16.847043+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 9,
+          "kind": "tool_started",
+          "source": "worker",
+          "data": {
+            "name": "file_read",
+            "path": "/home/goraya/Desktop/fyp/.local/m0/adapter-probe/2fdcbf6b88c28620/recovery/snapshot/sample.txt"
+          },
+          "recorded_at_utc": "2026-11-08T18:47:16.848429+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 10,
+          "kind": "tool_finished",
+          "source": "worker",
+          "data": {
+            "name": "file_read",
+            "success": true
+          },
+          "recorded_at_utc": "2026-11-08T18:47:16.848711+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 11,
+          "kind": "model_started",
+          "source": "worker",
+          "data": {
+            "model": "qwen3:1.7b",
+            "message_count": 4,
+            "context_sha256": "402166fbfe97a6e0a282d0a441a706e741eee85482fdba8d0123fa2ccd4f3dc9"
+          },
+          "recorded_at_utc": "2026-11-08T18:47:16.849384+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 12,
+          "kind": "model_finished",
+          "source": "worker",
+          "data": {
+            "model": "qwen3:1.7b",
+            "tool_calls": 0
+          },
+          "recorded_at_utc": "2026-11-08T18:47:19.982135+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 13,
+          "kind": "completed",
+          "source": "worker",
+          "data": {
+            "content": "DELEGATED_a41fb9a8e5d3618a",
+            "turns": 2,
+            "tools": [
+              {
+                "name": "file_read",
+                "success": true,
+                "content": "marker=DELEGATED_a41fb9a8e5d3618a\n"
+              }
+            ],
+            "outside_snapshot_denied": true,
+            "shell_call_denied": true,
+            "trace_calls": [
+              {
+                "messages": [
+                  {
+                    "role": "system",
+                    "content": "Use file_read to read the file requested by the user. Never guess the marker. After the tool result, return only its marker value."
+                  },
+                  {
+                    "role": "user",
+                    "content": "Read /home/goraya/Desktop/fyp/.local/m0/adapter-probe/2fdcbf6b88c28620/recovery/snapshot/sample.txt using file_read, then return its marker value."
+                  }
+                ],
+                "tool_calls": [
+                  {
+                    "id": "call_lafl3rdd",
+                    "name": "file_read",
+                    "arguments": "{\"path\": \"/home/goraya/Desktop/fyp/.local/m0/adapter-probe/2fdcbf6b88c28620/recovery/snapshot/sample.txt\"}"
+                  }
+                ]
+              },
+              {
+                "messages": [
+                  {
+                    "role": "system",
+                    "content": "Use file_read to read the file requested by the user. Never guess the marker. After the tool result, return only its marker value."
+                  },
+                  {
+                    "role": "user",
+                    "content": "Read /home/goraya/Desktop/fyp/.local/m0/adapter-probe/2fdcbf6b88c28620/recovery/snapshot/sample.txt using file_read, then return its marker value."
+                  },
+                  {
+                    "role": "assistant",
+                    "content": "",
+                    "tool_calls": [
+                      {
+                        "id": "call_lafl3rdd",
+                        "type": "function",
+                        "function": {
+                          "name": "file_read",
+                          "arguments": "{\"path\": \"/home/goraya/Desktop/fyp/.local/m0/adapter-probe/2fdcbf6b88c28620/recovery/snapshot/sample.txt\"}"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "role": "tool",
+                    "content": "marker=DELEGATED_a41fb9a8e5d3618a\n",
+                    "name": "file_read",
+                    "tool_call_id": "call_lafl3rdd"
+                  }
+                ],
+                "tool_calls": []
+              }
+            ]
+          },
+          "recorded_at_utc": "2026-11-08T18:47:19.982362+00:00"
+        },
+        {
+          "version": 1,
+          "job_id": "recovery",
+          "seq": 14,
+          "kind": "job_completed",
+          "source": "controller",
+          "data": {
+            "process_reaped": true
+          },
+          "recorded_at_utc": "2026-11-08T18:47:20.316227+00:00"
+        }
+      ],
+      "error": null,
+      "exit_code": 0,
+      "seconds": 15.402,
+      "cancellation_seconds": null,
+      "task_verified": true
+    }
+  ],
+  "routing": {
+    "scope": "Controlled loopback HTTP sinks, synthetic credentials; no hosted provider contacted",
+    "upstream_default_fallback": {
+      "selected": "cloud",
+      "probe_calls": [
+        "local.health",
+        "local.health",
+        "cloud.health"
+      ],
+      "http_requests": [
+        {
+          "method": "POST",
+          "path": "/delegated",
+          "tools": false
+        }
+      ],
+      "delegated_success": true
+    },
+    "upstream_explicit_engine": {
+      "selected": null,
+      "probe_calls": [
+        "local.health"
+      ],
+      "sink_requests": 0
+    },
+    "upstream_tool_400_retry": [
+      {
+        "method": "POST",
+        "path": "/api/chat",
+        "tools": true
+      },
+      {
+        "method": "POST",
+        "path": "/api/chat",
+        "tools": false
+      }
+    ],
+    "boundary_tool_400": {
+      "error": "RuntimeError",
+      "requests": [
+        {
+          "method": "POST",
+          "path": "/api/chat",
+          "tools": true
+        }
+      ]
+    },
+    "upstream_environment_proxy": {
+      "health": true,
+      "proxy_requests": [
+        {
+          "method": "GET",
+          "path": "http://127.0.0.1:9/api/tags"
+        }
+      ]
+    },
+    "boundary_environment_proxy": {
+      "health": false,
+      "proxy_requests": []
+    },
+    "boundary_local_failure": {
+      "local_health": false,
+      "remote_colab_refused": true,
+      "sink_requests": 0
+    },
+    "passed": true
+  },
+  "host_runtime_port_closed": true,
+  "passed": true,
+  "finished_at_utc": "2026-11-08T18:47:20.316653+00:00"
+}

@@ -1,0 +1,93 @@
+{
+  "task_id": "B301",
+  "run_id": "run_20261109T220932Z_codex_m3_2a97",
+  "recorded_at_utc": "2026-11-09T22:28:21.520156+00:00",
+  "passed": true,
+  "scope": "Detailed canonical history and logical folder links; not complete Milestone 3",
+  "checks": {
+    "full_check": {
+      "exit_code": 0,
+      "foundation_passed": 200,
+      "foundation_failed": 0,
+      "frontend_passed": 3,
+      "legacy_passed": 32,
+      "contract_drift": false,
+      "application_boundary_findings": 0
+    },
+    "history_tests": {
+      "passed": 17,
+      "includes_actual_native_generation": true,
+      "model": "qwen3:1.7b",
+      "engine": "source-built fyp-inference",
+      "restored_scoped_history": true
+    },
+    "runtime_race_and_acceptance": {
+      "passed": 21,
+      "fixed_issue": "Hardware status read allocation after unload cleared it"
+    },
+    "fresh_source": {
+      "passed": true,
+      "foundation_passed": 190,
+      "foundation_skipped": 10,
+      "m0_or_private_state_copied": false,
+      "evidence": "b301-fresh-source-check.json"
+    },
+    "offline_desktop_with_weights": {
+      "passed": true,
+      "evidence": "b301-desktop-smoke.json"
+    },
+    "offline_desktop_without_weights": {
+      "passed": true,
+      "evidence": "b301-desktop-smoke-no-model.json"
+    }
+  },
+  "preview": {
+    "path": ".local/product/personal-assistant-preview-linux-x86_64.tar.gz",
+    "sha256": "fe9a1e4d684735eab0e3287c3d50e8bcba633552a99c7fdfb9a3612ef20b4aed",
+    "bytes": 29298604,
+    "verified_files": 42,
+    "unsigned": true
+  },
+  "failed_attempts_preserved": [
+    {
+      "check": "initial B301 focused tests",
+      "result": "UUID list item parsing rejected JSON string IDs; corrected item-level validation and reran successfully"
+    },
+    {
+      "check": "first full check",
+      "result": "198 passed, 1 failed; real hardware-status race found and fixed (FLG-027)"
+    },
+    {
+      "check": "concurrent diagnostic rerun",
+      "result": "CPU generation timed out under concurrent model tests; final native/full checks run serially"
+    },
+    {
+      "check": "first desktop build",
+      "result": "ETXTBSY while an owned model test used the binary; rebuilt after tests finished (FLG-028)"
+    }
+  ],
+  "limits": [
+    "History action endpoint records owner reports; it does not execute tools or verify their reported side effects.",
+    "Folder labels provide no filesystem permission or on-disk projections; B302 is next.",
+    "Personal memory/retrieval/UI/export acceptance B303-B306 remains pending.",
+    "Backend build publication while a worker is active remains B903 work (FLG-028)."
+  ],
+  "source_sha256": {
+    "services/supervisor/src/fyp_supervisor/history.py": "34a4340e376eb3b6a574e2b1f279c6a0072242df006eb01e7042be3f3db155e4",
+    "services/supervisor/src/fyp_supervisor/store.py": "cf9246029eff6c11831a28976de20db74ca48a0d7b9aec04e10579679d9e8863",
+    "services/supervisor/src/fyp_supervisor/api.py": "4d34fb2411ac9c3ac5e449643a7f3d9392bdaee9fa5e19b1b0dc8b7f9cff7077",
+    "services/supervisor/src/fyp_supervisor/conversations.py": "ce2c9a0f23f0d2446b9143fff73dff55cc8d253c38c1e8dc21fc717e52c65365",
+    "services/supervisor/src/fyp_supervisor/native_runtime.py": "6a9625655c50e667228cfbf78730c6c0344a790af40fbf87f7b60c0cf70e23d0",
+    "packages/contracts/src/fyp_contracts/models.py": "0df57bf50f47c89e2a9ee10f0818c1869e4e14fef1db08e5f8e66bee1f5ad9c8",
+    "packages/contracts/schema.json": "b874393606fbdfcbb40df794babdf693ad9be8ecc9d8c6fb4f413849c94cb4cd",
+    "apps/desktop/src/generated/contracts.ts": "2890b4ad79959d002d5cb763af207da52a5ccf6da99ea060f8b9099d0682d47a",
+    "apps/desktop/src-tauri/src/main.rs": "6eab0c1b5be8107bdd9812289db3cfc20a8dd62d57fef6ec01e244a092d7c0f9",
+    "apps/desktop/src/smoke.ts": "edb905e89c7c6fd0fdb69ab98a57f812d919de69dc87457c6bcf23e2ff04e0af",
+    "tests/foundation/test_history.py": "d5e999fabe5f003b0dfaf879997e687bbe8ab126b9a06595d80117d9621ba0b0",
+    "tests/foundation/test_compute.py": "1b851d302b6c18a86bc43877ce9d048558cc91cadb63e0217e179a95e6768718",
+    "tests/foundation/test_conversations.py": "40a07f2596d3265b429db36c0448028e0af2bdbc1f05704454054578962027bf",
+    "scripts/build_desktop.py": "c9b4b8b38d9907531238ccc623a19c703c57bc10527e426e1241d5f7a171dc30",
+    "scripts/smoke_desktop.py": "713c6636c2397db0a0ea317bf7a0caa3361ae2db07562f2b24c08bb1f8fdd23d",
+    "docs/product/schemas/folder-session.schema.json": "da18711f9f2c4d2a39cfc4d88d90a05deb0cbeec06dc8a892435d8f498a16387"
+  }
+}

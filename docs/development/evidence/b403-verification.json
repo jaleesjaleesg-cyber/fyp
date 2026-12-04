@@ -1,0 +1,81 @@
+{
+  "task": "B403",
+  "run_id": "run_20261111T015231Z_claude_b403_b569",
+  "host": "Fedora 44 x86_64, CPU, offline",
+  "full_check": {
+    "foundation_passed": 377,
+    "frontend_passed": 15,
+    "regression_passed": 32,
+    "exit_code": 0
+  },
+  "rust_bridge_tests": {
+    "passed": 2
+  },
+  "focused": {
+    "tests/foundation/test_b403_traces.py": 18,
+    "tests/frontend/markdown.test.ts": 3,
+    "all_passed": true
+  },
+  "fresh_source": {
+    "passed": 363,
+    "skipped": 14,
+    "evidence": "evidence/b403-fresh-source-check.json"
+  },
+  "packaged_preview": {
+    "sha256": "deec453d79858627139ef7dc6763b683051fd454799482226ab5715248cbec66",
+    "bytes": 29636556,
+    "without_model": {
+      "passed": true,
+      "evidence": "evidence/b403-desktop-smoke-no-model.json",
+      "check": "ui_activity_trace"
+    },
+    "with_model": {
+      "passed": true,
+      "evidence": "evidence/b403-desktop-smoke.json",
+      "ui_reply_trace": true,
+      "reply_trace_detail": {
+        "compute": "cpu",
+        "context_tokens": 4096,
+        "context_tokens_used": 3318,
+        "grants": [
+          "model.generate",
+          "tool.observe"
+        ],
+        "model": "qwen3:1.7b",
+        "model_sha256": "3d0b790534fe4b79525fc3692950408dca41171676ed7e21db57af5c65ef6ab6",
+        "prompt_tokens": 3318,
+        "tool_calls": [
+          "time.now:succeeded:81de7ac3"
+        ],
+        "tools": [
+          "memory_search",
+          "time_now"
+        ]
+      }
+    }
+  },
+  "flg_012_measurement": {
+    "conversation_messages": 200,
+    "detail_poll_ms_median": 3.09,
+    "detail_poll_ms_p95": 3.35,
+    "poll_interval_ms": 350,
+    "cpu_share_estimate_percent": 0.88
+  },
+  "ui_preview": {
+    "console_errors": 0,
+    "horizontal_overflow_at_375px": false
+  },
+  "findings": {
+    "resolved": [
+      "FLG-011 (B403 part)",
+      "FLG-043"
+    ],
+    "decided": [
+      "FLG-012 -> keep polling; re-check at B904"
+    ]
+  },
+  "not_verified": [
+    "keyboard/screen-reader review",
+    "GPU placement in a trace (only CPU host)"
+  ]
+}

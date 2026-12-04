@@ -1,0 +1,23 @@
+{
+  "started_at_utc": "2026-11-08T22:34:56Z",
+  "url": "https://github.com/ollama/ollama/releases/download/v0.40.15/ollama-linux-amd64.tar.zst",
+  "size": 1543547172,
+  "cancelled_state": "cancelled",
+  "partial_bytes_kept": 63963136,
+  "final_state": "complete",
+  "final_detail": "Engine 0.40.15 installed and verified",
+  "total_seconds": 666.8,
+  "runtime_state": "ready",
+  "probe": {
+    "version": 1,
+    "model": "qwen3:1.7b",
+    "passed": true,
+    "seconds": 3.395,
+    "detail": "Real local generation returned the expected answer",
+    "checked_at": "2026-11-08T22:46:06.182154Z"
+  },
+  "manifest_ok": true,
+  "archive_removed_after_install": true,
+  "passed": true,
+  "finished_at_utc": "2026-11-08T22:46:06Z"
+}

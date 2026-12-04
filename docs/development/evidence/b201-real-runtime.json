@@ -1,0 +1,50 @@
+{
+  "recorded_at_utc": "2026-11-09T01:02:34Z",
+  "runtime_version": "0.40.15",
+  "runtime_binary_sha256": "5b8be7213d4ba3ba587bceaeed897ef39a09fc44c51e490c098aa31ba7b9d3cf",
+  "probe": {
+    "version": 1,
+    "model": "qwen3:1.7b",
+    "passed": true,
+    "seconds": 2.93,
+    "detail": "Real local generation returned the expected answer",
+    "checked_at": "2026-11-09T01:02:34.298323Z"
+  },
+  "start_to_ready_seconds": 3.2,
+  "hardware": {
+    "architecture": "x86_64",
+    "logical_cpus": 8,
+    "memory_total_bytes": 16079163392,
+    "selected_compute": "cpu",
+    "compute_reason": "No supported accelerator with enough measurable VRAM; using CPU inference"
+  },
+  "accelerators": [
+    {
+      "version": 1,
+      "vendor": "amd",
+      "name": "AMD display device (card1)",
+      "vram_bytes": 536870912,
+      "source": "sysfs",
+      "vram_available_bytes": null
+    }
+  ],
+  "events": [
+    "runtime.started",
+    "runtime.ready",
+    "runtime.failed",
+    "runtime.started",
+    "runtime.stopped"
+  ],
+  "crash_detected_without_fallback": true,
+  "stop_reaped_process_group": true,
+  "unrelated_runtime": {
+    "still_running": true,
+    "home_unchanged": true,
+    "requests_seen_by_unrelated_runtime": [
+      "GET /api/version"
+    ],
+    "reusable": false
+  },
+  "shared_model_store_unchanged": true,
+  "host_ollama_dir_created": false
+}

@@ -1,0 +1,69 @@
+{
+  "source_sha256": {
+    "services/inference/worker.cpp": "cd31d8fb9aab5b0ef18b1b3cd44b77746e07fa337982fa32e3b5bd5b52575360",
+    "services/inference/tools.hpp": "54a7188371cd76c7fbbae5db02012fbdf530a3c732fd5fd6172cbba6d5022ce2",
+    "services/inference/CMakeLists.txt": "0b276a774cdc8db8675634c2be6e12ee7073005eebe144f45d9fff8425a9070c",
+    "services/supervisor/src/fyp_supervisor/native_runtime.py": "c67dc69f559e54c3351d5b564daeb3cc4b5d283f498707fedda61a3471e4f48e",
+    "services/supervisor/src/fyp_supervisor/compute.py": "0a778c9762de0bc03a5a57132e8c47cfbfaf5c7209f259a489a0d05209a06cbb",
+    "services/supervisor/src/fyp_supervisor/model_files.py": "57ae9d104d62bb540eba5c41fafa9964b3e5ce18c356d94042c7cbd69aea273b",
+    "packages/contracts/src/fyp_contracts/models.py": "1822a739983618c0aeb570e81b276c9ae59990d08c9dfc0c721d229084382ce0",
+    "vendor/llama.cpp/src/models/qwen3next.cpp": "7aaf89e1a0f098c598613874c9dd854293d4a25ef52ec606d654617e9c83273e",
+    "vendor/llama.cpp.provenance.json": "3dd53cc48c3fb45a438fb5201fee77db91a4b43a5af1501cfcb77eb34936385e",
+    "experiments/cloud/native_probe.py": "4566d5b92fe647709dc6609c4e0e7239e5dfcbbcb6ff96fb7276ef4575c2407a",
+    "scripts/build_inference.py": "9dceec1f73480555dd3b8885ec251ce53fd5cd66b3a5f9ee5cb939d0bbea941b"
+  },
+  "backend_manifest": {
+    "version": 1,
+    "engine": "fyp-native",
+    "backend_revision": "7d7f0287530bc8981690f361d8c1627dbae1c99a",
+    "build": {
+      "cuda": true,
+      "cuda_architectures": "120"
+    },
+    "files": {
+      "fyp-inference-cpu": "8d7373f876964daf3097348b4e98f4f556779cecbefcd2cfd8eefc5f47f792c6",
+      "LICENSE.llama.cpp": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+      "fyp-inference": "f60040fe1a96c412c93dc51ed16e62079aef5b663d7180e5447819fc3bf5e189",
+      "LICENSE.Qwen": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "NOTICE.json.hpp": "08f19bbcc66ff3082f5caf58867b1232987dba98d82e2b29d870722fce42776b",
+      "LICENSE.registry-compat": "5934ed2ce0d15154bcdb9c85203210abac0da4314af34081e36df4599f90b226",
+      "LICENSE.nlohmann": "46a65cffd1ea955132d95a8dd921640714a8d6b537d2e4e482d31145ae95b603"
+    }
+  },
+  "model_download": {
+    "model": "qwen3-coder-next:q4_K_M",
+    "manifest_sha256": "ca06e9e4087c714d44355bf954099187890e63084b4a632b8e9956c4b9492074",
+    "verified_blobs": [
+      {
+        "sha256": "5d55cac51f303b790c7fafb707fbec596ad64c7af9282619aa7dc88a37646d4c",
+        "size": 490
+      },
+      {
+        "sha256": "30e51a7cb1cf1333b9e298b90b4c7790fe2572d8736b002482a0ac96328a2ffb",
+        "size": 51741599936
+      },
+      {
+        "sha256": "7339fa418c9ad3e8e12e74ad0fd26a9cc4be8703f9c110728a992b193be85cb2",
+        "size": 11355
+      },
+      {
+        "sha256": "d3cd8304aca0bee18d90ec3736dd8e7800fb2831a8e8d4184573e0475ec4576e",
+        "size": 42
+      }
+    ]
+  },
+  "host_python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "product_python": "Python 3.11.15",
+  "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887, 97251, 580.82.07, 12.0",
+  "dynamic_dependencies": "\tlinux-vdso.so.1 (0x00007ffe9fdc0000)\n\tlibcudart.so.13 => /usr/local/cuda-13.0/targets/x86_64-linux/lib/libcudart.so.13 (0x00007a230be00000)\n\tlibcublas.so.13 => /usr/local/cuda-13.0/targets/x86_64-linux/lib/libcublas.so.13 (0x00007a2308800000)\n\tlibcuda.so.1 => /usr/lib64-nvidia/libcuda.so.1 (0x00007a2302a00000)\n\tlibstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007a2302782000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007a2308717000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007a230c162000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007a230256f000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007a23108cc000)\n\tlibdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007a230c15d000)\n\tlibpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007a230c158000)\n\tlibrt.so.1 => /lib/x86_64-linux-gnu/librt.so.1 (0x00007a230c153000)\n\tlibcublasLt.so.13 => /usr/local/cuda-13.0/targets/x86_64-linux/lib/libcublasLt.so.13 (0x00007a22dc600000)\n",
+  "archive": {
+    "name": "fyp-native-cuda-colab-sm120.tar.gz",
+    "bytes": 50948891,
+    "sha256": "45984e3836d66cd6ac8324424da427044bfc6d1d77fa860a1ed715b6588d4987"
+  },
+  "glibc_requirements": {
+    "fyp-inference": "2.38",
+    "fyp-inference-cpu": "2.38"
+  }
+}

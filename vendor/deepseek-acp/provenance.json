@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "upstream": "https://github.com/deepseek-ai/deepseek-harness",
+  "revision": "fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159",
+  "license": "MIT",
+  "license_source": "https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/LICENSE",
+  "safety_notice": "SAFETY.md",
+  "selection": [
+    "LICENSE",
+    "SAFETY.md",
+    "packages/acp/acp/README.md",
+    "packages/acp/acp/src/index.ts",
+    "packages/acp/acp/src/session.ts",
+    "packages/acp/acp/src/updates.ts"
+  ],
+  "excluded": [
+    "apps",
+    "native",
+    "website",
+    "packages/cordis",
+    "packages/agent",
+    "packages/llm",
+    "packages/session",
+    "packages/session-persistence",
+    "packages/user-approval"
+  ],
+  "unmodified_files": {
+    "LICENSE": "ebb4f09972aee8608be255debaf78451a68e95c290f55c240dec2ecfa16ea6be",
+    "SAFETY.md": "62075bb51e0f7790441e7722ff12063107b4866019332e71ef01b63b6f880fee",
+    "packages/acp/acp/README.md": "f72402f208acd96fa65359cd8ea083e3944c7f30b0f835eb9fd2ce1705bf432b",
+    "packages/acp/acp/src/index.ts": "42cbfcdf68633b508b95397be395e8d6fb40c61d37ea2a298a5c176f3ce25789",
+    "packages/acp/acp/src/session.ts": "471cab9dfdb6b3332b5bd6f3b9574a6d785911a06f1c922fe1117bc4ea416058",
+    "packages/acp/acp/src/updates.ts": "b4c48504777ad309b3b461d92275a39add79914f9202f9d94ff1c29e9e561d0d"
+  },
+  "local_adaptation": {
+    "worker_module": "services/supervisor/src/fyp_supervisor/acp_worker.mjs",
+    "supervisor_adapter": "services/supervisor/src/fyp_supervisor/harness.py",
+    "summary": "Selected ACP JSON-RPC 2.0 NDJSON session/prompt/update/cancel/close protocol and workspace validation (index.ts, session.ts, updates.ts) adapted into a standalone zero-dependency Node ESM worker confined with bwrap --unshare-all. Whole-application Cordis/DSH agent runtime, MCP servers, additionalDirectories, and direct model/tool execution are excluded; all model generation and tool proposals route back to the product supervisor over stdio under explicit capability grants and ToolGateway."
+  }
+}

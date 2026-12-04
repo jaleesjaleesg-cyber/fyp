@@ -1,0 +1,29 @@
+- main [ref=e2]:
+  - heading "Conversation" [level=1] [ref=e3]
+  - generic [ref=e5]:
+    - region [ref=e6]:
+      - generic [ref=e7]:
+        - heading "Conversations" [level=2] [ref=e8]
+        - button "New" [ref=e9] [cursor=pointer]
+      - list [ref=e10]:
+        - listitem [ref=e11]:
+          - button "What does SATURN_CODE refer to? Answer briefly. Nov 10" [ref=e12] [cursor=pointer]:
+            - generic [ref=e13]: What does SATURN_CODE refer to? Answer briefly.
+            - time [ref=e14]: Nov 10
+    - region "Conversation" [ref=e15]:
+      - group [ref=e16]:
+        - generic "Context for the latest reply · 532 / 4,096 tokens" [ref=e17] [cursor=pointer]
+      - generic [ref=e18]:
+        - article [ref=e19]:
+          - paragraph [ref=e20]: You
+          - paragraph [ref=e21]: What does SATURN_CODE refer to? Answer briefly.
+        - article [ref=e22]:
+          - paragraph [ref=e23]: Assistant
+          - paragraph [ref=e24]: SATURN_CODE refers to a specific artifact or component mentioned in the historical event log, which was part of a failed attempt in the context of the session.
+      - generic [ref=e25]:
+        - generic [ref=e26]: Message
+        - textbox "Message" [ref=e27]:
+          - /placeholder: Ask anything… (Enter to send, Shift+Enter for a new line)
+        - generic [ref=e28]:
+          - generic [ref=e29]: On this device
+          - button "Send" [disabled] [ref=e30]

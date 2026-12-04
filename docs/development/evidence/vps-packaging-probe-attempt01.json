@@ -1,0 +1,37 @@
+{
+  "started_at_unix": 1794167314.1314712,
+  "existing_services_before": {
+    "count": 10,
+    "sha256": "cae4832db010ab40a56ed240a4b584499f311e5b6377eba105925de5784f90be"
+  },
+  "resource_limits": {
+    "memory_bytes": 536870912,
+    "cpu_quota_percent": 25,
+    "tasks": 32,
+    "runtime_max_seconds": 45
+  },
+  "private_network": true,
+  "run_user": "nobody",
+  "phases": [
+    {
+      "phase": "first",
+      "exit_code": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"service.py\", line 36, in <module>\n  File \"service.py\", line 12, in self_test\n  File \"pyimod02_importers.py\", line 457, in exec_module\n  File \"openjarvis_rust/__init__.py\", line 1, in <module>\nImportError: /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_ABI_GNU2_TLS' not found (required by /srv/fyp-experiments/m0-9sbwv4ni/service/_internal/libgcc_s.so.1)\n[PYI-2097479:ERROR] Failed to execute script 'service' due to unhandled exception!\n",
+      "stdout": ""
+    }
+  ],
+  "passed": false,
+  "owned_files_removed": true,
+  "existing_services_after": {
+    "count": 10,
+    "sha256": "cae4832db010ab40a56ed240a4b584499f311e5b6377eba105925de5784f90be"
+  },
+  "existing_services_unchanged": true,
+  "finished_at_unix": 1794167315.0735347,
+  "artifact_sha256": "d23041e406545c9278074ddb8eae2fd1d3bf14811eabd6472d76db8c28d2ae2f",
+  "source_sha256": {
+    "run_vps_probe.py": "b159566dad500c490ce6fbf3e2b3c5a2e514e718ceb0b8c3d2853aa61bf45e69",
+    "vps_payload.py": "ae8c414e97bd53fe1ad8cd8c4541dc6aea1f8ad49f070b069d32282ecade7772",
+    "service.py": "edab1339066b10ab0f1c422351e8404ed3fc21225b0998f1df5cbf63758f9bd5"
+  }
+}

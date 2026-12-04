@@ -1,0 +1,33 @@
+{
+  "recorded_at_utc": "2026-11-09T00:00:47.269381+00:00",
+  "run_id": "run_20261108T231930Z_codex_reuse_audit",
+  "in_place": {
+    "foundation_passed": 73,
+    "frontend_passed": 3,
+    "engineering_regressions_passed": 32
+  },
+  "fresh_source": {
+    "foundation_passed": 68,
+    "real_tests_skipped": 5,
+    "frontend_passed": 3,
+    "engineering_regressions_passed": 32,
+    "bootstrap_and_check_passed": true
+  },
+  "source_boundary_guard": {
+    "production_python_files": 14,
+    "findings": [],
+    "passed": true
+  },
+  "frozen_legacy_application_imports": false,
+  "foreign_inference_runtime_supplied_to_smoke": false,
+  "packaged_with_weights": true,
+  "packaged_without_weights": true,
+  "archive_sha256": "d32a0d8a7ded261736e7ec0ecf351e2c2dd767dfc9bea711b336eb6465ec3614",
+  "native_backend_revision": "7d7f0287530bc8981690f361d8c1627dbae1c99a",
+  "native_required_glibc": "2.43",
+  "gpu_qualified": false,
+  "full_product_release_acceptance": false,
+  "vps_colab_or_drive_used": false,
+  "source_files_hashed": 79,
+  "b202_complete": false
+}

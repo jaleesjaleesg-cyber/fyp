@@ -1,0 +1,395 @@
+{
+  "schema_version": 1,
+  "captured_at_utc": "2026-11-08T16:07:21Z",
+  "workspace": "/home/goraya/Desktop/fyp",
+  "system": {
+    "os_release": {
+      "NAME": "Fedora Linux",
+      "ID": "fedora",
+      "PRETTY_NAME": "Fedora Linux 44 (Workstation Edition)",
+      "VERSION": "44 (Workstation Edition)",
+      "RELEASE_TYPE": "stable",
+      "VERSION_ID": "44",
+      "VERSION_CODENAME": "",
+      "ANSI_COLOR": "0;38;2;60;110;180",
+      "LOGO": "fedora-logo-icon",
+      "CPE_NAME": "cpe:/o:fedoraproject:fedora:44",
+      "DEFAULT_HOSTNAME": "fedora",
+      "HOME_URL": "https://fedoraproject.org/",
+      "DOCUMENTATION_URL": "https://docs.fedoraproject.org/en-US/fedora/f44/",
+      "SUPPORT_URL": "https://ask.fedoraproject.org/",
+      "BUG_REPORT_URL": "https://bugzilla.redhat.com/",
+      "REDHAT_BUGZILLA_PRODUCT": "Fedora",
+      "REDHAT_BUGZILLA_PRODUCT_VERSION": "44",
+      "REDHAT_SUPPORT_PRODUCT": "Fedora",
+      "REDHAT_SUPPORT_PRODUCT_VERSION": "44",
+      "SUPPORT_END": "2027-05-19",
+      "VARIANT": "Workstation Edition",
+      "VARIANT_ID": "workstation"
+    },
+    "kernel": "7.2.7-200.fc44.x86_64",
+    "architecture": "x86_64"
+  },
+  "cpu": {
+    "available": true,
+    "executable": "/usr/bin/lscpu",
+    "exit_code": 0,
+    "fields": {
+      "lscpu": [
+        {
+          "field": "Architecture:",
+          "data": "x86_64"
+        },
+        {
+          "field": "CPU op-mode(s):",
+          "data": "32-bit, 64-bit"
+        },
+        {
+          "field": "Address sizes:",
+          "data": "48 bits physical, 48 bits virtual"
+        },
+        {
+          "field": "Byte Order:",
+          "data": "Little Endian"
+        },
+        {
+          "field": "CPU(s):",
+          "data": "8"
+        },
+        {
+          "field": "On-line CPU(s) list:",
+          "data": "0-7"
+        },
+        {
+          "field": "Vendor ID:",
+          "data": "AuthenticAMD"
+        },
+        {
+          "field": "Model name:",
+          "data": "AMD Ryzen 7 4700U with Radeon Graphics"
+        },
+        {
+          "field": "CPU family:",
+          "data": "23"
+        },
+        {
+          "field": "Model:",
+          "data": "96"
+        },
+        {
+          "field": "Thread(s) per core:",
+          "data": "1"
+        },
+        {
+          "field": "Core(s) per socket:",
+          "data": "8"
+        },
+        {
+          "field": "Socket(s):",
+          "data": "1"
+        },
+        {
+          "field": "Stepping:",
+          "data": "1"
+        },
+        {
+          "field": "Frequency boost:",
+          "data": "enabled"
+        },
+        {
+          "field": "CPU(s) scaling MHz:",
+          "data": "112%"
+        },
+        {
+          "field": "CPU max MHz:",
+          "data": "2000.0000"
+        },
+        {
+          "field": "CPU min MHz:",
+          "data": "1400.0000"
+        },
+        {
+          "field": "BogoMIPS:",
+          "data": "3992.44"
+        },
+        {
+          "field": "Flags:",
+          "data": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 cqm rdt_a rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local clzero irperf xsaveerptr rdpru wbnoinvd cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif v_spec_ctrl umip rdpid overflow_recov succor smca"
+        },
+        {
+          "field": "Virtualization:",
+          "data": "AMD-V"
+        },
+        {
+          "field": "L1d cache:",
+          "data": "256 KiB (8 instances)"
+        },
+        {
+          "field": "L1i cache:",
+          "data": "256 KiB (8 instances)"
+        },
+        {
+          "field": "L2 cache:",
+          "data": "4 MiB (8 instances)"
+        },
+        {
+          "field": "L3 cache:",
+          "data": "8 MiB (2 instances)"
+        },
+        {
+          "field": "NUMA node(s):",
+          "data": "1"
+        },
+        {
+          "field": "NUMA node0 CPU(s):",
+          "data": "0-7"
+        },
+        {
+          "field": "Vulnerability Gather data sampling:",
+          "data": "Not affected"
+        },
+        {
+          "field": "Vulnerability Ghostwrite:",
+          "data": "Not affected"
+        },
+        {
+          "field": "Vulnerability Indirect target selection:",
+          "data": "Not affected"
+        },
+        {
+          "field": "Vulnerability Itlb multihit:",
+          "data": "Not affected"
+        },
+        {
+          "field": "Vulnerability L1tf:",
+          "data": "Not affected"
+        },
+        {
+          "field": "Vulnerability Mds:",
+          "data": "Not affected"
+        },
+        {
+          "field": "Vulnerability Meltdown:",
+          "data": "Not affected"
+        },
+        {
+          "field": "Vulnerability Mmio stale data:",
+          "data": "Not affected"
+        },
+        {
+          "field": "Vulnerability Old microcode:",
+          "data": "Not affected"
+        },
+        {
+          "field": "Vulnerability Reg file data sampling:",
+          "data": "Not affected"
+        },
+        {
+          "field": "Vulnerability Retbleed:",
+          "data": "Mitigation; untrained return thunk; SMT disabled"
+        },
+        {
+          "field": "Vulnerability Spec rstack overflow:",
+          "data": "Mitigation; SMT disabled"
+        },
+        {
+          "field": "Vulnerability Spec store bypass:",
+          "data": "Mitigation; Speculative Store Bypass disabled via prctl"
+        },
+        {
+          "field": "Vulnerability Spectre v1:",
+          "data": "Mitigation; usercopy/swapgs barriers and __user pointer sanitization"
+        },
+        {
+          "field": "Vulnerability Spectre v2:",
+          "data": "Mitigation; Retpolines; IBPB conditional; STIBP disabled; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected"
+        },
+        {
+          "field": "Vulnerability Srbds:",
+          "data": "Not affected"
+        },
+        {
+          "field": "Vulnerability Tsa:",
+          "data": "Not affected"
+        },
+        {
+          "field": "Vulnerability Tsx async abort:",
+          "data": "Not affected"
+        },
+        {
+          "field": "Vulnerability Vmscape:",
+          "data": "Mitigation; IBPB before exit to userspace"
+        }
+      ]
+    }
+  },
+  "memory": {
+    "MemTotal_bytes": 16079163392,
+    "MemAvailable_bytes": 6121119744,
+    "SwapTotal_bytes": 12884893696,
+    "SwapFree_bytes": 10446405632
+  },
+  "workspace_disk": {
+    "total_bytes": 155138916352,
+    "used_bytes": 100431814656,
+    "free_bytes": 51243589632
+  },
+  "display_adapters": {
+    "available": true,
+    "executable": "/usr/bin/lspci",
+    "exit_code": 0,
+    "output": "03:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] Renoir [Radeon Vega Series / Radeon Vega Mobile Series] [1002:1636] (rev c2)"
+  },
+  "device_access": {
+    "/dev/kfd": {
+      "exists": true,
+      "read_write": true
+    },
+    "/dev/dri/renderD128": {
+      "exists": true,
+      "read_write": true
+    }
+  },
+  "tools": {
+    "python": {
+      "available": true,
+      "executable": "/usr/bin/python",
+      "exit_code": 0,
+      "output": "Python 3.14.7"
+    },
+    "python3.11": {
+      "available": true,
+      "executable": "/home/goraya/.local/bin/python3.11",
+      "exit_code": 0,
+      "output": "Python 3.11.15"
+    },
+    "uv": {
+      "available": true,
+      "executable": "/home/goraya/.local/bin/uv",
+      "exit_code": 0,
+      "output": "uv 0.11.32 (x86_64-unknown-linux-gnu)"
+    },
+    "node": {
+      "available": true,
+      "executable": "/home/goraya/.nvm/versions/node/v20.20.2/bin/node",
+      "exit_code": 0,
+      "output": "v20.20.2"
+    },
+    "npm": {
+      "available": true,
+      "executable": "/home/goraya/.nvm/versions/node/v20.20.2/bin/npm",
+      "exit_code": 0,
+      "output": "10.8.2"
+    },
+    "pnpm": {
+      "available": false
+    },
+    "git": {
+      "available": true,
+      "executable": "/usr/bin/git",
+      "exit_code": 0,
+      "output": "git version 2.55.0"
+    },
+    "rustc": {
+      "available": true,
+      "executable": "/usr/bin/rustc",
+      "exit_code": 0,
+      "output": "rustc 1.98.1 (48a229cea 2026-09-01) (Fedora 1.98.1-1.fc44)"
+    },
+    "cargo": {
+      "available": true,
+      "executable": "/usr/bin/cargo",
+      "exit_code": 0,
+      "output": "cargo 1.98.1 (797e8a9bc 2026-08-05) (Fedora 1.98.1-1.fc44)"
+    },
+    "gcc": {
+      "available": true,
+      "executable": "/usr/bin/gcc",
+      "exit_code": 0,
+      "output": "16.2.1"
+    },
+    "cmake": {
+      "available": true,
+      "executable": "/usr/bin/cmake",
+      "exit_code": 0,
+      "output": "cmake version 4.3.0\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake)."
+    },
+    "ollama": {
+      "available": false
+    },
+    "docker": {
+      "available": true,
+      "executable": "/usr/bin/docker",
+      "exit_code": 0,
+      "output": "Docker version 29.8.1, build 4a63305"
+    },
+    "podman": {
+      "available": true,
+      "executable": "/usr/bin/podman",
+      "exit_code": 0,
+      "output": "podman version 5.8.7"
+    },
+    "gh": {
+      "available": true,
+      "executable": "/usr/bin/gh",
+      "exit_code": 0,
+      "output": "gh version 2.97.0 (2026-07-31)\nhttps://github.com/cli/cli/releases/tag/v2.97.0"
+    },
+    "gcloud": {
+      "available": false
+    },
+    "az": {
+      "available": true,
+      "executable": "/home/goraya/.local/bin/az",
+      "error": "timeout"
+    },
+    "bwrap": {
+      "available": true,
+      "executable": "/usr/bin/bwrap",
+      "exit_code": 0,
+      "output": "bubblewrap 0.12.0"
+    },
+    "flock": {
+      "available": true,
+      "executable": "/usr/bin/flock",
+      "exit_code": 0,
+      "output": "flock from util-linux 2.41.5"
+    },
+    "strace": {
+      "available": false
+    }
+  },
+  "desktop_pkg_config": {
+    "gtk+-3.0": {
+      "available": true,
+      "executable": "/usr/bin/pkg-config",
+      "exit_code": 1,
+      "output": "Package gtk+-3.0 was not found in the pkg-config search path.\nPerhaps you should add the directory containing `gtk+-3.0.pc'\nto the PKG_CONFIG_PATH environment variable\nPackage 'gtk+-3.0' not found"
+    },
+    "webkit2gtk-4.1": {
+      "available": true,
+      "executable": "/usr/bin/pkg-config",
+      "exit_code": 1,
+      "output": "Package webkit2gtk-4.1 was not found in the pkg-config search path.\nPerhaps you should add the directory containing `webkit2gtk-4.1.pc'\nto the PKG_CONFIG_PATH environment variable\nPackage 'webkit2gtk-4.1' not found"
+    },
+    "javascriptcoregtk-4.1": {
+      "available": true,
+      "executable": "/usr/bin/pkg-config",
+      "exit_code": 1,
+      "output": "Package javascriptcoregtk-4.1 was not found in the pkg-config search path.\nPerhaps you should add the directory containing `javascriptcoregtk-4.1.pc'\nto the PKG_CONFIG_PATH environment variable\nPackage 'javascriptcoregtk-4.1' not found"
+    },
+    "dbus-1": {
+      "available": true,
+      "executable": "/usr/bin/pkg-config",
+      "exit_code": 1,
+      "output": "Package dbus-1 was not found in the pkg-config search path.\nPerhaps you should add the directory containing `dbus-1.pc'\nto the PKG_CONFIG_PATH environment variable\nPackage 'dbus-1' not found"
+    }
+  },
+  "local_ollama": {
+    "url": "http://127.0.0.1:11434/api/version",
+    "reachable": false,
+    "error": "URLError"
+  },
+  "account_access": "Not inspected. CLI presence is not proof of login, account identity, credits, or permissions.",
+  "gpu_acceleration": "Not validated. Device presence does not establish inference compatibility."
+}

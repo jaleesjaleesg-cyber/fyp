@@ -1,0 +1,109 @@
+# Owner ideas
+
+Ideas from the owner that are not (or not fully) in the plan yet. Agents record new owner ideas here verbatim, then add a triage note: how the idea fits the plan, open questions, and where it is scheduled. Workflow rules are in [.agent](.agent) ("Flagged findings, owner ideas and follow-up tasks"). Findings from development go to [.flagged](.flagged) instead.
+
+Status values: `New` (untriaged), `Scheduled`, `Needs owner decision`, `Mapped`, `Deferred`, `Done`, `Dropped` (owner only).
+
+## Index
+
+| ID | Idea | Status | Scheduled as |
+| --- | --- | --- | --- |
+| IDEA-001 | Smooth, minimal-effort onboarding with model recommendations, step explanations and an optional assistant name — fully offline (owner decision) | Done | [F203-1](docs/product/followups/F203-1.md) (external helper [F203-2](docs/product/followups/F203-2.md) dropped by owner) |
+| IDEA-002 | Reuse means source adaptation, not companion applications | Done | [OPS008](docs/product/DEVELOPMENT_BACKLOG.md), [F201-3](docs/product/followups/F201-3.md) |
+| IDEA-003 | Native CUDA, hardware choices and hybrid memory | Done | [F201-2](docs/product/followups/F201-2.md), [B202](docs/product/DEVELOPMENT_BACKLOG.md) |
+| IDEA-004 | Automatic end-of-turn review and important-finding capture/triage | Done | OPS011 / FLG-030 |
+| IDEA-005 | Easy, beginner-friendly in-app setup for external models (Gemini first; free quota is the limit) | Done | B501–B504, B901 (`AnthropicMessagesAdapter` + `OpenAICompatibleAdapter`), B902 (`ExternalProviders.tsx` + `Troubleshooting.tsx`; [B901 & B902 results](docs/development/B901_B902_RESULTS.md)) |
+| IDEA-006 | Easy onboarding to connect cloud computers (Azure free credits for testing) | Mapped | B701 (Done; [M7 results](docs/development/M7_RESULTS.md)), B902 (Done; [B901 & B902 results](docs/development/B901_B902_RESULTS.md)), B801–B803 (code/diagnostics/UI complete, Blocked solely on existing SSH-reachable GCP/Azure Linux VMs; [M8 results](docs/development/M8_RESULTS.md)) |
+
+## IDEA-004 — Automatic end-of-turn findings review
+
+- Recorded: 2026-11-09T23:37:20Z, `run_20261109T233532Z_codex_review_workflow_3559` (OPS011).
+- Owner's words:
+
+  > is the app also reviewd for anything we might need to worry about /plann or include in our development plan like new findings after each turn and they are then moved to flagged is it part of our workflow as previous developments did point out some things that were put into flagged and then eventually in our development plan that were not included initially in the scop update .agents and everywhere to inlcude such findings in .flagged if the agent think they are important automatically after each turn
+
+- Decision: Done in OPS011 as a standing workspace workflow, linked to FLG-030. Each turn requires a proportionate review, automatic important-finding capture/triage and explicit audit outcome; task/plan obligations follow the finding rather than being lost in a report. No extra permission is required for recording/triage; existing product/privacy/cost/publication boundaries remain. This does not add a background product feature or claim an exhaustive runtime audit after every turn.
+
+## IDEA-001 — Guided, premium onboarding
+
+- Recorded: 2026-11-09, run_20261108T212521Z_antigravity_flags.
+- Owner's words:
+
+  > we should make onboarding and starting smooth with a minimal external api for a model to handel everything for us users can ask question ask what to do next it will run commands find specs and everything keeping user work to minimum also helping them understand what is being done maybe even suggest them the models that are good for there setup and so on etc etc maybe naming there assistand(optinal) or something like this to make user special premium and not overwhelming
+
+- Restated goals:
+  1. Setup and first start take minimal user effort; the app does the work.
+  2. The user can ask questions during setup ("what should I do next?", "what is this doing?").
+  3. A helper model drives setup steps: inspects the device, finds specs, runs the needed setup actions.
+  4. Every action is explained in plain language as it happens.
+  5. Models are recommended for the user's actual hardware.
+  6. Optionally the user names their assistant.
+  7. It should feel special and premium, never overwhelming.
+- Fit with the plan:
+  - R01 already requires that internal dependencies need no separate onboarding; B902 includes "first-run guidance". Neither describes an assistant-guided flow, recommendations, explanations, or naming.
+  - Building blocks exist or are planned: hardware inspection and engine ownership (B201, done), model catalog/downloads with resource checks (B202), chat (B203), external providers with explicit grants (M5: B501–B504).
+  - The product is local-first: hosted calls need explicit, scoped permission and the user must see what would be sent. An external helper therefore has to be opt-in, clearly disclosed, and limited to setup information (device specs, chosen options), never personal files.
+  - "Run commands" should mean the app's own setup actions exposed as tools (inspect hardware, recommend, download, verify, start engine, run the answer check), each through the permission gateway and shown in the activity view. Not arbitrary shell access during onboarding.
+- Triage:
+  - **F203-1 (scheduled):** local guided onboarding without any external service: welcome and optional assistant name, hardware summary in plain words, hardware-based model recommendation with size/time estimates, one-click download/verify/start with step-by-step explanations, and a first answer. After B203, required before B205 (whose A01 setup acceptance it directly improves). Once a local model is ready, the user can ask it setup questions in the same flow.
+  - **F203-2 (dropped by owner, 2026-11-09):** optional external helper model for the moment before any local model exists, using a minimal subset of the M5 provider/grant work brought forward. Open questions for the owner:
+    1. Which "minimal external API"? A product-run endpoint (costs and operations for us), the user's own provider key, or a free/low-cost hosted model?
+    2. Is setup information (CPU, RAM, GPU, disk, OS) acceptable to send, with a preview, if the user opts in?
+    3. Should it be offered by default with a clear opt-out, or only behind an explicit "get help from an online assistant" choice? (The privacy design currently implies the latter.)
+- **Owner decision (2026-11-09, run_20261108T213459Z_antigravity_idea_decision):**
+
+  > taking my words back the offline scheduled onboarding is better
+
+  Onboarding stays fully offline and local (F203-1). No external API or online helper model is used during setup; F203-2 is dropped and the three open questions above are closed. Setup questions are answered by the user's local assistant once its model is ready, and by built-in explanations before that.
+
+
+## IDEA-002 — Reuse means source adaptation, not companion applications
+
+- Owner clarification: 9 November 2026; run_20261108T231930Z_codex_reuse_audit.
+- Verbatim relevant instruction (the full message and Antigravity transcript are in .agent):
+
+  > when orignally i said that what can be reuse reuse it i think you misunderstood that what i meant is copying the code and tweaking it to fit in our app not make an external app a dependency make our own version of what they had
+
+- Decision: Accepted architecture clarification, implemented through OPS008/F201-3 and the source reuse policy. It takes precedence over earlier whole-application adapter proposals. No capability class is removed. Standard framework/native-library dependencies retain explicit rationale and attribution; they are not presented as wholly authored product code.
+- Scope: audit current product and future code adoption; keep experiments separate; no new paid resources or external messages are authorized by this clarification.
+
+
+## IDEA-003 — Native CUDA, hardware choices and hybrid memory
+
+- Recorded: 9 November 2026, run_20261109T001736Z_codex_cuda_b202; full owner prompt in .agent.
+- Owner words:
+
+  > CUDA integration first: Compile your existing native worker with NVIDIA acceleration and test on the Colab GPU. Keep the same private protocol, model management and permissions.
+  > Hardware detection and fallback: Detect compatible accelerators, show VRAM availability and let users select Auto, GPU or CPU, with truthful error reporting.
+  > Hybrid memory allocation: Implement configurable GPU layer offloading and validate larger models using GPU and system RAM together.
+  > Most importantly, the planned plug-and-play model feature should remain independent of the hardware backend.
+
+- Triage: Scheduled in F201-2 first, then finish B202 in this run. Qualify our worker with Next Q4, measured memory, streaming, cancel and bounded tool proposals. No foreign assistant application or stock inference server becomes a required runtime. General tools and other accelerator backends remain separately qualified milestones.
+
+
+## IDEA-005 — Beginner-friendly external model setup
+
+- Recorded: 2026-11-11T03:41:31Z, `run_20261111T034004Z_claude_ownerdecisions_0a20` (OPS017); the full owner message is in .agent.
+- Owner's words:
+
+  > gemini should come first as i have 5-6 keys each with generous free quota 20 calls per key for flash 3.8 model and 500 per key for flash 3.5 lite anthropic and open ai are also welcome but for testing gemini will be used we need to figure out a way for in ui configuring for external models easy begginer way the limit is the free quota i will provide the free quota when u ask me
+
+- Triage: Mapped to B501, B502 and B504, with B902 reviewing.
+  - Gemini is the first adapter and test provider; Anthropic and OpenAI follow (second provider by B901).
+  - The connection flow is guided in the UI: pick a provider, get a key, paste it, run a one-call test, see the destination, and set limits.
+  - Keys are stored as credential references only. Live calls stay within the free quota, which the owner provides when asked.
+  - Completed in B501–B504 / OPS022 (2026-11-12): owner-supplied Google AI Studio Free Tier Rate Limits (`Gemini Project 22`) saved in [docs/product/GEMINI_FREE_TIER_LIMITS.md](docs/product/GEMINI_FREE_TIER_LIMITS.md) and [gemini-free-tier-limits.json](docs/development/evidence/gemini-free-tier-limits.json) (`gemini-3.5-flash-lite` 15 RPM / 250K TPM / 500 RPD, `gemini-3.8-flash` 5 RPM / 250K TPM / 20 RPD, `gemini-4-argon`/`4-carbon` 0 Free Tier RPD), and bounded live verification ([b504-live-gemini.json](docs/development/evidence/b504-live-gemini.json)) passed within 1 key's free quota (`6/500` RPD used; zero rotation). Completed B901 & B902 (`OPS028`, 2026-11-15): added beginner-friendly Anthropic Claude (`claude-sonnet-4-5`, `claude-haiku-4-5`) & OpenAI-compatible setup cards alongside Gemini Free Tier in `ExternalProviders.tsx`, plus live external-provider readiness diagnostics and recovery steps in `Troubleshooting.tsx` ([B901 & B902 results](docs/development/B901_B902_RESULTS.md)). Status: `Done`.
+  - Privacy: hosted calls stay explicit, per-grant and visible. Tests use one key's own quota at a time, with no automatic key rotation to exceed free limits.
+
+## IDEA-006 — Easy onboarding to connect cloud computers
+
+- Recorded: 2026-11-11T03:41:31Z, `run_20261111T034004Z_claude_ownerdecisions_0a20` (OPS017).
+- Owner's words:
+
+  > i have free micorsoft azure credits we can test on that when prompted but we have to figure out a way for easy onboarding/connecting cloud to our app
+
+- Triage: Mapped to B701 (enrollment), B802 (Azure profile, using the owner's free credits when prompted), B803 (connection diagnostics) and B902 (surfaces).
+  - The guided flow connects a cloud computer, verifies its identity, chooses what may run there, and shows cost ownership.
+  - No Google Cloud account has been offered yet for B801; ask when B801 starts.
+  - Completed M7 portion in B701–B705 (2026-11-13): guided step-by-step cloud onboarding profiles (`vps` verified on Ubuntu 24.04.5 LTS VPS; `gcp_vm` & `azure_vm` staged and honestly gated as `pending_m8_verification`), vault-only SSH/HMAC credentials, `R12` separate execution-class toggles, and `user_owned` cost disclosure delivered in `Workers.tsx` ([M7 results](docs/development/M7_RESULTS.md)). Next: `B801` (GCP VM profile — ask owner whether a GCP target is available) and `B802` (Azure VM profile — prompt owner for free Microsoft Azure credits when testing live).
+  - Completed M8 engineering & deterministic verification in B801–B803 (2026-11-13): full `gcp_vm` & `azure_vm` guided onboarding, zero-IMDS Linux DMI platform attestation, 6-check connection diagnostics (`Run diagnostics`, `/worker diagnose`), target selection & manual cross-worker fenced movement (`Responsibilities.tsx`, `/agent move`), host bootstrap/systemd units (`deploy/gcp/`, `deploy/azure/`), and single-command live verifiers (`scripts/verify_b801_live_gcp.py`, `scripts/verify_b802_live_azure.py`) delivered and verified in packaged desktop smokes ([M8 results](docs/development/M8_RESULTS.md), [cloud profiles](docs/product/CLOUD_WORKER_PROFILES.md)). Checked designated Azure credentials in `OPS028` (2026-11-15): authenticated Azure ARM (`HTTP 200`) confirmed `0` existing `Microsoft.Compute/virtualMachines` in the enabled subscription (`10` serverless Container Apps/Registry/Storage/Communication resources only), so no paid VM was provisioned unasked under `preserve_existing_vm` and `B801`–`B803` stay honestly `Blocked` (`pending_live_vm`) until an existing SSH-reachable GCE/Azure Linux VM is supplied; `B902` surface & cloud-worker troubleshooting playbook (`Troubleshooting.tsx` + global status strip) completed in `OPS028` ([B901 & B902 results](docs/development/B901_B902_RESULTS.md)).

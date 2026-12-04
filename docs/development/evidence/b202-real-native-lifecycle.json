@@ -1,0 +1,13 @@
+{
+  "fresh_owned_library": true,
+  "network_attempts": 0,
+  "engine": "fyp-native",
+  "passed": true,
+  "imported_models": 2,
+  "real_switch_checks": 4,
+  "shared_blobs_preserved": true,
+  "active_delete_unloads": true,
+  "explicit_unload": true,
+  "originals_preserved": true,
+  "strict_local": true
+}

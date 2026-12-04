@@ -1,0 +1,62 @@
+{
+  "verified_at_utc": "2026-11-09T11:06:00Z",
+  "run_id": "run_20261109T031603Z_antigravity_m2_review",
+  "milestone": "M2",
+  "task": "B205",
+  "archive": {
+    "path": ".local/product/personal-assistant-preview-linux-x86_64.tar.gz",
+    "sha256": "39b998851c2ba7630dacfd96aa4c25ad0c7fb7cdd875230b4bc9474b5f151399",
+    "bytes": 29284747,
+    "verified_manifest_files": 42,
+    "pyinstaller_deprecation_warning_present": false
+  },
+  "acceptance_cases": {
+    "A01_local_setup_and_first_conversation_no_external_url": {
+      "passed": true,
+      "test": "tests/foundation/test_b205_acceptance.py::test_a01_local_setup_first_conversation_and_restart_continuity",
+      "details": "Hardware inspection, local guided onboarding settings persistence, bundled manifest verification, offline GGUF import, readiness probe, streamed local conversation, and full restart continuity without any server URL or external API."
+    },
+    "A02_resumable_download_offline_package_switch_and_cancel": {
+      "passed": true,
+      "test": "tests/foundation/test_b205_acceptance.py::test_a02_resumable_download_offline_import_model_switch_and_cancel",
+      "details": "Interrupted model download resumed with HTTP Range, SHA-256 and GGUF header verified before atomic publication, offline .fypmodel archive imported, model switched cleanly, and in-flight generation cancelled with partial output preserved."
+    },
+    "A03_strict_local_no_external_fallback_on_engine_failure_or_oom": {
+      "passed": true,
+      "test": "tests/foundation/test_b205_acceptance.py::test_a03_strict_local_no_external_fallback_under_engine_failure_and_oom",
+      "details": "Context OOM and native worker crash with external provider env vars populated make zero outbound network connections (0 socket attempts), report truthful failure_kind and recovery_guidance, and recover on subsequent local prompt."
+    }
+  },
+  "check_suites": {
+    "reuse_boundary_check": {
+      "passed": true,
+      "production_python_files": 15,
+      "findings": 0
+    },
+    "foundation_pytest": {
+      "passed": 182,
+      "failed": 0,
+      "warnings": 0
+    },
+    "frontend_tests": {
+      "passed": 3,
+      "failed": 0
+    },
+    "legacy_regressions_unittest": {
+      "passed": 32,
+      "failed": 0
+    },
+    "fresh_source_check": {
+      "passed": true,
+      "m0_state_copied": false,
+      "private_state_copied": false,
+      "bootstrap_exit_code": 0,
+      "check_exit_code": 0
+    }
+  },
+  "packaged_smoke_runs": {
+    "no_runtime": "docs/development/evidence/b205-desktop-smoke-no-runtime.json",
+    "with_models_run1": "docs/development/evidence/b205-desktop-smoke-run1.json",
+    "with_models_run2": "docs/development/evidence/b205-desktop-smoke-run2.json"
+  }
+}

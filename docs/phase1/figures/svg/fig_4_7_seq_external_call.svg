@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="885" height="534" viewBox="0 0 885 534">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3b4754"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#3b4754" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-white" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b5941"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8a5a18"/>
+    </marker>
+    <marker id="arrow-crimson" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8c3329"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="885" height="534" fill="#ffffff"/>
+<rect x="10" y="10" width="865" height="514" rx="8" fill="#ffffff" stroke="#cbd5e0"/>
+<text x="442.5" y="34.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="442.5" dy="0">Sequence Diagram: Bounded External Model Call with Outbound Manifest Preview &amp; Grant</tspan></text>
+<rect x="39.0" y="46" width="147" height="42" rx="5" fill="#edf3f9" stroke="#1d3557" stroke-width="1.5"/>
+<text x="112.5" y="69.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="112.5" dy="0">User / UI</tspan></text>
+<text x="112.5" y="82.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="112.5" dy="0">Chat / Models</tspan></text>
+<line x1="112.5" y1="88.0" x2="112.5" y2="502.0" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="5,4"/>
+<rect x="204.0" y="46" width="147" height="42" rx="5" fill="#edf3f9" stroke="#1d3557" stroke-width="1.5"/>
+<text x="277.5" y="69.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="277.5" dy="0">ExternalDispatcher</tspan></text>
+<text x="277.5" y="82.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="277.5" dy="0">external.py</tspan></text>
+<line x1="277.5" y1="88.0" x2="277.5" y2="502.0" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="5,4"/>
+<rect x="369.0" y="46" width="147" height="42" rx="5" fill="#ebf3ee" stroke="#2b5941" stroke-width="1.5"/>
+<text x="442.5" y="69.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#2b5941" text-anchor="middle"><tspan x="442.5" dy="0">Context &amp; Vault</tspan></text>
+<text x="442.5" y="82.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="442.5" dy="0">context.py</tspan></text>
+<line x1="442.5" y1="88.0" x2="442.5" y2="502.0" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="5,4"/>
+<rect x="534.0" y="46" width="147" height="42" rx="5" fill="#ebf3ee" stroke="#2b5941" stroke-width="1.5"/>
+<text x="607.5" y="69.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#2b5941" text-anchor="middle"><tspan x="607.5" dy="0">ProviderAdapter</tspan></text>
+<text x="607.5" y="82.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="607.5" dy="0">Gemini / Claude</tspan></text>
+<line x1="607.5" y1="88.0" x2="607.5" y2="502.0" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="5,4"/>
+<rect x="699.0" y="46" width="147" height="42" rx="5" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.5"/>
+<text x="772.5" y="69.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="772.5" dy="0">Canonical Store</tspan></text>
+<text x="772.5" y="82.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.8" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="772.5" dy="0">SQLite v19</tspan></text>
+<line x1="772.5" y1="88.0" x2="772.5" y2="502.0" stroke="#9aa5b1" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="112.5" y1="116.0" x2="277.5" y2="116.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="41.0" y="98.2" width="307.9" height="15.5" rx="3" fill="#ffffff"/><text x="195.0" y="109.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">1. /external ask or UI Preview (provider, model, prompt)</text>
+<line x1="277.5" y1="154.0" x2="442.5" y2="154.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="195.4" y="136.2" width="329.2" height="15.5" rx="3" fill="#ffffff"/><text x="360.0" y="147.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">2. prepare_outbound(): exclude local_only, lineage &amp; secrets</text>
+<line x1="442.5" y1="192.0" x2="112.5" y2="192.0" stroke="#2b5941" stroke-width="1.35" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+<rect x="118.2" y="174.2" width="318.6" height="15.5" rx="3" fill="#ffffff"/><text x="277.5" y="185.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#2b5941" text-anchor="middle">3. return OutboundPreview + manifest_sha256 for inspection</text>
+<line x1="112.5" y1="230.0" x2="277.5" y2="230.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="25.1" y="212.2" width="339.8" height="15.5" rx="3" fill="#ffffff"/><text x="195.0" y="223.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">4. owner confirms with expected_manifest_sha256 &amp; scoped grant</text>
+<path d="M 277.5 268.0 L 313.5 268.0 L 313.5 286.0 L 277.5 286.0" fill="none" stroke="#1d3557" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="319.5" y="280.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.8" fill="#1a202c" text-anchor="start">5. re-verify grant, RPD/TPM/spend cap &amp; manifest freshness</text>
+<line x1="277.5" y1="306.0" x2="442.5" y2="306.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="206.0" y="288.2" width="307.9" height="15.5" rx="3" fill="#ffffff"/><text x="360.0" y="299.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">6. fetch secret via opaque credential_ref (never logged)</text>
+<line x1="277.5" y1="344.0" x2="607.5" y2="344.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="277.9" y="326.2" width="329.2" height="15.5" rx="3" fill="#ffffff"/><text x="442.5" y="337.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">7. POST over DNS-pinned TLS 1.2+ (store=false, Api-Revision)</text>
+<line x1="607.5" y1="382.0" x2="277.5" y2="382.0" stroke="#2b5941" stroke-width="1.35" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+<rect x="280.6" y="364.2" width="323.9" height="15.5" rx="3" fill="#ffffff"/><text x="442.5" y="375.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#2b5941" text-anchor="middle">8. return response + token usage (or tool_call -&gt; re-check)</text>
+<line x1="277.5" y1="420.0" x2="772.5" y2="420.0" stroke="#1d3557" stroke-width="1.35" marker-end="url(#arrow)"/>
+<rect x="368.4" y="402.2" width="313.2" height="15.5" rx="3" fill="#ffffff"/><text x="525.0" y="413.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#1a202c" text-anchor="middle">9. commit external_calls, usage totals &amp; reply provenance</text>
+<line x1="277.5" y1="458.0" x2="112.5" y2="458.0" stroke="#2b5941" stroke-width="1.35" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+<rect x="30.4" y="440.2" width="329.2" height="15.5" rx="3" fill="#ffffff"/><text x="195.0" y="451.1" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.5" font-style="italic" fill="#2b5941" text-anchor="middle">10. render external reply badge; subsequent turns stay local</text></svg>

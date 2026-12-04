@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="720" viewBox="0 0 1040 720">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3b4754"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#3b4754" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-white" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b5941"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8a5a18"/>
+    </marker>
+    <marker id="arrow-crimson" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8c3329"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1040" height="720" fill="#ffffff"/>
+<rect x="10" y="10" width="1020" height="700" rx="8" fill="#fcfdfe" stroke="#cbd5e0"/>
+<rect x="24" y="26" width="215" height="98.0" rx="5" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+<path d="M 24 31 Q 24 26 29 26 L 234 26 Q 239 26 239 31 L 239 50 L 24 50 Z" fill="#1d3557"/>
+<text x="131.5" y="42.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">users &amp; machines</text>
+<text x="32.0" y="64.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK users.id (UUIDv7)</text>
+<text x="32.0" y="80.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK machines.id</text>
+<text x="32.0" y="97.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">FK machines.user_id</text>
+<text x="32.0" y="113.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   settings(key, value)</text>
+<rect x="274" y="26" width="225" height="114.5" rx="5" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+<path d="M 274 31 Q 274 26 279 26 L 494 26 Q 499 26 499 31 L 499 50 L 274 50 Z" fill="#1d3557"/>
+<text x="386.5" y="42.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">projects &amp; workspaces</text>
+<text x="282.0" y="64.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK projects.id</text>
+<text x="282.0" y="80.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">FK user_id -&gt; users.id</text>
+<text x="282.0" y="97.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   root_path (UNIQUE)</text>
+<text x="282.0" y="113.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   privacy_policy, state</text>
+<text x="282.0" y="130.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   custom_exclusions_json</text>
+<rect x="534" y="26" width="225" height="114.5" rx="5" fill="#ffffff" stroke="#2b5941" stroke-width="1.4"/>
+<path d="M 534 31 Q 534 26 539 26 L 754 26 Q 759 26 759 31 L 759 50 L 534 50 Z" fill="#2b5941"/>
+<text x="646.5" y="42.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">folders &amp; projections</text>
+<text x="542.0" y="64.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK folders.id</text>
+<text x="542.0" y="80.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">FK project_id -&gt; projects</text>
+<text x="542.0" y="97.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">FK parent_id -&gt; folders</text>
+<text x="542.0" y="113.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   relative_path, status</text>
+<text x="542.0" y="130.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   projection_rev, status</text>
+<rect x="794" y="26" width="222" height="114.5" rx="5" fill="#ffffff" stroke="#2b5941" stroke-width="1.4"/>
+<path d="M 794 31 Q 794 26 799 26 L 1011 26 Q 1016 26 1016 31 L 1016 50 L 794 50 Z" fill="#2b5941"/>
+<text x="905.0" y="42.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">sessions &amp; details</text>
+<text x="802.0" y="64.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK sessions.id</text>
+<text x="802.0" y="80.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">FK user_id, project_id</text>
+<text x="802.0" y="97.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   title, outcome, summary</text>
+<text x="802.0" y="113.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   execution_locations_json</text>
+<text x="802.0" y="130.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   session_folder_links(M:N)</text>
+<rect x="24" y="186" width="215" height="131.0" rx="5" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+<path d="M 24 191 Q 24 186 29 186 L 234 186 Q 239 186 239 191 L 239 210 L 24 210 Z" fill="#1d3557"/>
+<text x="131.5" y="202.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">conversations &amp; messages</text>
+<text x="32.0" y="224.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK conversations.id</text>
+<text x="32.0" y="240.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">FK session_id (UNIQUE)</text>
+<text x="32.0" y="257.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK messages.id</text>
+<text x="32.0" y="273.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">FK conversation_id, grant_id</text>
+<text x="32.0" y="290.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   role, content, status</text>
+<text x="32.0" y="306.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   message_traces(config_sha)</text>
+<rect x="274" y="186" width="225" height="131.0" rx="5" fill="#ffffff" stroke="#2b5941" stroke-width="1.4"/>
+<path d="M 274 191 Q 274 186 279 186 L 494 186 Q 499 186 499 191 L 499 210 L 274 210 Z" fill="#2b5941"/>
+<text x="386.5" y="202.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">memory_items &amp; extractions</text>
+<text x="282.0" y="224.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK memory_items.id</text>
+<text x="282.0" y="240.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">FK user_id, project_id</text>
+<text x="282.0" y="257.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   text, category, scope_type</text>
+<text x="282.0" y="273.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   status, trust, sensitivity</text>
+<text x="282.0" y="290.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">FK supersedes_id -&gt; self</text>
+<text x="282.0" y="306.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   memory_extractions(queue)</text>
+<rect x="534" y="186" width="225" height="131.0" rx="5" fill="#ffffff" stroke="#3b4754" stroke-width="1.4"/>
+<path d="M 534 191 Q 534 186 539 186 L 754 186 Q 759 186 759 191 L 759 210 L 534 210 Z" fill="#3b4754"/>
+<text x="646.5" y="202.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">context_manifests &amp; traces</text>
+<text x="542.0" y="224.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK context_manifests.id</text>
+<text x="542.0" y="240.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">FK session_id, message_id</text>
+<text x="542.0" y="257.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   manifest_sha256, entries</text>
+<text x="542.0" y="273.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK configurations.sha256</text>
+<text x="542.0" y="290.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   body_json (content-addr)</text>
+<text x="542.0" y="306.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   deletion_records(tombst.)</text>
+<rect x="794" y="186" width="222" height="131.0" rx="5" fill="#ffffff" stroke="#3b4754" stroke-width="1.4"/>
+<path d="M 794 191 Q 794 186 799 186 L 1011 186 Q 1016 186 1016 191 L 1016 210 L 794 210 Z" fill="#3b4754"/>
+<text x="905.0" y="202.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">events, outbox &amp; jobs</text>
+<text x="802.0" y="224.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK events.seq (AUTOINC)</text>
+<text x="802.0" y="240.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">FK session_id, job_id</text>
+<text x="802.0" y="257.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   kind, data, machine_id</text>
+<text x="802.0" y="273.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK event_consumers.id</text>
+<text x="802.0" y="290.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   cursor_seq (per-consumer)</text>
+<text x="802.0" y="306.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK jobs.id (status, steps)</text>
+<rect x="24" y="376" width="215" height="147.5" rx="5" fill="#ffffff" stroke="#8c3329" stroke-width="1.4"/>
+<path d="M 24 381 Q 24 376 29 376 L 234 376 Q 239 376 239 381 L 239 400 L 24 400 Z" fill="#8c3329"/>
+<text x="131.5" y="392.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">commands &amp; grants</text>
+<text x="32.0" y="414.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK commands.id</text>
+<text x="32.0" y="430.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   idempotency_key, sha256</text>
+<text x="32.0" y="447.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   source = &#x27;direct_ui&#x27;</text>
+<text x="32.0" y="463.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK grants.id</text>
+<text x="32.0" y="480.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">FK command_id -&gt; commands</text>
+<text x="32.0" y="496.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   capability, location</text>
+<text x="32.0" y="513.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   expires_at, revoked_at</text>
+<rect x="274" y="376" width="225" height="147.5" rx="5" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+<path d="M 274 381 Q 274 376 279 376 L 494 376 Q 499 376 499 381 L 499 400 L 274 400 Z" fill="#1d3557"/>
+<text x="386.5" y="392.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">tool_calls &amp; changesets</text>
+<text x="282.0" y="414.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK tool_calls.id</text>
+<text x="282.0" y="430.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">FK session_id, grant_id</text>
+<text x="282.0" y="447.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   tool, side_effect, status</text>
+<text x="282.0" y="463.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK changesets.id</text>
+<text x="282.0" y="480.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   path, before/after_sha256</text>
+<text x="282.0" y="496.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   diff, state (applied/undo)</text>
+<text x="282.0" y="513.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   skills &amp; custom_revisions</text>
+<rect x="534" y="376" width="225" height="147.5" rx="5" fill="#ffffff" stroke="#8a5a18" stroke-width="1.4"/>
+<path d="M 534 381 Q 534 376 539 376 L 754 376 Q 759 376 759 381 L 759 400 L 534 400 Z" fill="#8a5a18"/>
+<text x="646.5" y="392.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">external_providers &amp; calls</text>
+<text x="542.0" y="414.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK external_providers.id</text>
+<text x="542.0" y="430.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   provider_kind (gem/ant/oai)</text>
+<text x="542.0" y="447.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   credential_ref (opaque)</text>
+<text x="542.0" y="463.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK external_grants.id</text>
+<text x="542.0" y="480.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   scope, limits, allowlist</text>
+<text x="542.0" y="496.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK external_calls.id</text>
+<text x="542.0" y="513.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   manifest_sha256, tokens</text>
+<rect x="794" y="376" width="222" height="147.5" rx="5" fill="#ffffff" stroke="#2b5941" stroke-width="1.4"/>
+<path d="M 794 381 Q 794 376 799 376 L 1011 376 Q 1016 376 1016 381 L 1016 400 L 794 400 Z" fill="#2b5941"/>
+<text x="905.0" y="392.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">responsibilities &amp; runs</text>
+<text x="802.0" y="414.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK responsibilities.id</text>
+<text x="802.0" y="430.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">FK project_id, session_id</text>
+<text x="802.0" y="447.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   state, limits, checkpoint</text>
+<text x="802.0" y="463.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK agent_runs.id</text>
+<text x="802.0" y="480.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">FK responsibility_id, parent</text>
+<text x="802.0" y="496.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   agent_wakeups (dedup_key)</text>
+<text x="802.0" y="513.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   agent_steerings &amp; notifs</text>
+<rect x="120" y="566" width="250" height="114.5" rx="5" fill="#ffffff" stroke="#8a5a18" stroke-width="1.4"/>
+<path d="M 120 571 Q 120 566 125 566 L 365 566 Q 370 566 370 571 L 370 590 L 120 590 Z" fill="#8a5a18"/>
+<text x="245.0" y="582.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">remote_workers &amp; diagnostics</text>
+<text x="128.0" y="604.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK remote_workers.id</text>
+<text x="128.0" y="620.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   profile_kind (vps/gcp/azure)</text>
+<text x="128.0" y="637.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   transport, host, pin_sha256</text>
+<text x="128.0" y="653.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   allow_tools, allow_inference</text>
+<text x="128.0" y="670.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   worker_diagnostics(6-check)</text>
+<rect x="408" y="566" width="250" height="114.5" rx="5" fill="#ffffff" stroke="#8a5a18" stroke-width="1.4"/>
+<path d="M 408 571 Q 408 566 413 566 L 653 566 Q 658 566 658 571 L 658 590 L 408 590 Z" fill="#8a5a18"/>
+<text x="533.0" y="582.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">remote_dispatches &amp; fences</text>
+<text x="416.0" y="604.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK remote_dispatches.id</text>
+<text x="416.0" y="620.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">FK worker_id, responsibility_id</text>
+<text x="416.0" y="637.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   logical_task_id, snapshot_id</text>
+<text x="416.0" y="653.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK remote_task_fences.task_id</text>
+<text x="416.0" y="670.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   current_fencing_token (mono)</text>
+<rect x="696" y="566" width="256" height="114.5" rx="5" fill="#ffffff" stroke="#8a5a18" stroke-width="1.4"/>
+<path d="M 696 571 Q 696 566 701 566 L 947 566 Q 952 566 952 571 L 952 590 L 696 590 Z" fill="#8a5a18"/>
+<text x="824.0" y="582.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">remote_sync, changesets &amp; purge</text>
+<text x="704.0" y="604.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK remote_sync_events(w, ev)</text>
+<text x="704.0" y="620.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK remote_changesets.id</text>
+<text x="704.0" y="637.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   conflict_status, resolution</text>
+<text x="704.0" y="653.5" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="bold" fill="#1a202c">PK remote_deletion_queue.id</text>
+<text x="704.0" y="670.0" font-family="DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" font-weight="normal" fill="#1a202c">   state (pending/acknowledged)</text>
+<line x1="239.0" y1="70.0" x2="274.0" y2="70.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="238.5" y="55.8" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="256.5" y="65.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">1:N</text>
+<line x1="499.0" y1="70.0" x2="534.0" y2="70.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="498.5" y="55.8" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="516.5" y="65.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">1:N</text>
+<line x1="759.0" y1="70.0" x2="794.0" y2="70.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="758.5" y="55.8" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="776.5" y="65.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">M:N</text>
+<line x1="132.0" y1="128.0" x2="132.0" y2="186.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="114.0" y="142.8" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="132.0" y="152.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">1:N</text>
+<line x1="386.0" y1="145.0" x2="386.0" y2="186.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="368.0" y="151.2" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="386.0" y="161.3" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">1:N</text>
+<line x1="890.0" y1="145.0" x2="890.0" y2="186.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="872.0" y="151.2" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="890.0" y="161.3" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">1:N</text>
+<line x1="646.0" y1="145.0" x2="646.0" y2="186.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="628.0" y="151.2" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="646.0" y="161.3" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">1:N</text>
+<line x1="239.0" y1="250.0" x2="274.0" y2="250.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="238.5" y="235.8" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="256.5" y="245.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">1:N</text>
+<line x1="499.0" y1="250.0" x2="534.0" y2="250.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="498.5" y="235.8" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="516.5" y="245.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">1:N</text>
+<line x1="759.0" y1="250.0" x2="794.0" y2="250.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="758.5" y="235.8" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="776.5" y="245.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">1:N</text>
+<line x1="132.0" y1="336.0" x2="132.0" y2="376.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="114.0" y="341.8" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="132.0" y="351.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">1:N</text>
+<line x1="239.0" y1="446.0" x2="274.0" y2="446.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="238.5" y="431.8" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="256.5" y="441.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">1:N</text>
+<line x1="499.0" y1="446.0" x2="534.0" y2="446.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="498.5" y="431.8" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="516.5" y="441.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">1:N</text>
+<line x1="759.0" y1="446.0" x2="794.0" y2="446.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="758.5" y="431.8" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="776.5" y="441.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">1:N</text>
+<line x1="370.0" y1="622.0" x2="408.0" y2="622.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="371.0" y="607.8" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="389.0" y="617.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">1:N</text>
+<line x1="658.0" y1="622.0" x2="696.0" y2="622.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="659.0" y="607.8" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="677.0" y="617.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">1:N</text>
+<line x1="905.0" y1="530.0" x2="824.0" y2="566.0" stroke="#3b4754" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="846.5" y="533.8" width="36.0" height="14.5" rx="3" fill="#ffffff"/><text x="864.5" y="543.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="8.5" font-style="italic" fill="#1d3557" text-anchor="middle">1:N</text>
+<text x="520.0" y="709.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9.8" font-weight="normal" fill="#4a5568" text-anchor="middle"><tspan x="520.0" dy="0">Canonical SQLite v19 (WAL, foreign_keys=ON, secure_delete=ON) · 61 schema tables across 19 checked migrations · All raw secrets excluded</tspan></text></svg>

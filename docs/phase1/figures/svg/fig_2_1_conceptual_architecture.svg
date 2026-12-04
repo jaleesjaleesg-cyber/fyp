@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3b4754"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#3b4754" stroke-width="1.5"/>
+    </marker>
+    <marker id="arrow-white" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#ffffff" stroke="#1d3557" stroke-width="1.4"/>
+    </marker>
+    <marker id="diamond-filled" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="11" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#1d3557"/>
+    </marker>
+    <marker id="arrow-sage" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2b5941"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8a5a18"/>
+    </marker>
+    <marker id="arrow-crimson" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8c3329"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="980" height="520" fill="#ffffff"/>
+<rect x="18" y="18" width="668" height="484" rx="10" fill="#f7faf8" stroke="#2b5941" stroke-width="2" stroke-dasharray="8,5"/>
+<text x="34" y="40" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#2b5941">LOCAL DEVICE TRUST BOUNDARY (Strict-Local Default — Zero External Egress)</text>
+<rect x="706" y="18" width="256" height="484" rx="10" fill="#fdfaf3" stroke="#8a5a18" stroke-width="2" stroke-dasharray="8,5"/>
+<text x="720" y="40" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#8a5a18">EXPLICIT OPT-IN BOUNDARY</text>
+<rect x="42" y="62" width="620" height="62" rx="7" fill="#edf3f9" stroke="#1d3557" stroke-width="1.5"/>
+<text x="352.0" y="86.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="352.0" dy="0">Unified Desktop Application (Tauri 2 + React 19 / TypeScript)</tspan></text>
+<text x="352.0" y="108.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="352.0" dy="0">11 Integrated Views: Setup · Chat · Models · Memory · Projects · Tools · Activity · Data · Responsibilities · Workers · Help</tspan></text>
+<rect x="42" y="152" width="620" height="74" rx="7" fill="#ebf3ee" stroke="#2b5941" stroke-width="1.5"/>
+<text x="352.0" y="176.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#2b5941" text-anchor="middle"><tspan x="352.0" dy="0">Product Supervisor &amp; Deterministic Policy Control Plane (FastAPI Loopback)</tspan></text>
+<text x="352.0" y="197.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="352.0" dy="0">Direct-User Command Parser (/mode local, /external, /agent, /worker, /stop all)</tspan><tspan x="352.0" dy="13.9">Scoped Grants (Turn / Session / Project / Responsibility) · Interactive-First Arbitrator · Credential Vault</tspan></text>
+<rect x="42" y="256" width="194" height="114" rx="7" fill="#edf3f9" stroke="#1d3557" stroke-width="1.5"/>
+<text x="139.0" y="280.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="139.0" dy="0">Native Inference Worker</tspan></text>
+<text x="139.0" y="307.9" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="139.0" dy="0">Source-built fyp-inference</tspan><tspan x="139.0" dy="13.9">llama.cpp / ggml (CPU+CUDA)</tspan><tspan x="139.0" dy="13.9">Private inherited pipes</tspan><tspan x="139.0" dy="13.9">Plug-and-play GGUF catalog</tspan></text>
+<rect x="254" y="256" width="196" height="114" rx="7" fill="#edf3f9" stroke="#1d3557" stroke-width="1.5"/>
+<text x="352.0" y="280.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="352.0" dy="0">Memory &amp; .session Engine</tspan></text>
+<text x="352.0" y="307.9" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="352.0" dy="0">Canonical SQLite v19 (WAL)</tspan><tspan x="352.0" dy="13.9">Scope-first FTS5 retrieval</tspan><tspan x="352.0" dy="13.9">Hierarchical .session JSON</tspan><tspan x="352.0" dy="13.9">Approval, correction &amp; erasure</tspan></text>
+<rect x="468" y="256" width="194" height="114" rx="7" fill="#edf3f9" stroke="#1d3557" stroke-width="1.5"/>
+<text x="565.0" y="280.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#1d3557" text-anchor="middle"><tspan x="565.0" dy="0">Confined Tool &amp; Agent Core</tspan></text>
+<text x="565.0" y="307.9" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="565.0" dy="0">bubblewrap (--unshare-all)</tspan><tspan x="565.0" dy="13.9">Undoable file changesets</tspan><tspan x="565.0" dy="13.9">Dedicated Firefox BiDi</tspan><tspan x="565.0" dy="13.9">DeepSeek ACP + Dot Agents</tspan></text>
+<rect x="42" y="404" width="620" height="74" rx="7" fill="#f2f4f7" stroke="#3b4754" stroke-width="1.5"/>
+<text x="352.0" y="428.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#3b4754" text-anchor="middle"><tspan x="352.0" dy="0">Durable Local Persistence &amp; Portability Layer</tspan></text>
+<text x="352.0" y="449.7" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="352.0" dy="0">Canonical SQLite (v19, secure_delete) · Folder .session Projections · Content-Addressed Artifacts</tspan><tspan x="352.0" dy="13.9">OS Keyring / 0600 Vault · Plain &amp; AES-256-GCM (scrypt) Encrypted Export/Restore</tspan></text>
+<rect x="726" y="78" width="216" height="108" rx="7" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.5"/>
+<text x="834.0" y="102.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="834.0" dy="0">Official OCI Model Registries</tspan></text>
+<text x="834.0" y="133.8" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="834.0" dy="0">SHA-256 verified downloads</tspan><tspan x="834.0" dy="13.9">Variant discovery &amp; monitoring</tspan><tspan x="834.0" dy="13.9">Blocked in strict-local mode</tspan></text>
+<rect x="726" y="214" width="216" height="118" rx="7" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.5"/>
+<text x="834.0" y="238.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="834.0" dy="0">External Closed-Source LLMs</tspan></text>
+<text x="834.0" y="267.9" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="834.0" dy="0">Gemini Interactions v1beta</tspan><tspan x="834.0" dy="13.9">Anthropic Messages v1 / OpenAI</tspan><tspan x="834.0" dy="13.9">Outbound manifest preview</tspan><tspan x="834.0" dy="13.9">Manual scoped grants only</tspan></text>
+<rect x="726" y="360" width="216" height="118" rx="7" fill="#fbf3e4" stroke="#8a5a18" stroke-width="1.5"/>
+<text x="834.0" y="384.4" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#8a5a18" text-anchor="middle"><tspan x="834.0" dy="0">User-Owned Remote Workers</tspan></text>
+<text x="834.0" y="413.9" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#1a202c" text-anchor="middle"><tspan x="834.0" dy="0">Linux VPS (M7 verified)</tspan><tspan x="834.0" dy="13.9">GCP Compute / Azure VM (M8)</tspan><tspan x="834.0" dy="13.9">Pinned SSH / TLS + HMAC</tspan><tspan x="834.0" dy="13.9">Laptop-off continuity &amp; fencing</tspan></text>
+<line x1="352.0" y1="124.0" x2="352.0" y2="152.0" stroke="#1d3557" stroke-width="1.4" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<line x1="139.0" y1="226.0" x2="139.0" y2="256.0" stroke="#2b5941" stroke-width="1.4" marker-end="url(#arrow-sage)"/>
+<line x1="352.0" y1="226.0" x2="352.0" y2="256.0" stroke="#2b5941" stroke-width="1.4" marker-end="url(#arrow-sage)"/>
+<line x1="565.0" y1="226.0" x2="565.0" y2="256.0" stroke="#2b5941" stroke-width="1.4" marker-end="url(#arrow-sage)"/>
+<line x1="139.0" y1="370.0" x2="139.0" y2="404.0" stroke="#3b4754" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="352.0" y1="370.0" x2="352.0" y2="404.0" stroke="#3b4754" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="565.0" y1="370.0" x2="565.0" y2="404.0" stroke="#3b4754" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="662.0" y1="175.0" x2="726.0" y2="132.0" stroke="#8a5a18" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-amber)"/>
+<line x1="662.0" y1="195.0" x2="726.0" y2="272.0" stroke="#8a5a18" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-amber)"/>
+<line x1="662.0" y1="212.0" x2="726.0" y2="418.0" stroke="#8a5a18" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow-amber)"/>
+<rect x="661.3" y="138.5" width="65.4" height="15.0" rx="3" fill="#ffffff"/><text x="694.0" y="149.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" font-style="italic" fill="#8a5a18" text-anchor="middle">online only</text>
+<rect x="648.7" y="232.5" width="90.6" height="15.0" rx="3" fill="#ffffff"/><text x="694.0" y="243.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" font-style="italic" fill="#8a5a18" text-anchor="middle">grant + manifest</text>
+<rect x="651.2" y="318.5" width="85.6" height="15.0" rx="3" fill="#ffffff"/><text x="694.0" y="329.0" font-family="Liberation Sans, DejaVu Sans, Arial, Helvetica, sans-serif" font-size="9" font-style="italic" fill="#8a5a18" text-anchor="middle">pinned dispatch</text></svg>

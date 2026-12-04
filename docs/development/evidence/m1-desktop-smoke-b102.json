@@ -1,0 +1,23 @@
+{
+  "started_at_utc": "2026-11-08T20:26:23.344010+00:00",
+  "archive_sha256": "f535934775be055a2d777c77505c0591cdbff3deed9a5a6a1e7e1a0d38ceb2d5",
+  "verified_files": 34,
+  "exit_code": 0,
+  "isolation": {
+    "external_errno": 101,
+    "source_hidden": true,
+    "development_python_hidden": true
+  },
+  "desktop": {
+    "authenticated_health": true,
+    "credential_rotated": true,
+    "event_connection": true,
+    "identity_persisted": true,
+    "model_loaded": false,
+    "native_bridge": true,
+    "passed": true
+  },
+  "descriptor_removed": true,
+  "passed": true,
+  "finished_at_utc": "2026-11-08T20:26:25.587762+00:00"
+}

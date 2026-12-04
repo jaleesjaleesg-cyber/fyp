@@ -1,0 +1,84 @@
+{
+  "task": "B404",
+  "run_id": "run_20261111T022210Z_claude_b404_a798",
+  "host": "Fedora 44 x86_64, curl + bubblewrap from the OS",
+  "real_public_workflow": {
+    "url": "https://example.com/",
+    "status": 200,
+    "title": "Example Domain",
+    "bytes": 577,
+    "sha256": "25ddf2c883e0d1958ea971d279a7e4f0fd446724ee3db7db19dadabd4a62e484",
+    "network": {
+      "destination": "example.com",
+      "contacted": [
+        {
+          "host": "example.com",
+          "address": "104.20.23.154"
+        }
+      ],
+      "redirects": [],
+      "encrypted": true,
+      "profile": "Dedicated reader",
+      "cookies_sent": 0,
+      "files_visible": "none"
+    },
+    "evidence": "evidence/b404-real-public-read.json"
+  },
+  "full_check": {
+    "foundation_passed": 395,
+    "foundation_skipped": 1,
+    "skip": "opt-in real network test",
+    "frontend_passed": 16,
+    "regression_passed": 32,
+    "exit_code": 0
+  },
+  "rust_bridge_tests": {
+    "passed": 2
+  },
+  "focused": {
+    "tests/foundation/test_b404_webreader.py": 19,
+    "loopback_cases_passed": 18,
+    "real_public_case": "passed with FYP_NETWORK_TESTS=1"
+  },
+  "fresh_source": {
+    "passed": 381,
+    "skipped": 15,
+    "evidence": "evidence/b404-fresh-source-check.json"
+  },
+  "packaged_preview": {
+    "sha256": "a2f7d19611fe4e1e1bef29f2baf0e372bbf2126fbce66ec4a6f48293159b6d62",
+    "bytes": 29653074,
+    "without_model": {
+      "passed": true,
+      "evidence": "evidence/b404-desktop-smoke-no-model.json",
+      "web_detail": {
+        "error": "The site could not be read: curl: (7) Failed to connect to example.com port 443 after 0 ms: Could not connect to server",
+        "kind": "tool_error",
+        "status": "failed"
+      }
+    },
+    "with_model": {
+      "passed": true,
+      "evidence": "evidence/b404-desktop-smoke.json"
+    }
+  },
+  "ui_preview": {
+    "horizontal_overflow_at_375px": false
+  },
+  "findings": {
+    "resolved": [
+      "FLG-053"
+    ],
+    "mapped": [
+      "FLG-052 -> B904"
+    ],
+    "owner_decision": [
+      "FLG-054"
+    ]
+  },
+  "not_verified": [
+    "authenticated connectors (not implemented)",
+    "JavaScript-rendered pages",
+    "hosts without curl/bubblewrap beyond the unavailable path"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "recorded_at_utc": "2026-11-08T20:57:07.111107+00:00",
+  "run_id": "run_20261108T200659Z_codex_m1",
+  "foundation_tests_passed": 23,
+  "existing_regressions_passed": 32,
+  "typescript_and_vite_build_passed": true,
+  "schema_and_typescript_projection_drift_checks_passed": true,
+  "fresh_source": {
+    "started_at_utc": "2026-11-08T20:57:14.204643+00:00",
+    "m0_state_copied": false,
+    "private_state_copied": false,
+    "bootstrap_exit_code": 0,
+    "check_exit_code": 0,
+    "passed": true,
+    "finished_at_utc": "2026-11-08T20:58:09.439353+00:00"
+  },
+  "native_desktop": {
+    "started_at_utc": "2026-11-08T20:56:09.055217+00:00",
+    "archive_sha256": "c73f3bee2c09161665a39551460692848f68a03115ca968790d078b2d12bf724",
+    "verified_files": 34,
+    "exit_code": 0,
+    "isolation": {
+      "external_errno": 101,
+      "source_hidden": true,
+      "development_python_hidden": true
+    },
+    "desktop": {
+      "authenticated_health": true,
+      "cancellation": true,
+      "credential_rotated": true,
+      "durable_job_completed": true,
+      "event_connection": true,
+      "frame_presented": true,
+      "identity_persisted": true,
+      "job_recovered": true,
+      "model_loaded": false,
+      "native_bridge": true,
+      "outbox_acknowledged": true,
+      "passed": true
+    },
+    "descriptor_removed": true,
+    "passed": true,
+    "finished_at_utc": "2026-11-08T20:56:15.659828+00:00"
+  },
+  "ui_detector_findings": [],
+  "ui_visual_acceptance": false,
+  "ui_limit": "Disconnected browser layout inspection only; screenshot adapter clipped under existing zoom; connected/accessibility/mobile acceptance remains open.",
+  "warning": "Starlette TestClient deprecates httpx backend; assertions passed.",
+  "vps_or_colab_resources_created": false,
+  "source_manifest": "m1-source-manifest.json",
+  "recovery": {
+    "run_id": "run_20261108T205136Z_antigravity_m1_recovery",
+    "source_matched_previous_manifest_before_fix": true,
+    "in_place_check_passed": {
+      "foundation": 23,
+      "regressions": 32,
+      "build": true,
+      "contract_drift": true
+    },
+    "fresh_source_check_passed_before_smoke_fix": true,
+    "previous_archive_rerun": "timed_out (evidence/m1-desktop-smoke-recovery-attempt01-timeout.json)",
+    "fix": "apps/desktop/src/smoke.ts: bounded final animation-frame wait; frame_presented informational",
+    "rebuilt_archive_sha256": "c73f3bee2c09161665a39551460692848f68a03115ca968790d078b2d12bf724",
+    "consecutive_native_smoke_passes": 2,
+    "post_fix_in_place_check_passed": true,
+    "fresh_source_rerun_after_fix": {
+      "passed": true,
+      "foundation": 23,
+      "regressions": 32
+    },
+    "source_files_changed_since_previous_manifest": [
+      "apps/desktop/src/smoke.ts"
+    ]
+  }
+}
