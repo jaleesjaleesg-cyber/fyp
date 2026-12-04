@@ -3668,3 +3668,31 @@ redo the whole process it has a lot more context now
 - verification: git status clean before push; git push succeeded; git ls-remote origin main matched local HEAD.
 - remaining_or_blocked: None. Repository visibility (public/private) on GitHub was not checked; the commit includes documentation_reference/ (WhatsApp voice notes), orignal_documents/, .playwright-cli/ logs and .claude/launch.json with local paths.
 - findings_review: Scoped to the pushed commit contents (secret-pattern grep, credential filenames, evidence IPs). No new important product findings. Noted for owner awareness only: personal/reference media and tool logs are now in the remote history; owner decides whether the repo should be private or those paths ignored.
+
+### RUN_STARTED run_20261204T072810Z_claudecode_secret_alerts
+
+- recorded_at_utc: 2026-12-04T07:28:10Z
+- tool: Claude Code
+- model: Claude Opus 5.5 (claude-opus-5-5)
+- working_directory: /home/goraya/Desktop/fyp
+- task_ids: OPS031
+- intended_work: Owner shared a screenshot of a GitHub secret-scanning email flagging "Google API Key" in tests/foundation/test_b802_azure_profile.py:L246 and tests/foundation/test_b501_providers.py:L341,L465,L574,L575,L723 (commit 5a736a2). Determine whether each is a real or synthetic key and advise/remediate.
+- claimed_paths: tests/foundation/test_b802_azure_profile.py, tests/foundation/test_b501_providers.py, .agent, .progress_tracker, .session, .flagged
+- prompt:
+
+```text
+[Image: GitHub secret scanning email "Please resolve these alerts" listing 6 Google API Key detections in test_b802_azure_profile.py#L246 and test_b501_providers.py#L341/L465/L574/L575/L723, commit 5a736a2]
+```
+
+### RUN_FINISHED run_20261204T072810Z_claudecode_secret_alerts
+
+- recorded_at_utc: 2026-12-04T07:28:36Z
+- tool: Claude Code
+- model: Claude Opus 5.5 (claude-opus-5-5)
+- task_ids: OPS031
+- status: completed
+- summary: Inspected the 6 flagged lines and every AIza-prefixed string in HEAD (25 distinct); all are synthetic test fixtures, no rotation needed. Corrected OPS030 record: its pre-push scan output was truncated and did not display these lines. No alerts closed on GitHub (awaiting owner approval).
+- affected_files: .agent, .progress_tracker, .session, .flagged (no product code changes)
+- verification: sed of flagged lines; git grep -hoIE 'AIza[0-9A-Za-z_-]{30,}' over HEAD.
+- remaining_or_blocked: Owner to choose: dismiss alerts as "used in tests" and/or add secret_scanning paths-ignore.
+- findings_review: Scoped to secret-scanning alerts and committed key-shaped strings. Recorded FLG-095 (Low, owner decision).
